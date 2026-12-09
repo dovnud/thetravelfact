@@ -62,3 +62,5 @@ endpoint,cost,note,local_time,utc_time,status_code
 /dataforseo_labs/google/keyword_overview/live,0.01584,keyword_overview n=34 (Antigua/Nepal verification + journal candidates: Africa/Asia/monsoon/Caribbean),2026-11-23T06:44:14-08:00,2026-11-23T14:44:14+00:00,20000
 /dataforseo_labs/google/keyword_overview/live,0.01584,keyword_overview n=36 (country picks Romania/Uruguay/Cyprus/Grenada + journal candidates),2026-11-24T06:37:30-08:00,2026-11-24T14:37:30+00:00,20000
 /dataforseo_labs/google/keyword_overview/live,0.01344,keyword_overview n=12 (warmest places in europe december cluster),2026-11-24T07:05:00-08:00,2026-11-24T15:05:00+00:00,20000
+/dataforseo_labs/google/keyword_overview/live,0.0204,keyword_overview n=72 (country picks: 28 NCEI countries without sheets x best time / weather by month + 16 journal candidates),2026-12-09T21:40:10+07:00,2026-12-09T14:40:10+00:00,20000
+/dataforseo_labs/google/keyword_overview/live,0.01536,keyword_overview n=28 (warmest places in europe february/march clusters + Hong Kong/Madagascar fact queries),2026-12-09T21:48:57+07:00,2026-12-09T14:48:57+00:00,20000

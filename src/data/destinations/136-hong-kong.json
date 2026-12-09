@@ -1,0 +1,291 @@
+{
+  "order": 136,
+  "id": "hong-kong",
+  "kind": "country",
+  "name": "Hong Kong",
+  "countrySlug": "hong-kong",
+  "countryName": "Hong Kong",
+  "path": "/hong-kong/",
+  "dek": "Hong Kong Observatory, WMO 45005, at 31.7 m. Drive on the left. Dry, cooler winters; wet summers inside the typhoon window.",
+  "paragraphs": [
+    "The reference station is the Hong Kong Observatory, WMO 45005, height 31.7 m, at 22|18|07 N, 114|10|27 E. NOAA NCEI's 1991–2020 collection files it under Hong Kong, China, beside six other Hong Kong stations: Cheung Chau, King's Park, Sha Tin, Ta Kwu Ling, Waglan Island and Wong Chuk Hang. None was averaged with it. The Observatory itself says mean annual rainfall ranges from about 1,400 mm at Ping Chau to more than 3,000 mm near Tai Mo Shan, so one station is not the whole territory.",
+    "The highest average high in the table is 31.6 °C, in July. The lowest average low is 14.6 °C, in January. The wettest month by the precipitation column is June, at 491.5 mm, and the driest is December, at 28.8 mm. April to October each get more than 100 mm, and May to September each get more than 290 mm; the file prints an annual total of 2,431.2 mm. The Hong Kong Observatory says about 80 percent of the rain falls between May and September, and that May to November are the months in which tropical cyclones may strike."
+  ],
+  "season": [],
+  "climate": {
+    "caption": "Reference station: Hong Kong Observatory, WMO 45005, at 31.7 m. Six other Hong Kong files in the NOAA NCEI 1991–2020 collection (Cheung Chau, King's Park, Sha Tin, Ta Kwu Ling, Waglan Island, Wong Chuk Hang) were not averaged with it.",
+    "stationName": "Hong Kong Observatory",
+    "stationId": "WMO 45005",
+    "period": "1991-2020",
+    "elevation": "31.7 m",
+    "latitude": "22|18|07|N",
+    "longitude": "114|10|27|E",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "18.7",
+        "low": "14.6",
+        "rain": "33.2",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "19.4",
+        "low": "15.3",
+        "rain": "38.9",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "21.9",
+        "low": "17.6",
+        "rain": "75.3",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "25.6",
+        "low": "21.1",
+        "rain": "153.0",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "28.8",
+        "low": "24.5",
+        "rain": "290.6",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "30.7",
+        "low": "26.5",
+        "rain": "491.5",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "31.6",
+        "low": "26.9",
+        "rain": "385.8",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "31.3",
+        "low": "26.7",
+        "rain": "453.2",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "30.5",
+        "low": "26.1",
+        "rain": "321.4",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "28.1",
+        "low": "23.9",
+        "rain": "120.3",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "24.5",
+        "low": "20.3",
+        "rain": "39.3",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "20.4",
+        "low": "16.2",
+        "rain": "28.8",
+        "precip": null
+      }
+    ],
+    "note": "World Meteorological Organization 1991–2020 climatological standard normals, distributed by NOAA NCEI. Monthly values are copied as printed, with leading spaces removed; a value printed with no leading zero, such as -.3, is shown as -0.3. Whole-number values such as 15 are shown as 15.0.",
+    "sourceTitle": "WMO climate normals 1991-2020, Hong Kong Observatory (45005)",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-2-WMO-Normals-9120/HongKongChina/CSV/HongKongObservatory_45005.csv",
+    "asOf": "2026-12-09"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Type D and G, 220 V, 50 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026, shows Hong Kong at 220 V and 50 Hz with plug types D and G. The Hong Kong Tourism Board's traveller-essentials page, read 9 December 2026, says the standard voltage and frequency are 220 volts AC, 50 Hz, that outlets take a three-square-pronged plug, and says: \"Bring a 100 volts transformer along with you.\" Check your device's label before plugging in.",
+    "asOf": "2026-12-09",
+    "sources": [
+      {
+        "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+        "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs",
+        "asOf": "2026-12-09"
+      },
+      {
+        "sourceTitle": "Hong Kong Tourism Board, Traveller Essentials",
+        "sourceUrl": "https://www.discoverhongkong.com/eng/travel-guide/traveller-essentials.html",
+        "asOf": "2026-12-09"
+      }
+    ]
+  },
+  "driving": {
+    "label": "Driving side",
+    "value": "Left",
+    "detail": "The Transport Department's Road Users' Code, effective from 19 June 2020, says under \"Driving along\" (page 50): \"Keep to the left except when traffic signs or road markings indicate you may do otherwise; when intending to overtake or turn right; or when you have to pass stationary vehicles or pedestrians on the road.\" The Code's foreword says that, under the Road Traffic Ordinance, failing to follow the Code is not in itself an offence but may be taken into account in proceedings. The ordinance's own text was not opened.",
+    "asOf": "2026-12-09",
+    "sourceTitle": "Transport Department, Road Users' Code (2020)",
+    "sourceUrl": "https://www.td.gov.hk/filemanager/en/content_172/road_users_code_2020_eng.pdf"
+  },
+  "tipping": {
+    "label": "Tipping",
+    "value": "Restaurants: most add a 10% service charge",
+    "detail": "The Hong Kong Tourism Board's traveller-essentials page says most restaurants add a 10% service charge, though some cafes and diners do not, and that in certain places waiters may bring unrequested tea, condiments or snacks, which will be added to the bill. It says nothing about tipping taxis, hotels or guides, so no line is printed for them.",
+    "asOf": "2026-12-09",
+    "sourceTitle": "Hong Kong Tourism Board, Traveller Essentials",
+    "sourceUrl": "https://www.discoverhongkong.com/eng/travel-guide/traveller-essentials.html"
+  },
+  "water": {
+    "label": "Tap water",
+    "value": "Water Supplies Department says it meets Hong Kong's standards; CDC gives no yes-or-no line",
+    "detail": "The Water Supplies Department says Hong Kong \"enjoys one of the safest drinking water supplies in the world with the quality complying fully with the Hong Kong Drinking Water Standards\". CDC's traveler page for Hong Kong SAR, last reviewed August 25, 2026, does not say whether tap water is safe or unsafe; it says food and water standards vary by destination and may differ within a country. The two are printed side by side and not merged. The department's line is about the supply it treats, not the pipes inside a given building, and this page does not turn either into medical advice.",
+    "asOf": "2026-12-09",
+    "sources": [
+      {
+        "sourceTitle": "Water Supplies Department, Drinking Water Quality Management System",
+        "sourceUrl": "https://www.wsd.gov.hk/en/core-businesses/water-quality/drinking-quality-water/index.html",
+        "asOf": "2026-12-09"
+      },
+      {
+        "sourceTitle": "CDC Travelers' Health, Hong Kong SAR",
+        "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/hong-kong-sar",
+        "asOf": "2026-12-09"
+      }
+    ]
+  },
+  "currency": {
+    "label": "Currency",
+    "value": "Hong Kong Dollar (HKD)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives Hong Kong the currency name Hong Kong Dollar and the code HKD, with 2 decimal places. The Hong Kong Tourism Board says the Hong Kong dollar is the legal tender, that it is pegged to the US dollar at about 7.80 HKD to 1 USD though rates may fluctuate, and that merchants can refuse HK$500 and HK$1,000 notes even though they are legal tender.",
+    "asOf": "2026-12-09",
+    "sources": [
+      {
+        "sourceTitle": "ISO 4217 currency list (SIX)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2026-12-09"
+      },
+      {
+        "sourceTitle": "Hong Kong Tourism Board, Traveller Essentials",
+        "sourceUrl": "https://www.discoverhongkong.com/eng/travel-guide/traveller-essentials.html",
+        "asOf": "2026-12-09"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "Asia/Hong_Kong",
+    "detail": "IANA's zone.tab and zone1970.tab each give Hong Kong one row, Asia/Hong_Kong. The backward file keeps the old name Hongkong as a link to Asia/Hong_Kong. The Hong Kong Tourism Board says Hong Kong is in the GMT/UTC +8 time zone.",
+    "asOf": "2026-12-09",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-09"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-09"
+      },
+      {
+        "sourceTitle": "IANA tzdb backward",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/backward",
+        "asOf": "2026-12-09"
+      },
+      {
+        "sourceTitle": "Hong Kong Tourism Board, Traveller Essentials",
+        "sourceUrl": "https://www.discoverhongkong.com/eng/travel-guide/traveller-essentials.html",
+        "asOf": "2026-12-09"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Hong Kong Immigration Department",
+    "url": "https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html",
+    "note": "The Immigration Department's visit visa and entry permit requirements page, which lists the visa-free periods by nationality. We do not restate a visa rule.",
+    "asOf": "2026-12-09"
+  },
+  "bestTime": {
+    "intro": "Month by month for Hong Kong, from the Hong Kong Observatory table above (1991–2020, 31.7 m), with the Observatory's own description of the seasons. The rule line is our month-list test, not a recommendation: it rewards an average high of 20–30 °C and under 100 mm, and at the Observatory March, November and December clear both; January and February are under 100 mm but miss it on temperature, at 18.7 °C and 19.4 °C. The Observatory says November and December are regarded by many people as the best months of the year, that tropical cyclones may strike from May to November, and that July to September are the most likely months; the Hong Kong Tourism Board also puts typhoon season at May to November. These are season windows, not a forecast.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 18.7 °C, low 14.6 °C, 33.2 mm. The lowest average high and the lowest average low in the Hong Kong Observatory table. Fails our month-list rule on temperature: the average high is below 20 °C. The Hong Kong Observatory says January and February are cloudier, with occasional cold fronts followed by dry northerly winds."
+      },
+      {
+        "month": "February",
+        "note": "Average high 19.4 °C, low 15.3 °C, 38.9 mm. Fails our month-list rule on temperature: the average high is below 20 °C. The Hong Kong Observatory says January and February are cloudier, with occasional cold fronts followed by dry northerly winds."
+      },
+      {
+        "month": "March",
+        "note": "Average high 21.9 °C, low 17.6 °C, 75.3 mm. Passes our month-list rule (average high 20–30 °C, under 100 mm). The Hong Kong Observatory says March and April are milder, with occasional spells of high humidity, and that drizzle and fog occasionally disrupt air and ferry services."
+      },
+      {
+        "month": "April",
+        "note": "Average high 25.6 °C, low 21.1 °C, 153.0 mm. Fails our month-list rule on precipitation: 100 mm or more. The Hong Kong Observatory says March and April are milder, with occasional spells of high humidity."
+      },
+      {
+        "month": "May",
+        "note": "Average high 28.8 °C, low 24.5 °C, 290.6 mm. Fails our month-list rule on precipitation: 100 mm or more. The Hong Kong Observatory says May to August are hot and humid with occasional showers and thunderstorms. Inside the May-to-November window in which the Hong Kong Observatory says tropical cyclones may strike Hong Kong."
+      },
+      {
+        "month": "June",
+        "note": "Average high 30.7 °C, low 26.5 °C, 491.5 mm. The wettest month in the Hong Kong Observatory table. Fails our month-list rule on both heat (above 30 °C) and precipitation (100 mm or more). Hot and humid, May to August, in the Observatory's words. Inside the May-to-November window in which the Hong Kong Observatory says tropical cyclones may strike Hong Kong."
+      },
+      {
+        "month": "July",
+        "note": "Average high 31.6 °C, low 26.9 °C, 385.8 mm. The highest average high in the table. Fails our month-list rule on both heat (above 30 °C) and precipitation (100 mm or more). The Hong Kong Observatory says there is usually a fine dry spell in July, which may last one to two weeks or longer in some years. Inside July to September, which the Hong Kong Observatory calls the most likely months for tropical cyclones affecting Hong Kong."
+      },
+      {
+        "month": "August",
+        "note": "Average high 31.3 °C, low 26.7 °C, 453.2 mm. Fails our month-list rule on both heat (above 30 °C) and precipitation (100 mm or more). Hot and humid, May to August, in the Observatory's words. Inside July to September, which the Hong Kong Observatory calls the most likely months for tropical cyclones affecting Hong Kong."
+      },
+      {
+        "month": "September",
+        "note": "Average high 30.5 °C, low 26.1 °C, 321.4 mm. Fails our month-list rule on both heat (above 30 °C) and precipitation (100 mm or more). Inside July to September, which the Hong Kong Observatory calls the most likely months for tropical cyclones affecting Hong Kong."
+      },
+      {
+        "month": "October",
+        "note": "Average high 28.1 °C, low 23.9 °C, 120.3 mm. Fails our month-list rule on precipitation: 100 mm or more. Inside the May-to-November window in which the Hong Kong Observatory says tropical cyclones may strike Hong Kong."
+      },
+      {
+        "month": "November",
+        "note": "Average high 24.5 °C, low 20.3 °C, 39.3 mm. Passes our month-list rule (average high 20–30 °C, under 100 mm). The Hong Kong Observatory says November and December bring pleasant breezes, plenty of sunshine and comfortable temperatures, and that many people regard them as the best months of the year. Inside the May-to-November window in which the Hong Kong Observatory says tropical cyclones may strike Hong Kong."
+      },
+      {
+        "month": "December",
+        "note": "Average high 20.4 °C, low 16.2 °C, 28.8 mm. The driest month in the table. Passes our month-list rule (average high 20–30 °C, under 100 mm). One of the two months the Hong Kong Observatory says many people regard as the best of the year."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Hong Kong Observatory (45005)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-2-WMO-Normals-9120/HongKongChina/CSV/HongKongObservatory_45005.csv",
+        "asOf": "2026-12-09"
+      },
+      {
+        "sourceTitle": "Hong Kong Observatory, Climate of Hong Kong",
+        "sourceUrl": "https://www.hko.gov.hk/en/cis/climahk.htm",
+        "asOf": "2026-12-09"
+      },
+      {
+        "sourceTitle": "Hong Kong Tourism Board, Traveller Essentials",
+        "sourceUrl": "https://www.discoverhongkong.com/eng/travel-guide/traveller-essentials.html",
+        "asOf": "2026-12-09"
+      }
+    ],
+    "asOf": "2026-12-09"
+  }
+}

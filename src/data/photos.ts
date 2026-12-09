@@ -1088,4 +1088,20 @@ export const photos: Record<string, PhotoCredit> = {
     licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     page: "https://commons.wikimedia.org/wiki/File:The_Carenage,_St_George%27s,_Grenada.jpg",
   },
+  "hong-kong": {
+    src: "/photos/hong-kong.jpg",
+    alt: "Skyscrapers on Victoria Harbour, Hong Kong",
+    artist: "Wilfredo Rodr\u00edguez (Wilfredor)",
+    license: "CC0 1.0",
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+    page: "https://commons.wikimedia.org/wiki/File:Victoria_Harbour_skyscrapers.jpg",
+  },
+  "madagascar": {
+    src: "/photos/madagascar.jpg",
+    alt: "The Avenue of the Baobabs near Morondava, Madagascar",
+    artist: "Frank Vassen",
+    license: "CC BY 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0",
+    page: "https://commons.wikimedia.org/wiki/File:All%C3%A9e_des_Baobabs_near_Morondava,_Madagascar_2.jpg",
+  },
 };

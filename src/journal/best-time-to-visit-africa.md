@@ -4,7 +4,7 @@ slug: best-time-to-visit-africa
 kicker: "Africa"
 dek: "Seven weather stations, from Rabat to Cape Town and out to Mauritius, and one plain weather rule. October and November are the only months when five of the seven pass. North Africa is too hot in summer, Cape Town too cool in winter, and the islands too wet for most of the year."
 published: "2026-11-23"
-updated: "2026-11-23"
+updated: "2026-12-09"
 photo: tanzania
 related:
   - /morocco/
@@ -146,4 +146,4 @@ The U.S. State Department's advisories, as our sheets print them, put the Seyche
 
 ## What this does not cover
 
-Seven stations are not a continent. We have no table for Kenya, the Sahara, the Serengeti, Kilimanjaro, Kruger, Johannesburg, Luxor, Zanzibar or Madagascar, and no sheet for most of Africa's countries. Kenya was left out of our sheets because no usable named-station normal was found. We do not rank months on prices, crowds, wildlife or events, because we have no sourced data on them. Every figure above is printed, with its station and its source, on the sheet we linked.
+Seven stations are not a continent. We have no table for Kenya, the Sahara, the Serengeti, Kilimanjaro, Kruger, Johannesburg, Luxor or Zanzibar, and no sheet for most of Africa's countries. [Madagascar](/madagascar/) got its own sheet on 9 December 2026 (Antananarivo, on the central highlands), after this story was written, and is not in its counts. Kenya was left out of our sheets because no usable named-station normal was found. We do not rank months on prices, crowds, wildlife or events, because we have no sourced data on them. Every figure above is printed, with its station and its source, on the sheet we linked.
