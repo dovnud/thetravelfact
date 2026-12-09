@@ -2032,5 +2032,67 @@
    "sourceTitle": "GOV.UK FCDO travel advice, Grenada: Getting help",
    "sourceUrl": "https://www.gov.uk/foreign-travel-advice/grenada/getting-help"
   }
+ },
+ "hong-kong": {
+  "advisory": {
+   "label": "Travel advisory",
+   "value": "Level 2: Exercise Increased Caution",
+   "detail": "The U.S. Department of State's travel advisory for the Hong Kong Special Administrative Region is Level 2, \"Exercise Increased Caution\", due to the arbitrary enforcement of local laws. The State Department's feed dates this advisory 4 September 2026. It says Hong Kong SAR authorities have passed laws that limit civil liberties and that apply to anyone in Hong Kong, including foreigners, and that since a change to the national security law's implementing rules on March 23, 2026, refusing to give police passwords or help decrypt personal devices in national security cases is a criminal offense, including for people arriving in or transiting Hong Kong International Airport. Levels run from 1 (exercise normal precautions) to 4 (do not travel).",
+   "asOf": "2026-12-09",
+   "sourceTitle": "U.S. Department of State, Hong Kong Travel Advisory",
+   "sourceUrl": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.hkg.html"
+  },
+  "health": {
+   "label": "Health and vaccines",
+   "value": "Routine shots, plus Hepatitis A, Hepatitis B",
+   "detail": "Hepatitis A vaccine is recommended for unvaccinated travelers one year old or older. Hepatitis B vaccine is recommended for unvaccinated travelers younger than 60; travelers 60 and older may get vaccinated. CDC says to consider typhoid vaccine for travel to areas with poor sanitation and unsafe water, stays of a month or more, or visits to friends or relatives. CDC says dogs infected with rabies are not commonly found in Hong Kong. CDC does not recommend yellow fever vaccine for this destination, and the page says Hong Kong does not require it. Dengue is on the page's list of diseases spread by bug bites. Travel health notices on the page: Global Measles (Level 1, May 28, 2025). This is a short summary of CDC's traveler page, last reviewed August 25, 2026, not medical advice; CDC advises seeing a doctor at least a month before the trip.",
+   "asOf": "2026-12-09",
+   "sourceTitle": "CDC Travelers' Health, Hong Kong SAR",
+   "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/hong-kong-sar"
+  },
+  "emergency": {
+   "label": "Emergency numbers",
+   "value": "999 (ambulance, fire, police)",
+   "detail": "The UK Foreign, Commonwealth & Development Office's travel advice for Hong Kong, under Emergency services, lists 999 for ambulance, fire and police. The Hong Kong Tourism Board's traveller-essentials page gives the same 999 for police, fire and ambulance, and a police hotline, +852 2527 7177.",
+   "asOf": "2026-12-09",
+   "sources": [
+    {
+     "sourceTitle": "GOV.UK FCDO travel advice, Hong Kong: Getting help",
+     "sourceUrl": "https://www.gov.uk/foreign-travel-advice/hong-kong/getting-help",
+     "asOf": "2026-12-09"
+    },
+    {
+     "sourceTitle": "Hong Kong Tourism Board, Traveller Essentials",
+     "sourceUrl": "https://www.discoverhongkong.com/eng/travel-guide/traveller-essentials.html",
+     "asOf": "2026-12-09"
+    }
+   ]
+  }
+ },
+ "madagascar": {
+  "advisory": {
+   "label": "Travel advisory",
+   "value": "Level 2: Exercise Increased Caution",
+   "detail": "The U.S. Department of State's travel advisory for Madagascar is Level 2, \"Exercise Increased Caution\", due to crime, unrest and health, and it says some areas have increased risk. The State Department's feed dates this advisory 5 December 2025. It says violent crime such as armed robbery and assault occurs throughout Madagascar, particularly after dark, in remote areas and along major national roads in the south and west; that strikes and protests occur regularly, particularly near elections; and that medical infrastructure is very limited in populated areas and extremely limited in rural areas, so serious emergencies require medical evacuation. Levels run from 1 (exercise normal precautions) to 4 (do not travel).",
+   "asOf": "2026-12-09",
+   "sourceTitle": "U.S. Department of State, Madagascar Travel Advisory",
+   "sourceUrl": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.mdg.html"
+  },
+  "health": {
+   "label": "Health and vaccines",
+   "value": "Routine shots, plus Hepatitis A, Hepatitis B, typhoid; malaria pills outside Antananarivo",
+   "detail": "Hepatitis A vaccine is recommended for unvaccinated travelers one year old or older. Hepatitis B vaccine is recommended for unvaccinated travelers younger than 60; travelers 60 and older may get vaccinated. Typhoid vaccine is recommended for most travelers. CDC recommends malaria-prevention medicine for all areas except the city of Antananarivo, where it says transmission is rare and recommends bite precautions only. Dogs infected with rabies are commonly found in Madagascar, and CDC says rabies vaccine may only be available in larger facilities. Schistosomiasis is found in Madagascar; CDC says to avoid swimming in fresh, unchlorinated water. CDC does not recommend yellow fever vaccine for this destination; Madagascar does not require it for direct travel from the United States, but requires it for travelers 9 months old or older coming from countries with risk of yellow fever transmission, including airport transits or layovers of more than 12 hours there. Travel health notices on the page: Global Measles (Level 1, May 28, 2025). This is a short summary of CDC's traveler page, last reviewed August 25, 2026, not medical advice; CDC advises seeing a doctor at least a month before the trip.",
+   "asOf": "2026-12-09",
+   "sourceTitle": "CDC Travelers' Health, Madagascar",
+   "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/madagascar"
+  },
+  "emergency": {
+   "label": "Emergency numbers",
+   "value": "Ambulance or police 17 (117 from a mobile) · Fire 18 (118)",
+   "detail": "The UK Foreign, Commonwealth & Development Office's travel advice for Madagascar, under Emergency services, lists 17 (117 from a mobile) for an ambulance or police emergency and 18 (118 from a mobile) for fire. It says the police station can be called directly on 19, or 119 from a mobile. Madagascar does not use 112 on this list.",
+   "asOf": "2026-12-09",
+   "sourceTitle": "GOV.UK FCDO travel advice, Madagascar: Getting help",
+   "sourceUrl": "https://www.gov.uk/foreign-travel-advice/madagascar/getting-help"
+  }
  }
 }

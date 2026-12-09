@@ -1,0 +1,257 @@
+{
+  "order": 137,
+  "id": "madagascar",
+  "kind": "country",
+  "name": "Madagascar",
+  "countrySlug": "madagascar",
+  "countryName": "Madagascar",
+  "path": "/madagascar/",
+  "dek": "Antananarivo, WMO 67085, at 1,310 m on the central highlands. Dry April to October, wet November to March.",
+  "paragraphs": [
+    "The reference station is Antananarivo, WMO 67085, height 1,310 m, at 18|52|00 S, 47|30|00 E, in the capital on the central highlands. NOAA NCEI's 1991–2020 collection has 23 Madagascar files, including Ivato, Toamasina, Mahajanga, Nosy Be, Morondava, Toliara and Taolagnaro; none was averaged with Antananarivo. The Office National du Tourisme de Madagascar says the climate is very varied by region: a mild Highlands, a warm and dry West, a rainy East coast, a hot and humid North and a semi-arid South. So this table is the capital, not the coasts. The station is south of the equator, so December to February is midsummer.",
+    "The highest average high in the table is 27.1 °C, in November and December. The lowest average low is 10.7 °C, in July. The wettest month by the precipitation column is January, at 312.3 mm, and the driest is August, at 5.4 mm. April to October each get under 50 mm, and May to September each get under 15 mm; November to March each get more than 100 mm, and the file prints an annual total of 1,171.4 mm. The precipitation row is built from 28 to 30 years, depending on the month, as the file's NOY row prints. No official driving-side or tipping page was found on this pass, so those lines are missing."
+  ],
+  "season": [],
+  "climate": {
+    "caption": "Reference station: Antananarivo, WMO 67085, at 1,310 m on the central highlands. Ivato and 21 other Madagascar files in the NOAA NCEI 1991–2020 collection were not averaged with it. The coasts, Nosy Be and the south are not this table.",
+    "stationName": "Antananarivo",
+    "stationId": "WMO 67085",
+    "period": "1991-2020",
+    "elevation": "1310 m",
+    "latitude": "18|52|00|S",
+    "longitude": "047|30|00|E",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "26.4",
+        "low": "17.4",
+        "rain": "312.3",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "26.3",
+        "low": "17.5",
+        "rain": "236.6",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "26.2",
+        "low": "17.2",
+        "rain": "156.2",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "25.5",
+        "low": "15.9",
+        "rain": "44.6",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "23.5",
+        "low": "14.0",
+        "rain": "14.7",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "21.3",
+        "low": "11.6",
+        "rain": "5.5",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "20.4",
+        "low": "10.7",
+        "rain": "6.2",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "21.6",
+        "low": "10.9",
+        "rain": "5.4",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "23.9",
+        "low": "12.2",
+        "rain": "7.5",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "26.0",
+        "low": "14.3",
+        "rain": "39.3",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "27.1",
+        "low": "15.9",
+        "rain": "117.1",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "27.1",
+        "low": "17.1",
+        "rain": "226.0",
+        "precip": null
+      }
+    ],
+    "note": "World Meteorological Organization 1991–2020 climatological standard normals, distributed by NOAA NCEI. Monthly values are copied as printed, with leading spaces removed; a value printed with no leading zero, such as -.3, is shown as -0.3. Whole-number values such as 15 are shown as 15.0.",
+    "sourceTitle": "WMO climate normals 1991-2020, Antananarivo (67085)",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-1-WMO-Normals-9120/Madagascar/CSV/ANTANANARIVO_67085.csv",
+    "asOf": "2026-12-09"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Type C, D, E, J, and K, 127 V / 220 V, 50 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026, shows Madagascar at 127 V / 220 V and 50 Hz with plug types C, D, E, J and K. The list gives two voltages and does not say where each is used. Check the socket and your device's label.",
+    "asOf": "2026-12-09",
+    "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+    "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs"
+  },
+  "driving": null,
+  "tipping": null,
+  "water": {
+    "label": "Tap water",
+    "value": "No yes-or-no line from CDC",
+    "detail": "CDC's traveler page for Madagascar, last reviewed August 25, 2026, does not say whether tap water is safe or unsafe. It says food and water standards around the world vary based on the destination, that standards may also differ within a country, and that risk may change depending on the activity. It recommends typhoid vaccine for most travelers and says schistosomiasis, spread in fresh water, is found in Madagascar. The UK Foreign, Commonwealth & Development Office says cyclones can contaminate water supplies. This page does not turn that into medical advice.",
+    "asOf": "2026-12-09",
+    "sources": [
+      {
+        "sourceTitle": "CDC Travelers' Health, Madagascar",
+        "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/madagascar",
+        "asOf": "2026-12-09"
+      },
+      {
+        "sourceTitle": "GOV.UK FCDO travel advice, Madagascar: Safety and security",
+        "sourceUrl": "https://www.gov.uk/foreign-travel-advice/madagascar/safety-and-security",
+        "asOf": "2026-12-09"
+      }
+    ]
+  },
+  "currency": {
+    "label": "Currency",
+    "value": "Malagasy Ariary (MGA)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives Madagascar the currency name Malagasy Ariary and the code MGA, with 2 decimal places as printed in the list.",
+    "asOf": "2026-12-09",
+    "sourceTitle": "ISO 4217 currency list (SIX)",
+    "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml"
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "Indian/Antananarivo",
+    "detail": "IANA's zone.tab gives Madagascar one row, Indian/Antananarivo. zone1970.tab puts Madagascar on the Africa/Nairobi row it shares with Kenya, Tanzania and others, and the backward file links Indian/Antananarivo to Africa/Nairobi. The sheet prints the zone.tab name. The Office National du Tourisme de Madagascar says Madagascar is at GMT + 3.",
+    "asOf": "2026-12-09",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-09"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-09"
+      },
+      {
+        "sourceTitle": "IANA tzdb backward",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/backward",
+        "asOf": "2026-12-09"
+      },
+      {
+        "sourceTitle": "Office National du Tourisme de Madagascar, Before you go",
+        "sourceUrl": "https://madagascar-tourisme.com/en/practical-information/before-you-go/",
+        "asOf": "2026-12-09"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Office National du Tourisme de Madagascar",
+    "url": "https://madagascar-tourisme.com/en/practical-information/before-you-go/",
+    "note": "The national tourism office's before-you-go page, which covers visas on arrival and their fees. The government e-visa portal (evisamadagascar.gov.mg) did not answer from this environment, so the tourism office's page is linked instead. We do not restate a visa rule.",
+    "asOf": "2026-12-09"
+  },
+  "bestTime": {
+    "intro": "Month by month for Antananarivo, from the table above (1991–2020, 1,310 m), the Office National du Tourisme de Madagascar's seasons, and the UK Foreign, Commonwealth & Development Office's cyclone season. The rule line is our month-list test, not a recommendation: it rewards an average high of 20–30 °C and under 100 mm, and in Antananarivo April to October clear both; July's 20.4 °C is close to the line. The tourism office says you can come all year, that the dry season runs from April to October and the rainy season from November to March, and that the ideal is September and October or April to June. The FCDO says the cyclone season normally runs from November to April and that coastal areas are particularly at risk; it also says many secondary roads are impassable except by four-wheel drive in the rainy season, which it puts at December to April. The two offices' rainy-season months differ by one month at each end; both are printed. The coasts are not this table.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 26.4 °C, low 17.4 °C, 312.3 mm. The wettest month in the Antananarivo table. Fails our month-list rule on precipitation: 100 mm or more. Inside the November-to-March rainy season the Office National du Tourisme de Madagascar names. Inside the November-to-April cyclone season the UK Foreign, Commonwealth & Development Office gives for Madagascar. The tourism office says some national parks are not accessible in the rainy season from January to March."
+      },
+      {
+        "month": "February",
+        "note": "Average high 26.3 °C, low 17.5 °C, 236.6 mm. Fails our month-list rule on precipitation: 100 mm or more. Inside the November-to-March rainy season the Office National du Tourisme de Madagascar names. Inside the November-to-April cyclone season the UK Foreign, Commonwealth & Development Office gives for Madagascar. The tourism office says some national parks are not accessible in the rainy season from January to March."
+      },
+      {
+        "month": "March",
+        "note": "Average high 26.2 °C, low 17.2 °C, 156.2 mm. Fails our month-list rule on precipitation: 100 mm or more. Inside the November-to-March rainy season the Office National du Tourisme de Madagascar names. Inside the November-to-April cyclone season the UK Foreign, Commonwealth & Development Office gives for Madagascar. The tourism office says some national parks are not accessible in the rainy season from January to March."
+      },
+      {
+        "month": "April",
+        "note": "Average high 25.5 °C, low 15.9 °C, 44.6 mm. Passes our month-list rule (average high 20–30 °C, under 100 mm). Inside the April-to-October dry season the Office National du Tourisme de Madagascar names. Inside the April-to-June window the tourism office calls ideal. Still inside the FCDO's November-to-April cyclone season."
+      },
+      {
+        "month": "May",
+        "note": "Average high 23.5 °C, low 14.0 °C, 14.7 mm. Passes our month-list rule (average high 20–30 °C, under 100 mm). Inside the April-to-October dry season the Office National du Tourisme de Madagascar names. Inside the April-to-June window the tourism office calls ideal."
+      },
+      {
+        "month": "June",
+        "note": "Average high 21.3 °C, low 11.6 °C, 5.5 mm. Passes our month-list rule (average high 20–30 °C, under 100 mm). Inside the April-to-October dry season the Office National du Tourisme de Madagascar names. Inside the April-to-June window the tourism office calls ideal."
+      },
+      {
+        "month": "July",
+        "note": "Average high 20.4 °C, low 10.7 °C, 6.2 mm. The lowest average high and the lowest average low in the table. Passes our month-list rule (average high 20–30 °C, under 100 mm). Inside the April-to-October dry season the Office National du Tourisme de Madagascar names."
+      },
+      {
+        "month": "August",
+        "note": "Average high 21.6 °C, low 10.9 °C, 5.4 mm. The driest month in the table. Passes our month-list rule (average high 20–30 °C, under 100 mm). Inside the April-to-October dry season the Office National du Tourisme de Madagascar names."
+      },
+      {
+        "month": "September",
+        "note": "Average high 23.9 °C, low 12.2 °C, 7.5 mm. Passes our month-list rule (average high 20–30 °C, under 100 mm). Inside the April-to-October dry season the Office National du Tourisme de Madagascar names. Inside the September-and-October window the tourism office calls ideal."
+      },
+      {
+        "month": "October",
+        "note": "Average high 26.0 °C, low 14.3 °C, 39.3 mm. Passes our month-list rule (average high 20–30 °C, under 100 mm). Inside the April-to-October dry season the Office National du Tourisme de Madagascar names. Inside the September-and-October window the tourism office calls ideal."
+      },
+      {
+        "month": "November",
+        "note": "Average high 27.1 °C, low 15.9 °C, 117.1 mm. Tied with December for the highest average high in the table. Fails our month-list rule on precipitation: 100 mm or more. Inside the November-to-March rainy season the Office National du Tourisme de Madagascar names. Inside the November-to-April cyclone season the UK Foreign, Commonwealth & Development Office gives for Madagascar."
+      },
+      {
+        "month": "December",
+        "note": "Average high 27.1 °C, low 17.1 °C, 226.0 mm. Tied with November for the highest average high in the table. Fails our month-list rule on precipitation: 100 mm or more. Inside the November-to-March rainy season the Office National du Tourisme de Madagascar names. Inside the November-to-April cyclone season the UK Foreign, Commonwealth & Development Office gives for Madagascar."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Antananarivo (67085)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-1-WMO-Normals-9120/Madagascar/CSV/ANTANANARIVO_67085.csv",
+        "asOf": "2026-12-09"
+      },
+      {
+        "sourceTitle": "Office National du Tourisme de Madagascar, Before you go",
+        "sourceUrl": "https://madagascar-tourisme.com/en/practical-information/before-you-go/",
+        "asOf": "2026-12-09"
+      },
+      {
+        "sourceTitle": "GOV.UK FCDO travel advice, Madagascar: Safety and security",
+        "sourceUrl": "https://www.gov.uk/foreign-travel-advice/madagascar/safety-and-security",
+        "asOf": "2026-12-09"
+      }
+    ],
+    "asOf": "2026-12-09"
+  }
+}

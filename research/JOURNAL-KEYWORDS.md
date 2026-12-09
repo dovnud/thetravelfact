@@ -498,3 +498,80 @@ Rejected: do i need a voltage converter for europe (390, KD 0) — still a good 
 Country picks: Cyprus (cyprus currency 1,900, weather by month 260, best time 210, plug type 90, does cyprus drive on the left 50; Larnaka Airport 17609) and Grenada (grenada currency 1,000, best time 590, weather by month 110; Maurice Bishop 78958). Both have complete NCEI 1991–2020 files.
 
 Site unit: Romania and Cyprus added to the Europe best-time story (40 rated stations; May 20→22, June 27→28, September 19→20, April, October and November each +1, and a new section on Bucharest and Cyprus), and Cyprus added to the warmest-places-in-Europe-in-December ranking, where Larnaka (18.9 °C) goes to first place (39 stations).
+
+## 9 December 2026
+
+Pulled 2026-12-09 (Asia/Saigon; 14:40 and 14:49 UTC), DataForSEO Labs keyword_overview (live), United States (2840), English, two calls: 72 country-pick and journal-candidate keywords ($0.0204, 70 returned) and 28 February/March and Hong Kong/Madagascar keywords ($0.01536, all returned). Total $0.03576. Balance $27.099788 before, $27.064028 after (free `appendix/user_data` checks). Keyword `last_updated_time` values fall between 12 and 23 November 2026 (UTC).
+
+Country candidates were limited to countries that have a folder in the NOAA NCEI 1991–2020 WMO normals collection and no sheet on the site.
+
+| Keyword | US volume | KD | Main intent |
+|---|---:|---:|---|
+| hong kong currency | 6600 | 4 | informational |
+| madagascar currency | 1900 | 1 | informational |
+| best time to visit hong kong | 1600 | 0 | informational |
+| best places to visit in europe in february | 1300 | 0 | informational |
+| best places to visit in europe in march | 1300 | 0 | informational |
+| best time to visit ecuador | 1000 | 0 | informational |
+| best time to visit madagascar | 720 | 0 | informational |
+| best time to go to madagascar | 720 | 0 | informational |
+| hong kong weather by month | 720 | 2 | informational |
+| best time to visit scandinavia | 720 | 0 | informational |
+| best time to visit southeast asia | 720 | 0 | informational |
+| warmest places in europe in february | 720 | 0 | informational |
+| warm places in europe in february | 720 | 0 | informational |
+| warmest city in europe in february | 720 | 0 | informational |
+| warmest country in europe in february | 720 | 0 | informational |
+| warmest place in europe in february | 720 | 0 | informational |
+| warmest european cities in february | 720 | 0 | informational |
+| warmest places in europe in march | 720 | 0 | informational |
+| warm places in europe in march | 720 | 0 | informational |
+| warmest country in europe in march | 720 | 0 | informational |
+| best time to visit georgia country | 590 | 0 | informational |
+| best time to visit ghana | 590 | 0 | informational |
+| best time to visit mongolia | 590 | 0 | informational |
+| best time to visit the canary islands | 590 | 2 | informational |
+| best time to visit uzbekistan | 590 | 0 | informational |
+| hong kong plug type | 480 | 0 | transactional |
+| where to go in europe in february | 480 | 0 | informational |
+| where to go in europe in march | 480 | 0 | informational |
+| best time to visit cape verde | 390 | 0 | informational |
+| best time to visit laos | 390 | 0 | informational |
+| do i need a voltage converter for europe | 390 | 0 | informational |
+| best time to visit oman | 320 | 0 | informational |
+| best time to visit st kitts | 320 | 0 | informational |
+| best time to visit tunisia | 320 | 0 | informational |
+| ecuador weather by month | 320 | 11 | informational |
+| warmest places in europe in january | 320 | 0 | informational |
+| where is warm in europe in february | 260 | 0 | informational |
+| best time to visit asia | 260 | 0 | informational |
+| best time to visit dominica | 260 | 0 | informational |
+| warmest european cities in march | 260 | 0 | informational |
+| warmest place in europe in march | 260 | 0 | informational |
+| best time to visit rwanda | 210 | 0 | informational |
+| best time to visit trinidad and tobago | 210 | 0 | informational |
+| where is warm in europe in march | 210 | 0 | informational |
+| best time to visit central america | 170 | 0 | informational |
+| best time to visit estonia | 170 | 0 | informational |
+| best time to visit senegal | 170 | 0 | informational |
+| cape verde weather by month | 170 | 0 | informational |
+| best time to visit bulgaria | 110 | 0 | informational |
+| best time to visit the balkans | 110 | 2 | informational |
+| best time to visit the south pacific | 110 | 3 | informational |
+| madagascar weather by month | 90 | 3 | informational |
+| does hong kong drive on the left | 90 | 0 | informational |
+| warmest city in europe in march | 10 | 0 | informational |
+
+Lower-volume rows (best-time and weather-by-month variants for Latvia, Samoa, Estonia, Mongolia, Paraguay, St Kitts, Uzbekistan, Guyana, Serbia, Zambia, Luxembourg, Ghana, Tunisia, Dominica, Georgia, Laos, Rwanda, Oman, Slovakia, Bahrain, Senegal and Trinidad and Tobago, 10–140 each) are in the raw response kept on the box; no data for "best time to visit saint lucia" or "hottest places in the caribbean".
+
+### Pick, 9 December 2026
+
+14. **warmest places in europe in february** — 720, KD 0, informational. URL: /journal/warmest-places-in-europe-in-february/.
+
+Why: one story answers a cluster of seven near-identical KD 0 queries at 720 each (warmest places / warm places / warmest city / warmest country / warmest place / warmest european cities in europe in february) plus where is warm in europe in february (260). It ranks the same 39 European stations as the December story by February high (Seville 18.2 °C, Larnaka 17.5 °C, Valencia 17.4 °C on top), adds February sunshine hours and rain-day counts read from the WMO station files the sheets cite (Seville 212.2 h; Valencia 3.5 rain days), and shows the March and April step-up (Seville is the only European station on the March list). Links to 18 sheets, the January, February, March, April and December month lists, the plug and drive-on-the-left lists, and the Europe, Mediterranean, December, euro, 112 and tipping stories. No cannibalization: the December story is a different month and now links here from its one February bullet; the February month list is global and rule-based (no European station passes); the Europe story covers the year and gives February one row. Red team: Athens is a 1955–2010 HNMS table and is flagged; Rome and Naples have no sunshine row; the Larnaka rain-day count still cannot be reconciled and is not used; no Canary Islands, Madeira, Malta, Crete or southern-Turkey table, and the story says so; no sea temperatures, prices, crowds or carnival dates.
+
+Rejected: best places to visit in europe in february (1,300) — broader "things to do" intent; this story is weather-only and does not target it; warmest places in europe in march (720) — next candidate, same method (only Seville passes the March rule, so the story would rank near-misses); best time to visit southeast asia (720) — Vietnam (Da Nang) and Bali still print rain only, and Cambodia, Laos and Myanmar have no sheets; best time to visit scandinavia (720) — still no Denmark sheet; do i need a voltage converter for europe (390) — near the "no converters" line; best time to visit the canary islands (590) — no Canary Islands table.
+
+Country picks: Hong Kong (hong kong currency 6,600, best time 1,600, weather by month 720, plug type 480, does hong kong drive on the left 90; Hong Kong Observatory 45005) and Madagascar (madagascar currency 1,900, best time to visit / to go to 720 each, weather by month 90; Antananarivo 67085). Both have complete NCEI 1991–2020 temperature and precipitation rows. Skipped: Ecuador (1,000 + 320) — the only Ecuador file is Rumipamba-Salcedo (84143), an inland highland station, not Quito, Guayaquil or the Galápagos; Mongolia, Ghana, Georgia, Uzbekistan (590 each) — next in line, all with NCEI folders (Ulaanbaatar 44292, Accra 65472 and others not yet checked for completeness); Cape Verde, Laos (390); Saint Lucia still has no max/min rows.
+
+Site unit: Grenada added to the Caribbean best-time story (14 stations): new rain-table row, March now driest at nine stations, November wettest at six, January and February list counts 9 (of 13), May under-100-mm count 8, December loses Grenada (105.3 mm), Grenada's 1.6 °C range is now the narrowest in the heat section, and a Grenada advisory/emergency row.
