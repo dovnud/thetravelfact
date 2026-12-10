@@ -575,3 +575,25 @@ Rejected: best places to visit in europe in february (1,300) — broader "things
 Country picks: Hong Kong (hong kong currency 6,600, best time 1,600, weather by month 720, plug type 480, does hong kong drive on the left 90; Hong Kong Observatory 45005) and Madagascar (madagascar currency 1,900, best time to visit / to go to 720 each, weather by month 90; Antananarivo 67085). Both have complete NCEI 1991–2020 temperature and precipitation rows. Skipped: Ecuador (1,000 + 320) — the only Ecuador file is Rumipamba-Salcedo (84143), an inland highland station, not Quito, Guayaquil or the Galápagos; Mongolia, Ghana, Georgia, Uzbekistan (590 each) — next in line, all with NCEI folders (Ulaanbaatar 44292, Accra 65472 and others not yet checked for completeness); Cape Verde, Laos (390); Saint Lucia still has no max/min rows.
 
 Site unit: Grenada added to the Caribbean best-time story (14 stations): new rain-table row, March now driest at nine stations, November wettest at six, January and February list counts 9 (of 13), May under-100-mm count 8, December loses Grenada (105.3 mm), Grenada's 1.6 °C range is now the narrowest in the heat section, and a Grenada advisory/emergency row.
+
+## 10 December 2026
+
+DataForSEO keyword_overview (US, English), three calls, $0.04356 in total (logged in api_spend_log.csv).
+
+### Country candidates (volume, KD, intent)
+
+Ghana: ghana time zone 74,000 (KD 17; likely a clock lookup, not a target), ghana currency 8,100 (KD 13), best time to visit ghana 590 (KD 0), ghana plug type 90, ghana weather by month 70. Mongolia: mongolia currency 3,600 (KD 13), best time to visit mongolia 590 (KD 0), mongolia weather by month 140, mongolia plug type 30. Bulgaria: bulgaria currency 6,600 (KD 4), best time to visit bulgaria 110. Denmark: denmark currency 9,900 (KD 4), best time to visit denmark 480, denmark plug type 390, denmark weather by month 320. Others, with no NCEI folder (no Cambodia, Jordan or Kenya files): cambodia currency 8,100, best time to visit morocco 4,400 (has a sheet), jordan currency 2,400, best time to visit sri lanka 1,600 (has a sheet), best time to visit tanzania 1,300 / kenya 1,300 / cambodia 880 / namibia 720 / jordan 720. Also: saudi arabia currency 12,100, nigeria currency 8,100, serbia currency 6,600, bangladesh currency 4,400, kazakhstan and estonia currency 2,400 each, tunisia currency 1,600 and best time 320.
+
+**Picks: Ghana and Bulgaria.** Ghana (currency 8,100, best time 590; Accra 65472, complete temperature and precipitation). Mongolia, the other planned candidate, was **not built**: all nine Mongolian NCEI files we opened (of about 70) leave mean daily maximum and minimum blank (Ulaanbaatar 44292 prints only the daily mean, 5), so the sheet's high/low table would be empty. Denmark (the highest demand, 9,900 + 480 + 390 + 320) was not built for the same reason: the only Copenhagen-area files (Landbohøjskolen 06186, Roskilde 06170) print precipitation or daily mean only, and none of the nine Danish files we opened prints both highs and lows. DMI's own normals are the likely source and were not opened. Bulgaria replaced them (bulgaria currency 6,600, KD 4; Sofia 15614, complete rows, and it is the newest euro-area member, 1 January 2026).
+
+### Story pick, 10 December 2026
+
+15. **warmest places in europe in march** — 720, KD 0, informational. URL: /journal/warmest-places-in-europe-in-march/.
+
+Cluster (all KD 0, informational): warmest places in europe in march 720, warmest country in europe in march 720, warm places in europe in march 720, warmest place in europe in march 260, warmest european cities in march 260, where is warm in europe in march 210, plus europe weather in march 590 (weather-by-month intent, not targeted), best places to visit in europe in march 1,300 (things-to-do intent, not targeted), warmest places in europe in april 320 (next candidate).
+
+Why: it is the planned March companion to the December and February stories, same 39-station method (Venice, Santorini and Dubrovnik cannot be ranked for March; Sofia added). Only Seville passes the March rule (21.5 °C, 46.9 mm); Larnaka misses by 0.1 °C. It does not cannibalise any sheet, list or story: the March month list ranks the world, and no story is about March in Europe.
+
+Rejected: best places to visit in europe in march (1,300) — broader things-to-do intent; warmest places in europe in april (320) — lower volume, queue for next; best time to visit scandinavia (720) — still no Denmark sheet.
+
+Site unit: official driving-side lines added for four left-driving sheets that had none (Bermuda, Fiji, Barbados, US Virgin Islands), which also puts them on /countries-that-drive-on-the-left/.

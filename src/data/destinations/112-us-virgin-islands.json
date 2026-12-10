@@ -8,7 +8,7 @@
   "path": "/us-virgin-islands/",
   "dek": "A US territory. Charlotte Amalie Airport, WMO 78543, on St. Thomas.",
   "paragraphs": [
-    "The US Virgin Islands are a US territory; this is their territory sheet. The reference station is Charlotte Amalie Airport, WMO 78543, height 6 m, on St. Thomas. Christiansted on St. Croix has its own file and was not averaged in. No official driving-side, tipping, or territory emergency-number page was opened on this pass, so those lines are missing.",
+    "The US Virgin Islands are a US territory; this is their territory sheet. The reference station is Charlotte Amalie Airport, WMO 78543, height 6 m, on St. Thomas. Christiansted on St. Croix has its own file and was not averaged in. No official tipping or territory emergency-number page was opened on this pass, so those lines are missing.",
     "The highest average high in the table is 32.1 °C, in July and August. The lowest average low is 23.1 °C, in January and February. The wettest month by the precipitation column is November, at 153.8 mm, and the driest is March, at 47.2 mm."
   ],
   "climate": {
@@ -123,7 +123,14 @@
     "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
     "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs"
   },
-  "driving": null,
+  "driving": {
+    "label": "Driving side",
+    "value": "Left",
+    "detail": "The U.S. Virgin Islands Department of Tourism's travel tips page answers \"Can I drive in the U.S. Virgin Islands?\" with \"We drive on the left side of the road\", and adds that a valid U.S. or foreign licence is accepted for 90 days. This is the tourism department's statement, not statute text.",
+    "asOf": "2026-12-10",
+    "sourceTitle": "U.S. Virgin Islands Department of Tourism, Travel Tips & Frequently Asked Questions",
+    "sourceUrl": "https://www.visitusvi.com/travel-information/travel-tips-frequently-asked-questions/"
+  },
   "tipping": null,
   "water": {
     "label": "Tap water",

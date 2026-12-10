@@ -8,7 +8,7 @@
   "path": "/fiji/",
   "dek": "Nadi Airport, WMO 91680. The main international gateway; January is midsummer.",
   "paragraphs": [
-    "The reference station is Nadi Airport, WMO 91680, height 22 m, on the west side of Viti Levu, where most long-haul flights arrive. Laucala Bay (Suva) and Nausori have their own files and were not averaged in. The station is 17°45′S, so January is midsummer. No official driving-side or tipping page was opened on this pass, so those lines are missing.",
+    "The reference station is Nadi Airport, WMO 91680, height 22 m, on the west side of Viti Levu, where most long-haul flights arrive. Laucala Bay (Suva) and Nausori have their own files and were not averaged in. The station is 17°45′S, so January is midsummer. No official tipping page was opened on this pass, so that line is missing.",
     "The highest average high in the table is 31.5 °C, in February. The lowest average low is 19.2 °C, in July. The wettest month by the precipitation column is January, at 365.2 mm, and the driest is July, at 50.5 mm."
   ],
   "climate": {
@@ -120,7 +120,14 @@
     "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
     "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs"
   },
-  "driving": null,
+  "driving": {
+    "label": "Driving side",
+    "value": "Left",
+    "detail": "Regulation 3 of Fiji's Land Transport (Traffic) Regulations 2000, headed \"Keeping to the left\", says the driver of a vehicle must keep the vehicle as close as practicable to the left or near side of the carriageway, and to the left of the centre of a two-way street, with listed exceptions such as overtaking and right-hand turns. The Fiji laws site shows the regulations as last updated 12 August 2026.",
+    "asOf": "2026-12-10",
+    "sourceTitle": "Fiji Laws, Land Transport (Traffic) Regulations 2000, regulation 3",
+    "sourceUrl": "https://www.laws.gov.fj/api/retrieve_html/LOF.CAP176.TTRFJ00.REG3"
+  },
   "tipping": null,
   "water": {
     "label": "Tap water",

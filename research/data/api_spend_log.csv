@@ -64,3 +64,6 @@ endpoint,cost,note,local_time,utc_time,status_code
 /dataforseo_labs/google/keyword_overview/live,0.01344,keyword_overview n=12 (warmest places in europe december cluster),2026-11-24T07:05:00-08:00,2026-11-24T15:05:00+00:00,20000
 /dataforseo_labs/google/keyword_overview/live,0.0204,keyword_overview n=72 (country picks: 28 NCEI countries without sheets x best time / weather by month + 16 journal candidates),2026-12-09T21:40:10+07:00,2026-12-09T14:40:10+00:00,20000
 /dataforseo_labs/google/keyword_overview/live,0.01536,keyword_overview n=28 (warmest places in europe february/march clusters + Hong Kong/Madagascar fact queries),2026-12-09T21:48:57+07:00,2026-12-09T14:48:57+00:00,20000
+/dataforseo_labs/google/keyword_overview/live,0.01548,keyword_overview n=30 (country candidates: Mongolia/Ghana/Cambodia/Jordan/Kenya/etc currency + best time),2026-12-10T21:41:00+07:00,2026-12-10T14:41:00+00:00,20000
+/dataforseo_labs/google/keyword_overview/live,0.01476,keyword_overview n=24 (country candidates: Denmark/Bulgaria/Nigeria/Saudi Arabia/Serbia/Tunisia etc currency + best time),2026-12-10T21:43:00+07:00,2026-12-10T14:43:00+00:00,20000
+/dataforseo_labs/google/keyword_overview/live,0.01332,keyword_overview n=13 (warmest places in europe in march cluster),2026-12-10T21:52:06+07:00,2026-12-10T14:52:06+00:00,20000

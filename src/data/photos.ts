@@ -1104,4 +1104,20 @@ export const photos: Record<string, PhotoCredit> = {
     licenseUrl: "https://creativecommons.org/licenses/by/2.0",
     page: "https://commons.wikimedia.org/wiki/File:All%C3%A9e_des_Baobabs_near_Morondava,_Madagascar_2.jpg",
   },
+  "ghana": {
+    src: "/photos/ghana.jpg",
+    alt: "Independence Square and the Independence Arch in Accra, Ghana",
+    artist: "Ben Sutherland",
+    license: "CC BY 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0",
+    page: "https://commons.wikimedia.org/wiki/File:Ghana_54th_Pic004_B003.jpg",
+  },
+  "bulgaria": {
+    src: "/photos/bulgaria.jpg",
+    alt: "Alexander Nevsky Cathedral in Sofia, Bulgaria",
+    artist: "acediscovery",
+    license: "CC BY 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/4.0",
+    page: "https://commons.wikimedia.org/wiki/File:Alexander_Nevsky_Cathedral_Sofia.jpg",
+  },
 };
