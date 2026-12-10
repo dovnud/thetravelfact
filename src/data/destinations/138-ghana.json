@@ -1,0 +1,276 @@
+{
+  "order": 138,
+  "id": "ghana",
+  "kind": "country",
+  "name": "Ghana",
+  "countrySlug": "ghana",
+  "countryName": "Ghana",
+  "path": "/ghana/",
+  "dek": "Accra, WMO 65472, at 62 m on the coast. Average highs of 28.4 to 33.0 °C all year, with the heaviest rain in June.",
+  "paragraphs": [
+    "The reference station is Accra, WMO 65472, height 62 m, at 05|36|00 N, 000|10|00 W, on the Gulf of Guinea coast. NOAA NCEI's 1991–2020 collection has 22 Ghana files, including Kumasi, Tamale, Takoradi, Tema, Axim and Bole; none was averaged with Accra. The Ghana Meteorological Agency says rainfall is bimodal in southern Ghana (a major rainy season March to July and a minor one September to November, with a break in August) and unimodal in the north (April to October). Accra is a southern coastal station, so this table is not Kumasi, the forest belt or the north.",
+    "The highest average high in the table is 33.0 °C, in February and March, and the lowest is 28.4 °C, in August. The lowest average low is 22.9 °C, also in August. The wettest month is June, at 189.6 mm; the driest is January, at 11.8 mm. Only May (151.4 mm) and June reach 100 mm, and the file prints an annual total of 798.5 mm, at the low end of the 700 to 2,030 mm range the agency gives for the country's long-term mean annual rainfall. Every month's average high is at least 28.4 °C, so under our month-list rule it is the 30 °C ceiling, more than rain, that decides the month. The temperature rows are built from 27 to 29 years, depending on the month, as the file's NOY row prints."
+  ],
+  "season": [],
+  "climate": {
+    "caption": "Reference station: Accra, WMO 65472, at 62 m on the Gulf of Guinea coast. Kumasi, Tamale, Takoradi and 18 other Ghana files in the NOAA NCEI 1991–2020 collection were not averaged with it. The forest belt and the north are not this table.",
+    "stationName": "Accra",
+    "stationId": "WMO 65472",
+    "period": "1991-2020",
+    "elevation": "62 m",
+    "latitude": "05|36|00|N",
+    "longitude": "000|10|00|W",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "32.6",
+        "low": "24.5",
+        "rain": "11.8",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "33.0",
+        "low": "25.4",
+        "rain": "25.5",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "33.0",
+        "low": "25.4",
+        "rain": "61.1",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "32.7",
+        "low": "25.3",
+        "rain": "87.8",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "31.8",
+        "low": "24.7",
+        "rain": "151.4",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "29.8",
+        "low": "23.8",
+        "rain": "189.6",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "28.6",
+        "low": "23.3",
+        "rain": "63.0",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "28.4",
+        "low": "22.9",
+        "rain": "21.0",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "29.6",
+        "low": "23.4",
+        "rain": "42.9",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "31.1",
+        "low": "23.8",
+        "rain": "80.0",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "32.1",
+        "low": "24.6",
+        "rain": "37.2",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "32.4",
+        "low": "24.7",
+        "rain": "27.2",
+        "precip": null
+      }
+    ],
+    "note": "World Meteorological Organization 1991–2020 climatological standard normals, distributed by NOAA NCEI. Monthly values are copied as printed, with leading spaces removed; a value printed with no leading zero, such as -.3, is shown as -0.3. Whole-number values such as 15 are shown as 15.0.",
+    "sourceTitle": "WMO climate normals 1991-2020, Accra (65472)",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-1-WMO-Normals-9120/Ghana/CSV/Accra_65472.csv",
+    "asOf": "2026-12-10"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Type D and G, 230 V, 50 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026, shows Ghana at 230 V and 50 Hz with plug types D and G. The Ghana Tourism Authority's travel-information page says appliances should operate on or be adaptable to 220 / 240 volts, and that outlets accept 3-pronged, or sometimes 2-pronged, British or Continental European type plugs, or converters.",
+    "asOf": "2026-12-10",
+    "sources": [
+      {
+        "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+        "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs",
+        "asOf": "2026-12-10"
+      },
+      {
+        "sourceTitle": "Ghana Tourism Authority, Travel Information",
+        "sourceUrl": "https://visitghana.com/travel-information/",
+        "asOf": "2026-12-10"
+      }
+    ]
+  },
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "The National Road Safety Authority's head of corporate affairs, Simbiat Wiredu, told the Ghana News Agency in August 2025 that Ghana switched from left-hand to right-hand driving on 4 August 1974, under \"Operation Keep Right\". This is the road safety authority's statement as reported by the state news agency, not the text of a regulation; we did not open the current Road Traffic Regulations.",
+    "asOf": "2026-12-10",
+    "sourceTitle": "Ghana News Agency, 51 Years of Right-Hand Driving: NRSA urges road users to reflect on history, drive responsibly (6 August 2025)",
+    "sourceUrl": "https://gna.org.gh/2025/08/51-years-of-right-hand-driving-nrsa-urges-road-users-to-reflect-on-history-drive-responsibly/"
+  },
+  "tipping": {
+    "label": "Tipping",
+    "value": "Permitted; rarely added to the bill, no percentage given",
+    "detail": "The Ghana Tourism Authority says tipping is permitted in hotels and restaurants, that it is rarely added to the bill, and that where it is not added the quality of service should dictate generosity to the waiter, taxi driver, porter or tour guide. It gives no percentage, so none is printed.",
+    "asOf": "2026-12-10",
+    "sourceTitle": "Ghana Tourism Authority, Travel Information",
+    "sourceUrl": "https://visitghana.com/travel-information/"
+  },
+  "water": {
+    "label": "Tap water",
+    "value": "No yes-or-no line from CDC",
+    "detail": "CDC's traveler page for Ghana, last reviewed November 9, 2026, does not say whether tap water is safe or unsafe. It says food and water standards around the world vary based on the destination, that standards may also differ within a country, and that risk may change depending on the activity. It recommends typhoid vaccine for most travelers and says schistosomiasis, spread in fresh water, is found in Ghana, so travelers should avoid swimming in fresh, unchlorinated water such as lakes, ponds or rivers. This line is not a yes or a no.",
+    "asOf": "2026-12-10",
+    "sources": [
+      {
+        "sourceTitle": "CDC Travelers' Health, Ghana",
+        "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/ghana",
+        "asOf": "2026-12-10"
+      }
+    ]
+  },
+  "currency": {
+    "label": "Currency",
+    "value": "Ghana Cedi (GHS)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives Ghana the currency name Ghana Cedi and the code GHS, with 2 decimal places as printed in the list.",
+    "asOf": "2026-12-10",
+    "sourceTitle": "ISO 4217 currency list (SIX)",
+    "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml"
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "Africa/Accra",
+    "detail": "IANA's zone.tab gives Ghana one row, Africa/Accra. zone1970.tab puts Ghana on the Africa/Abidjan row it shares with Côte d'Ivoire, Burkina Faso, Gambia, Guinea, Iceland, Mali, Mauritania, Saint Helena, Sierra Leone, Senegal and Togo, and the backward file links Africa/Accra to Africa/Abidjan. The sheet prints the zone.tab name.",
+    "asOf": "2026-12-10",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-10"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-10"
+      },
+      {
+        "sourceTitle": "IANA tzdb backward",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/backward",
+        "asOf": "2026-12-10"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Ghana Immigration Service (eVisa portal)",
+    "url": "https://evisa.immigration.gov.gh/",
+    "note": "The official Ghana eVisa portal, which describes itself as operated by the Ghana Immigration Service in collaboration with the Ministry of Foreign Affairs. We do not restate a visa rule or fee.",
+    "asOf": "2026-12-10"
+  },
+  "bestTime": {
+    "intro": "Month by month for Accra, from the table above (1991–2020, 62 m), the Ghana Meteorological Agency's seasons for southern Ghana, and CDC's meningitis-belt and yellow-fever notes. The rule line is our month-list test, not a recommendation: it rewards an average high of 20–30 °C and under 100 mm, and Accra clears it only in July, August and September (28.6, 28.4 and 29.6 °C, with 63.0, 21.0 and 42.9 mm). January to May and October to December have rain under 100 mm but an average high above 30 °C; June is under 30 °C and over 100 mm. The agency's dry season, Harmattan, runs December to February and brings dust and reduced visibility. Accra is on the coast: Kumasi and the north have different rain patterns, and the north has a single rainy season from April to October, according to the agency. CDC recommends yellow fever vaccine for all travelers aged 9 months or older, and says Ghana requires it for all arriving travelers aged 9 months or older; see the health line on this sheet.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 32.6 °C, low 24.5 °C, 11.8 mm. The driest month in the Accra table. Fails our month-list rule on heat: the average high is above 30 °C. Inside the December-to-February Harmattan dry season, which the Ghana Meteorological Agency says is dominated by dry north-easterly winds that carry dust and affect visibility. CDC puts the meningitis-belt season, for the areas of Ghana in the belt, at roughly December to June."
+      },
+      {
+        "month": "February",
+        "note": "Average high 33.0 °C, low 25.4 °C, 25.5 mm. Tied with March for the highest average high and the highest average low in the table. Fails our month-list rule on heat: the average high is above 30 °C. Inside the December-to-February Harmattan dry season, which the Ghana Meteorological Agency says is dominated by dry north-easterly winds that carry dust and affect visibility. CDC puts the meningitis-belt season, for the areas of Ghana in the belt, at roughly December to June."
+      },
+      {
+        "month": "March",
+        "note": "Average high 33.0 °C, low 25.4 °C, 61.1 mm. Tied with February for the highest average high and the highest average low in the table. Fails our month-list rule on heat: the average high is above 30 °C. Inside the March-to-July major rainy season the Ghana Meteorological Agency gives for southern Ghana. CDC puts the meningitis-belt season, for the areas of Ghana in the belt, at roughly December to June. The agency says temperatures in Ghana typically peak in March, and that the long-term mean onset of rains in southern Ghana is 18 March."
+      },
+      {
+        "month": "April",
+        "note": "Average high 32.7 °C, low 25.3 °C, 87.8 mm. Fails our month-list rule on heat: the average high is above 30 °C. Inside the March-to-July major rainy season the Ghana Meteorological Agency gives for southern Ghana. CDC puts the meningitis-belt season, for the areas of Ghana in the belt, at roughly December to June."
+      },
+      {
+        "month": "May",
+        "note": "Average high 31.8 °C, low 24.7 °C, 151.4 mm. Fails our month-list rule on both heat (above 30 °C) and precipitation (100 mm or more). Inside the March-to-July major rainy season the Ghana Meteorological Agency gives for southern Ghana. CDC puts the meningitis-belt season, for the areas of Ghana in the belt, at roughly December to June."
+      },
+      {
+        "month": "June",
+        "note": "Average high 29.8 °C, low 23.8 °C, 189.6 mm. The wettest month in the table. Fails our month-list rule on precipitation: 100 mm or more. Inside the March-to-July major rainy season the Ghana Meteorological Agency gives for southern Ghana. CDC puts the meningitis-belt season, for the areas of Ghana in the belt, at roughly December to June."
+      },
+      {
+        "month": "July",
+        "note": "Average high 28.6 °C, low 23.3 °C, 63.0 mm. Passes our month-list rule (average high 20–30 °C, under 100 mm). Inside the March-to-July major rainy season the Ghana Meteorological Agency gives for southern Ghana."
+      },
+      {
+        "month": "August",
+        "note": "Average high 28.4 °C, low 22.9 °C, 21.0 mm. The lowest average high and the lowest average low in the table. Passes our month-list rule (average high 20–30 °C, under 100 mm). This is the month the Ghana Meteorological Agency calls the \"little dry season\", a break in the southern rains, and says temperatures in Ghana are typically lowest in August; it adds that most places in the south did not have a little dry season in 2023."
+      },
+      {
+        "month": "September",
+        "note": "Average high 29.6 °C, low 23.4 °C, 42.9 mm. Passes our month-list rule (average high 20–30 °C, under 100 mm). Inside the September-to-November minor rainy season the Ghana Meteorological Agency gives for southern Ghana."
+      },
+      {
+        "month": "October",
+        "note": "Average high 31.1 °C, low 23.8 °C, 80.0 mm. Fails our month-list rule on heat: the average high is above 30 °C. Inside the September-to-November minor rainy season the Ghana Meteorological Agency gives for southern Ghana."
+      },
+      {
+        "month": "November",
+        "note": "Average high 32.1 °C, low 24.6 °C, 37.2 mm. Fails our month-list rule on heat: the average high is above 30 °C. Inside the September-to-November minor rainy season the Ghana Meteorological Agency gives for southern Ghana."
+      },
+      {
+        "month": "December",
+        "note": "Average high 32.4 °C, low 24.7 °C, 27.2 mm. Fails our month-list rule on heat: the average high is above 30 °C. Inside the December-to-February Harmattan dry season, which the Ghana Meteorological Agency says is dominated by dry north-easterly winds that carry dust and affect visibility. CDC puts the meningitis-belt season, for the areas of Ghana in the belt, at roughly December to June."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Accra (65472)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-1-WMO-Normals-9120/Ghana/CSV/Accra_65472.csv",
+        "asOf": "2026-12-10"
+      },
+      {
+        "sourceTitle": "Ghana Meteorological Agency, State of the Climate: Ghana 2023",
+        "sourceUrl": "https://www.meteo.gov.gh/documents/4835/State_of_the_climate_Ghana_2023.pdf",
+        "asOf": "2026-12-10"
+      },
+      {
+        "sourceTitle": "Ghana Meteorological Agency, Climate Atlas: Climate Change in Ghana",
+        "sourceUrl": "https://www.meteo.gov.gh/climate-atlas/climate-change/",
+        "asOf": "2026-12-10"
+      },
+      {
+        "sourceTitle": "CDC Travelers' Health, Ghana",
+        "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/ghana",
+        "asOf": "2026-12-10"
+      }
+    ],
+    "asOf": "2026-12-10"
+  }
+}

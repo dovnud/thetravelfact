@@ -8,7 +8,7 @@
   "path": "/barbados/",
   "dek": "Charnocks, WMO 78954. The only Barbados file.",
   "paragraphs": [
-    "The only station in the Barbados submission is Charnocks, WMO 78954, height 56 m. No official driving-side or tipping page was opened on this pass, so those lines are missing.",
+    "The only station in the Barbados submission is Charnocks, WMO 78954, height 56 m. No official tipping page was opened on this pass, so that line is missing.",
     "The highest average high in the table is 31.0 °C, in September. The lowest average low is 23.0 °C, in February. The wettest month by the precipitation column is October, at 173.8 mm, and the driest is March, at 37.7 mm."
   ],
   "climate": {
@@ -123,7 +123,14 @@
     "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
     "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs"
   },
-  "driving": null,
+  "driving": {
+    "label": "Driving side",
+    "value": "Left",
+    "detail": "Barbados's Road Traffic Regulations, 1984 (Cap. 295), regulation 31(5), say a driver of a motor vehicle must at all times keep the vehicle on the left of the road, unless prevented by some sufficient cause or directed otherwise by traffic signs, and must keep to the right or off side of other vehicles when overtaking. The text is the consolidated regulations (L.R.O. 2007) published by the Barbados Supreme Court's law site; we did not check later amendments.",
+    "asOf": "2026-12-10",
+    "sourceTitle": "Barbados Road Traffic Regulations, 1984 (Cap. 295), regulation 31",
+    "sourceUrl": "https://www.barbadoslawcourts.gov.bb/assets/content/pdfs/subsidiary_legislation_of_barbados/RoadTraffiicRegulations%2C1984Cap295%27I.pdf"
+  },
   "tipping": null,
   "water": {
     "label": "Tap water",

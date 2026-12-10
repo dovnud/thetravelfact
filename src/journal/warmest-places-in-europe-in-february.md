@@ -154,7 +154,7 @@ Not by beach standards. Our [month lists](/best-places-to-visit-in-february/) us
 
 What changes if you can move the dates:
 
-- **Wait for March, and Seville passes.** Its March average high is **21.5 °C**, with 46.9 mm of rain, and it is the only European station on our sheets on the [March list](/best-places-to-visit-in-march/). Larnaka misses by a tenth of a degree, at 19.9 °C with 30.3 mm; Valencia averages 19.3 °C and Lisbon 18.9 °C.
+- **Wait for March, and Seville passes** (full ranking in our [March story](/journal/warmest-places-in-europe-in-march/)). Its March average high is **21.5 °C**, with 46.9 mm of rain, and it is the only European station on our sheets on the [March list](/best-places-to-visit-in-march/). Larnaka misses by a tenth of a degree, at 19.9 °C with 30.3 mm; Valencia averages 19.3 °C and Lisbon 18.9 °C.
 - **By April, the south opens up.** Seville averages 23.7 °C, Larnaka 23.0 °C, Valencia 21.1 °C, Lisbon 20.4 °C and Palma 20.3 °C in April, all with under 100 mm; see the [April list](/best-places-to-visit-in-april/).
 - **Or go earlier.** Larnaka's December, at 18.9 °C, is warmer than any February on our European sheets; Seville's December is 1.4 °C cooler than its February. The [December story](/journal/warmest-places-in-europe-in-december/) has that ranking.
 
