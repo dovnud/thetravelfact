@@ -597,3 +597,25 @@ Why: it is the planned March companion to the December and February stories, sam
 Rejected: best places to visit in europe in march (1,300) — broader things-to-do intent; warmest places in europe in april (320) — lower volume, queue for next; best time to visit scandinavia (720) — still no Denmark sheet.
 
 Site unit: official driving-side lines added for four left-driving sheets that had none (Bermuda, Fiji, Barbados, US Virgin Islands), which also puts them on /countries-that-drive-on-the-left/.
+
+## 11 December 2026
+
+DataForSEO keyword_overview (US, English), one call, $0.01452 (logged in api_spend_log.csv).
+
+### Country candidates (volume, KD, intent)
+
+Serbia: serbia currency 6,600 (KD 1), serbia weather 1,300 (KD 5), best time to visit serbia 110, serbia plug type 20. Uzbekistan: uzbekistan currency 2,900 (KD 0), best time to visit uzbekistan 590 (KD 0). Georgia (country): georgia country currency 2,400 (KD 12), best time to visit georgia country 590. Tunisia: tunisia currency 1,600 (KD 6), best time to visit tunisia 320, tunisia plug type 90, tunisia weather by month 70. Denmark: denmark currency 9,900 (KD 4), best time to visit denmark 480. Not in the database: does tunisia drive on the left, is tap water safe in tunisia.
+
+**Picks: Serbia and Uzbekistan.** Serbia (6,600 + 1,300 + 110; Beograd 13274, complete temperature, precipitation and sunshine rows) and Uzbekistan (2,900 + 590; Tashkent 38457, complete rows, 30 years each). Georgia (Tbilisi 37445, complete) and Tunisia (Tunis-Carthage 60715) are next. Denmark still needs DMI normals; not opened this run.
+
+### Story pick, 11 December 2026
+
+16. **warmest places in europe in april** — 320, KD 0, informational. URL: /journal/warmest-places-in-europe-in-april/.
+
+Cluster (all KD 0, informational): warmest country in europe in april 390, warmest places in europe in april 320, warm places in europe in april 320, where is warm in europe in april 170, warmest place in europe in april 110, plus europe weather in april 480 (weather-by-month intent, not targeted) and best places to visit in europe in april 1,000 (things-to-do intent, not targeted). warmest european cities in april was not in the database.
+
+Why: the April companion to the December, February and March stories, same method, now 41 stations (Venice rankable again; Belgrade added). Six stations pass the April rule (Seville, Larnaka, Valencia, Lisbon, Palma, Florence at exactly 20.00 °C); Podgorica is fourth on warmth but fails on rain (136.1 mm). No cannibalization: the April month list is global and rule-based; the Europe story gives April one row; the March story is a different month and now links here from its April bullet.
+
+Rejected: best places to visit in europe in april (1,000) — things-to-do intent we have no data for; europe weather in april (480) — weather-by-month intent better served by the sheets.
+
+Site unit: Sofia and Belgrade added to the Europe best-time story (42 rated stations; May 24, June 30, July 26, August 23, September 22) with a new Sofia-and-Belgrade section; Accra and Antananarivo added to the Africa best-time story (nine stations; October and July now tie at six, so the title and short answer changed from "October and November" to "October, then July").

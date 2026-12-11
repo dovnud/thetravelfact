@@ -1,0 +1,254 @@
+{
+  "order": 140,
+  "id": "serbia",
+  "kind": "country",
+  "name": "Serbia",
+  "countrySlug": "serbia",
+  "countryName": "Serbia",
+  "path": "/serbia/",
+  "dek": "Beograd, WMO 13274, at 132 m. Summer highs near 30 °C in July and August, a January low just below freezing, and the Serbian dinar.",
+  "paragraphs": [
+    "The reference station is Beograd (Belgrade), WMO 13274, height 132 m, at 44|47|54 N, 20|27|53 E, in the capital. NOAA NCEI's 1991–2020 collection has three Serbia files: Beograd, Niš and Novi Sad. Niš and Novi Sad were not averaged with Beograd, so this table is Belgrade, not the south or Vojvodina, and not the mountains, which have no file in the collection. The Beograd file does not print a years-of-record row, so the sheet does not say how many years each month is built from.",
+    "The highest average high in the table is 29.7 °C, in August, and the lowest is 5.2 °C, in January. January is the only month with an average low below freezing, at −0.7 °C. The wettest month is June, at 95.6 mm, and the driest is February, at 43.5 mm; the annual total is 699.1 mm. The file also prints 2,182.8 hours of sunshine a year, from 67.0 hours in December to 298.7 in July. Under our month-list rule five months clear the bar, May to September. The National Tourism Organisation of Serbia says water from the public water supply system is safe to drink; CDC's page gives no yes-or-no line, and both are printed. No official tipping page was found on this pass, so there is no tipping line."
+  ],
+  "season": [],
+  "climate": {
+    "caption": "Reference station: Beograd, WMO 13274, at 132 m in the capital. Niš and Novi Sad, the other two Serbia files in the NOAA NCEI 1991–2020 collection, were not averaged with it.",
+    "stationName": "Beograd",
+    "stationId": "WMO 13274",
+    "period": "1991-2020",
+    "elevation": "132 m",
+    "latitude": "44|47|54|N",
+    "longitude": "20|27|53|E",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "5.2",
+        "low": "-0.7",
+        "rain": "47.9",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "7.8",
+        "low": "0.6",
+        "rain": "43.5",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "13.1",
+        "low": "4.2",
+        "rain": "48.7",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "18.8",
+        "low": "8.8",
+        "rain": "51.5",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "23.6",
+        "low": "13.2",
+        "rain": "72.4",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "27.1",
+        "low": "16.7",
+        "rain": "95.6",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "29.3",
+        "low": "18.4",
+        "rain": "66.6",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "29.7",
+        "low": "18.5",
+        "rain": "55.1",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "24.3",
+        "low": "14.1",
+        "rain": "58.6",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "18.7",
+        "low": "9.4",
+        "rain": "54.8",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "12.2",
+        "low": "5.1",
+        "rain": "49.6",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "6.1",
+        "low": "0.5",
+        "rain": "54.8",
+        "precip": null
+      }
+    ],
+    "note": "World Meteorological Organization 1991–2020 climatological standard normals, distributed by NOAA NCEI. Monthly values are copied as printed, with leading spaces removed; a value printed with no leading zero, such as -.3, is shown as -0.3. Whole-number values such as 15 are shown as 15.0.",
+    "sourceTitle": "WMO climate normals 1991-2020, Beograd (13274)",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-6-WMO-Normals-9120/Serbia/CSV/Beograd_13274.csv",
+    "asOf": "2026-12-11"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Type C and F, 230 V, 50 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026, shows Serbia at 230 V and 50 Hz with plug types C and F.",
+    "asOf": "2026-12-11",
+    "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+    "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs"
+  },
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "Article 35 of Serbia's Law on Road Traffic Safety (Zakon o bezbednosti saobraćaja na putevima) says a vehicle moves on the right side of the carriageway in its direction of travel (\"Vozilo se kreće desnom stranom kolovoza u smeru kretanja\") and that the driver keeps as close to the right edge as is safe. Paragraph 3 lets drivers in built-up areas with two or more lanes in one direction use a lane that is not next to the right edge if they do not obstruct traffic behind them. The text is the Paragraf.rs consolidation (Službeni glasnik RS 41/2009 through 19/2025), not the official gazette; the government's legal-information portal did not render the text for our fetcher on 11 December 2026.",
+    "asOf": "2026-12-11",
+    "sourceTitle": "Paragraf.rs, Zakon o bezbednosti saobraćaja na putevima, član 35",
+    "sourceUrl": "https://www.paragraf.rs/propisi/zakon_o_bezbednosti_saobracaja_na_putevima.html"
+  },
+  "tipping": null,
+  "water": {
+    "label": "Tap water",
+    "value": "Serbia's tourism office says safe; CDC gives no yes-or-no line",
+    "detail": "CDC's traveler page for Serbia, last reviewed August 25, 2026, does not say whether tap water is safe or unsafe. It says food and water standards around the world vary based on the destination, that standards may also differ within a country, and that risk may change depending on the activity. The National Tourism Organisation of Serbia's service-information page says: \"Water from the public water supply system is safe to drink\". The two are printed side by side and not merged; this page does not turn either into medical advice.",
+    "asOf": "2026-12-11",
+    "sources": [
+      {
+        "sourceTitle": "CDC Travelers' Health, Serbia",
+        "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/serbia",
+        "asOf": "2026-12-11"
+      },
+      {
+        "sourceTitle": "National Tourism Organisation of Serbia, Service information",
+        "sourceUrl": "https://www.serbia.travel/en/service-information-2/",
+        "asOf": "2026-12-11"
+      }
+    ]
+  },
+  "currency": {
+    "label": "Currency",
+    "value": "Serbian dinar (RSD)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives Serbia the currency name Serbian Dinar and the code RSD, with 2 decimal places as printed in the list. The National Tourism Organisation of Serbia also says the official currency is RSD.",
+    "asOf": "2026-12-11",
+    "sources": [
+      {
+        "sourceTitle": "ISO 4217 currency list (SIX)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2026-12-11"
+      },
+      {
+        "sourceTitle": "National Tourism Organisation of Serbia, Service information",
+        "sourceUrl": "https://www.serbia.travel/en/service-information-2/",
+        "asOf": "2026-12-11"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "Europe/Belgrade",
+    "detail": "IANA's zone.tab gives Serbia one row, Europe/Belgrade. In zone1970.tab the same Europe/Belgrade row is shared by Serbia, Bosnia and Herzegovina, Croatia, Montenegro, North Macedonia and Slovenia. The sheet prints that name.",
+    "asOf": "2026-12-11",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-11"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-11"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Ministry of Foreign Affairs of the Republic of Serbia",
+    "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime",
+    "note": "The Ministry of Foreign Affairs' visa-regime page, which lets you search by country of citizenship. The National Tourism Organisation of Serbia points to the same ministry for visa questions. We do not restate a visa rule.",
+    "asOf": "2026-12-11"
+  },
+  "bestTime": {
+    "intro": "Month by month for Belgrade, from the table above (1991–2020, 132 m). No national weather-service seasons page was opened on this pass, so each month is the table, the file's sunshine row where it adds something, and our month-list rule only. The rule line is our month-list test, not a recommendation: it rewards an average high of 20–30 °C and under 100 mm, and in Belgrade May to September clear both; June is the wettest of them, at 95.6 mm. April (18.8 °C) and October (18.7 °C) are dry enough and just too cool. Niš, Novi Sad and the mountains are not this table.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 5.2 °C, low -0.7 °C, 47.9 mm. The lowest average high and the only month with an average low below freezing in the Belgrade table. Fails our month-list rule on temperature: the average high is below 20 °C."
+      },
+      {
+        "month": "February",
+        "note": "Average high 7.8 °C, low 0.6 °C, 43.5 mm. The driest month in the table. Fails our month-list rule on temperature: the average high is below 20 °C."
+      },
+      {
+        "month": "March",
+        "note": "Average high 13.1 °C, low 4.2 °C, 48.7 mm. Fails our month-list rule on temperature: the average high is below 20 °C."
+      },
+      {
+        "month": "April",
+        "note": "Average high 18.8 °C, low 8.8 °C, 51.5 mm. Fails our month-list rule on temperature: the average high is below 20 °C."
+      },
+      {
+        "month": "May",
+        "note": "Average high 23.6 °C, low 13.2 °C, 72.4 mm. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "June",
+        "note": "Average high 27.1 °C, low 16.7 °C, 95.6 mm. The wettest month in the table. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "July",
+        "note": "Average high 29.3 °C, low 18.4 °C, 66.6 mm. The sunniest month in the file, at 298.7 hours of sunshine. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "August",
+        "note": "Average high 29.7 °C, low 18.5 °C, 55.1 mm. The highest average high and the highest average low in the table. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "September",
+        "note": "Average high 24.3 °C, low 14.1 °C, 58.6 mm. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "October",
+        "note": "Average high 18.7 °C, low 9.4 °C, 54.8 mm. Fails our month-list rule on temperature: the average high is below 20 °C."
+      },
+      {
+        "month": "November",
+        "note": "Average high 12.2 °C, low 5.1 °C, 49.6 mm. Fails our month-list rule on temperature: the average high is below 20 °C."
+      },
+      {
+        "month": "December",
+        "note": "Average high 6.1 °C, low 0.5 °C, 54.8 mm. The darkest month in the file, at 67.0 hours of sunshine. Fails our month-list rule on temperature: the average high is below 20 °C."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Beograd (13274)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-6-WMO-Normals-9120/Serbia/CSV/Beograd_13274.csv",
+        "asOf": "2026-12-11"
+      }
+    ],
+    "asOf": "2026-12-11"
+  }
+}

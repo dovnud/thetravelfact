@@ -1,0 +1,264 @@
+{
+  "order": 141,
+  "id": "uzbekistan",
+  "kind": "country",
+  "name": "Uzbekistan",
+  "countrySlug": "uzbekistan",
+  "countryName": "Uzbekistan",
+  "path": "/uzbekistan/",
+  "dek": "Tashkent, WMO 38457, at 477 m. A July average high of 36 °C, 2.1 mm of rain in August, a spring and autumn window, and the Uzbekistan sum.",
+  "paragraphs": [
+    "The reference station is Tashkent, WMO 38457, height 477 m, at 41|20|00 N, 69|18|00 E, in the capital. NOAA NCEI's 1991–2020 collection has 32 Uzbekistan files, including Samarkand, Bukhara and Andijan; none was averaged with Tashkent. So this table is the capital, not Samarkand, Bukhara, Khiva or the mountains. Every temperature and precipitation month in the file is built from 30 years.",
+    "The highest average high in the table is 36.0 °C, in July, and the lowest is 7.3 °C, in January. The average low is below freezing in January (−1.2 °C) and December (−0.1 °C). The wettest month is February, at 72.1 mm, and the driest is August, at 2.1 mm; the annual total is 458 mm, and June to September together get 26.9 mm. The file prints 2,755.6 hours of sunshine a year. Under our month-list rule four months clear the bar: April, May, September and October. June, July and August fail on heat, with average highs above 30 °C. The Uzbekistan.travel portal calls spring and autumn the \"velvet season\". No official tipping page was found on this pass, so there is no tipping line."
+  ],
+  "season": [],
+  "climate": {
+    "caption": "Reference station: Tashkent, WMO 38457, at 477 m in the capital. Samarkand, Bukhara and 29 other Uzbekistan files in the NOAA NCEI 1991–2020 collection were not averaged with it.",
+    "stationName": "Tashkent",
+    "stationId": "WMO 38457",
+    "period": "1991-2020",
+    "elevation": "477 m",
+    "latitude": "41|20|00|N",
+    "longitude": "69|18|00|E",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "7.3",
+        "low": "-1.2",
+        "rain": "54.9",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "9.7",
+        "low": "0.2",
+        "rain": "72.1",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "16.2",
+        "low": "5.5",
+        "rain": "66.4",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "22.3",
+        "low": "10.1",
+        "rain": "63.3",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "28.1",
+        "low": "14.3",
+        "rain": "41.1",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "33.6",
+        "low": "18.5",
+        "rain": "16.8",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "36.0",
+        "low": "20.1",
+        "rain": "3.4",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "34.8",
+        "low": "18.4",
+        "rain": "2.1",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "29.6",
+        "low": "13.4",
+        "rain": "4.6",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "22.2",
+        "low": "8.3",
+        "rain": "23.7",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "14.2",
+        "low": "3.7",
+        "rain": "51.2",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "8.7",
+        "low": "-0.1",
+        "rain": "58.4",
+        "precip": null
+      }
+    ],
+    "note": "World Meteorological Organization 1991–2020 climatological standard normals, distributed by NOAA NCEI. Monthly values are copied as printed, with leading spaces removed; a value printed with no leading zero, such as -.3, is shown as -0.3. Whole-number values such as 15 are shown as 15.0.",
+    "sourceTitle": "WMO climate normals 1991-2020, Tashkent (38457)",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-2-WMO-Normals-9120/Uzbekistan/CSV/Tashkent_38457.csv",
+    "asOf": "2026-12-11"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Type C and I, 220 V, 50 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026, shows Uzbekistan at 220 V and 50 Hz with plug types C and I. The sheet prints the list as it reads.",
+    "asOf": "2026-12-11",
+    "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+    "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs"
+  },
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "Item 2 of Uzbekistan's Road Traffic Rules, approved by Cabinet of Ministers Resolution No. 172 of 12 April 2022 and in force from 1 May 2022, says right-hand traffic is established on the roads of the Republic of Uzbekistan (\"установлен правосторонний порядок движения транспортных средств\"). The Law on Road Traffic (ZRU-900, 19 January 2024) says the same. The text is the Russian version on Lex.uz, the national legislation database.",
+    "asOf": "2026-12-11",
+    "sourceTitle": "Lex.uz, Cabinet of Ministers Resolution No. 172 of 12 April 2022, Road Traffic Rules",
+    "sourceUrl": "https://lex.uz/ru/docs/5953887"
+  },
+  "tipping": null,
+  "water": {
+    "label": "Tap water",
+    "value": "No yes-or-no line from CDC; the tourism portal says not to drink raw water",
+    "detail": "CDC's traveler page for Uzbekistan, last reviewed August 25, 2026, does not say whether tap water is safe or unsafe. It says food and water standards around the world vary based on the destination, that standards may also differ within a country, and that risk may change depending on the activity. The Uzbekistan.travel portal's hygiene advice says \"do not drink raw water, especially from open reservoirs\". The two are printed side by side and not merged; neither is a ruling on Tashkent's mains supply, and this page does not turn either into medical advice.",
+    "asOf": "2026-12-11",
+    "sources": [
+      {
+        "sourceTitle": "CDC Travelers' Health, Uzbekistan",
+        "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/uzbekistan",
+        "asOf": "2026-12-11"
+      },
+      {
+        "sourceTitle": "Uzbekistan.travel (National PR-centre), Travel tips",
+        "sourceUrl": "https://uzbekistan.travel/en/i/travel-tips/",
+        "asOf": "2026-12-11"
+      }
+    ]
+  },
+  "currency": {
+    "label": "Currency",
+    "value": "Uzbekistan sum (UZS)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives Uzbekistan the currency name Uzbekistan Sum and the code UZS, with 2 decimal places as printed in the list. The Uzbekistan.travel portal gives the monetary unit as the sum.",
+    "asOf": "2026-12-11",
+    "sources": [
+      {
+        "sourceTitle": "ISO 4217 currency list (SIX)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2026-12-11"
+      },
+      {
+        "sourceTitle": "Uzbekistan.travel (National PR-centre), Travel tips",
+        "sourceUrl": "https://uzbekistan.travel/en/i/travel-tips/",
+        "asOf": "2026-12-11"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "Asia/Tashkent",
+    "detail": "IANA's zone.tab and zone1970.tab each give Uzbekistan two rows: Asia/Tashkent, commented \"Uzbekistan (east)\", and Asia/Samarkand, commented \"Uzbekistan (west)\". The sheet prints Asia/Tashkent, the capital's zone, and names both. The Uzbekistan.travel portal gives the time zone as UTC +5.",
+    "asOf": "2026-12-11",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-11"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-11"
+      },
+      {
+        "sourceTitle": "Uzbekistan.travel (National PR-centre), Travel tips",
+        "sourceUrl": "https://uzbekistan.travel/en/i/travel-tips/",
+        "asOf": "2026-12-11"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Uzbekistan.travel (National PR-centre), Travel tips: Visa",
+    "url": "https://uzbekistan.travel/en/i/travel-tips/",
+    "note": "The Uzbekistan.travel portal's visa section, which points to the government e-visa site, e-visa.gov.uz, and to the visa-free list. e-visa.gov.uz did not answer from our fetcher on 11 December 2026, and the Foreign Ministry's visa-free page did not render, so neither is linked directly. We do not restate a visa rule.",
+    "asOf": "2026-12-11"
+  },
+  "bestTime": {
+    "intro": "Month by month for Tashkent, from the table above (1991–2020, 477 m). The Uzbekistan.travel portal calls spring and autumn the \"velvet season\" and names two chillya periods, 40 days of summer heat from after June 20 to early August and the coldest stretch from mid-December to almost the end of January; those lines are the portal's, and the numbers are the station file's. The rule line is our month-list test, not a recommendation: it rewards an average high of 20–30 °C and under 100 mm, and in Tashkent April, May, September and October clear both. June to August fail on heat; November to March are too cool. Samarkand, Bukhara, Khiva and the mountains are not this table.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 7.3 °C, low -1.2 °C, 54.9 mm. The lowest average high and the lowest average low in the Tashkent table; the average low is below freezing. The Uzbekistan.travel portal puts the winter chillya, the coldest period, from mid-December to almost the end of January. Fails our month-list rule on temperature: the average high is below 20 °C."
+      },
+      {
+        "month": "February",
+        "note": "Average high 9.7 °C, low 0.2 °C, 72.1 mm. The wettest month in the table. Fails our month-list rule on temperature: the average high is below 20 °C."
+      },
+      {
+        "month": "March",
+        "note": "Average high 16.2 °C, low 5.5 °C, 66.4 mm. Fails our month-list rule on temperature: the average high is below 20 °C."
+      },
+      {
+        "month": "April",
+        "note": "Average high 22.3 °C, low 10.1 °C, 63.3 mm. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "May",
+        "note": "Average high 28.1 °C, low 14.3 °C, 41.1 mm. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "June",
+        "note": "Average high 33.6 °C, low 18.5 °C, 16.8 mm. The Uzbekistan.travel portal says the summer chillya, 40 days of sweltering, windless heat, starts after June 20. Fails our month-list rule on heat: the average high is above 30 °C."
+      },
+      {
+        "month": "July",
+        "note": "Average high 36.0 °C, low 20.1 °C, 3.4 mm. The highest average high and the highest average low in the table, and the sunniest month in the file, at 386.5 hours of sunshine. Inside the summer chillya, which the Uzbekistan.travel portal describes as 40 days of sweltering, windless heat starting after June 20 and ending in early August. Fails our month-list rule on heat: the average high is above 30 °C."
+      },
+      {
+        "month": "August",
+        "note": "Average high 34.8 °C, low 18.4 °C, 2.1 mm. The driest month in the table, at 2.1 mm. Fails our month-list rule on heat: the average high is above 30 °C."
+      },
+      {
+        "month": "September",
+        "note": "Average high 29.6 °C, low 13.4 °C, 4.6 mm. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "October",
+        "note": "Average high 22.2 °C, low 8.3 °C, 23.7 mm. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "November",
+        "note": "Average high 14.2 °C, low 3.7 °C, 51.2 mm. Fails our month-list rule on temperature: the average high is below 20 °C."
+      },
+      {
+        "month": "December",
+        "note": "Average high 8.7 °C, low -0.1 °C, 58.4 mm. The average low is below freezing. The Uzbekistan.travel portal puts the winter chillya, the coldest period, from mid-December to almost the end of January. Fails our month-list rule on temperature: the average high is below 20 °C."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Tashkent (38457)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-2-WMO-Normals-9120/Uzbekistan/CSV/Tashkent_38457.csv",
+        "asOf": "2026-12-11"
+      },
+      {
+        "sourceTitle": "Uzbekistan.travel (National PR-centre), Travel tips",
+        "sourceUrl": "https://uzbekistan.travel/en/i/travel-tips/",
+        "asOf": "2026-12-11"
+      }
+    ],
+    "asOf": "2026-12-11"
+  }
+}

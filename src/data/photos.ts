@@ -1120,4 +1120,20 @@ export const photos: Record<string, PhotoCredit> = {
     licenseUrl: "https://creativecommons.org/licenses/by/4.0",
     page: "https://commons.wikimedia.org/wiki/File:Alexander_Nevsky_Cathedral_Sofia.jpg",
   },
+  "serbia": {
+    src: "/photos/serbia.jpg",
+    alt: "The Sava river in Belgrade, seen from the Kalemegdan fortress",
+    artist: "Petar Milo\u0161evi\u0107",
+    license: "CC BY 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/3.0",
+    page: "https://commons.wikimedia.org/wiki/File:Sava_river_in_Belgrade,_view_from_Kalemegdan_fortress.jpg",
+  },
+  "uzbekistan": {
+    src: "/photos/uzbekistan.jpg",
+    alt: "The Registan in Samarkand, Uzbekistan",
+    artist: "Bernard Gagnon",
+    license: "CC0 1.0",
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+    page: "https://commons.wikimedia.org/wiki/File:Registan_01.jpg",
+  },
 };
