@@ -2146,5 +2146,57 @@
    "sourceTitle": "GOV.UK FCDO travel advice, Bulgaria: Getting help",
    "sourceUrl": "https://www.gov.uk/foreign-travel-advice/bulgaria/getting-help"
   }
+ },
+ "serbia": {
+  "advisory": {
+   "label": "Travel advisory",
+   "value": "Level 2: Exercise Increased Caution",
+   "detail": "The U.S. Department of State's travel advisory for Serbia is Level 2, \"Exercise Increased Caution\", due to crime. The State Department's feed dates this advisory 27 August 2026. It says crime can occur anywhere in Serbia and police may take longer to respond than they do in the United States; that violence associated with organized crime and high-profile sporting events is common; and that petty crime is common, especially in popular tourist locations, with most crimes against foreigners being crimes of opportunity such as purse snatching and pickpocketing. Levels run from 1 (exercise normal precautions) to 4 (do not travel).",
+   "asOf": "2026-12-11",
+   "sourceTitle": "U.S. Department of State, Serbia Travel Advisory",
+   "sourceUrl": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.srb.html"
+  },
+  "health": {
+   "label": "Health and vaccines",
+   "value": "Routine shots, plus Hepatitis A and Hepatitis B; tick-borne encephalitis for heavy tick exposure",
+   "detail": "Hepatitis A vaccine is recommended for unvaccinated travelers one year old or older, and Hepatitis B vaccine for unvaccinated travelers of all ages. Tick-borne encephalitis vaccine is recommended for people with extensive tick exposure based on their planned outdoor activities, and may be considered for others who might be outdoors where ticks are likely. CDC says dogs infected with rabies are not commonly found in Serbia, that rabies is present in some wildlife, and that rabies vaccine is typically available throughout most of the country. CDC does not recommend yellow fever vaccine for this destination, and Serbia does not require it. Travel health notices on the page: Global Measles (Level 1, May 28, 2025). This is a short summary of CDC's traveler page, last reviewed August 25, 2026, not medical advice; CDC advises seeing a doctor at least a month before the trip.",
+   "asOf": "2026-12-11",
+   "sourceTitle": "CDC Travelers' Health, Serbia",
+   "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/serbia"
+  },
+  "emergency": {
+   "label": "Emergency numbers",
+   "value": "112 (all emergencies) · Ambulance 194 · Fire 193 · Police 192",
+   "detail": "The UK Foreign, Commonwealth & Development Office's travel advice for Serbia, under Emergency services, lists 112 for all emergencies, 194 for an ambulance, 193 for fire and 192 for the police. The National Tourism Organisation of Serbia lists the same ambulance and police numbers, and 1987 for AMSS motorist information and roadside assistance.",
+   "asOf": "2026-12-11",
+   "sourceTitle": "GOV.UK FCDO travel advice, Serbia: Getting help",
+   "sourceUrl": "https://www.gov.uk/foreign-travel-advice/serbia/getting-help"
+  }
+ },
+ "uzbekistan": {
+  "advisory": {
+   "label": "Travel advisory",
+   "value": "Level 1: Exercise Normal Precautions",
+   "detail": "The U.S. Department of State's travel advisory for Uzbekistan is Level 1, \"Exercise Normal Precautions\". The State Department's feed dates this advisory 26 January 2026 and says Uzbekistan is generally a safe destination for U.S. travelers. Levels run from 1 (exercise normal precautions) to 4 (do not travel).",
+   "asOf": "2026-12-11",
+   "sourceTitle": "U.S. Department of State, Uzbekistan Travel Advisory",
+   "sourceUrl": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.uzb.html"
+  },
+  "health": {
+   "label": "Health and vaccines",
+   "value": "Routine shots, plus Hepatitis A and Hepatitis B; typhoid for some travelers",
+   "detail": "Hepatitis A vaccine is recommended for unvaccinated travelers one year old or older, and Hepatitis B vaccine for unvaccinated travelers of all ages. CDC says to consider typhoid vaccine if you might travel to areas with poor sanitation and unsafe water, including rural areas, spend a month or more in Uzbekistan, or visit friends or relatives. CDC says dogs infected with rabies are commonly found in Uzbekistan and that rabies vaccine may only be available in larger suburban and urban medical facilities. CDC does not recommend yellow fever vaccine for this destination, and Uzbekistan does not require it. Travel health notices on the page: Global Measles (Level 1, May 28, 2025). This is a short summary of CDC's traveler page, last reviewed August 25, 2026, not medical advice; CDC advises seeing a doctor at least a month before the trip.",
+   "asOf": "2026-12-11",
+   "sourceTitle": "CDC Travelers' Health, Uzbekistan",
+   "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/uzbekistan"
+  },
+  "emergency": {
+   "label": "Emergency numbers",
+   "value": "112 (unified) · Ambulance 103 · Fire 101 · Police 102 · Tourist hotline 1173",
+   "detail": "The UK Foreign, Commonwealth & Development Office's travel advice for Uzbekistan, under Emergency services, lists 103 for an ambulance, 101 for fire and 102 for the police, and says a unified emergency number, 112, was introduced in 2024 and the previous numbers still work. It also lists the 24/7 \"Call Centre for Safe Tourism\" on 1173, with operators who speak English, Uzbek and Russian. The Uzbekistan.travel portal lists the same 101, 102 and 103.",
+   "asOf": "2026-12-11",
+   "sourceTitle": "GOV.UK FCDO travel advice, Uzbekistan: Getting help",
+   "sourceUrl": "https://www.gov.uk/foreign-travel-advice/uzbekistan/getting-help"
+  }
  }
 }

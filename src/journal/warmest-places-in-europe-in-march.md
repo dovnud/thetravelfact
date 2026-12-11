@@ -4,7 +4,7 @@ slug: warmest-places-in-europe-in-march
 kicker: "Europe"
 dek: "Seville is the only European station on our sheets warm enough for our March list, at 21.5 °C. Larnaka, Valencia, Lisbon and Palma follow; here is the full top fourteen, the sunniest and driest of the warm places, and who gains most from February."
 published: "2026-12-10"
-updated: "2026-12-10"
+updated: "2026-12-11"
 photo: valencia
 related:
   - /spain/seville/
@@ -153,7 +153,7 @@ By our rule, in one place. The month lists use one rule worldwide, and in March 
 
 What changes if you can move the dates:
 
-- **Wait for April.** Seville averages 23.7 °C, Larnaka 23.0 °C, Valencia 21.1 °C, Lisbon 20.4 °C and Palma 20.3 °C, and all five have under 100 mm; see the [April list](/best-places-to-visit-in-april/).
+- **Wait for April.** Seville averages 23.7 °C, Larnaka 23.0 °C, Valencia 21.1 °C, Lisbon 20.4 °C and Palma 20.3 °C, and all five have under 100 mm; see the [April list](/best-places-to-visit-in-april/) and our ranking of [the warmest places in Europe in April](/journal/warmest-places-in-europe-in-april/).
 - **Or go earlier.** In [February](/journal/warmest-places-in-europe-in-february/), no European station reaches 20 °C, and Seville is at 18.2 °C.
 - **Or look outside Europe.** The Mediterranean is not the only warm option in March; our [month list](/best-places-to-visit-in-march/) for the world has the stations that pass.
 
