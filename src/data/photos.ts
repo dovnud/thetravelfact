@@ -1136,4 +1136,20 @@ export const photos: Record<string, PhotoCredit> = {
     licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
     page: "https://commons.wikimedia.org/wiki/File:Registan_01.jpg",
   },
+  "georgia": {
+    src: "/photos/georgia.jpg",
+    alt: "Tbilisi's Old Town below the Narikala fortress",
+    artist: "lumoplank",
+    license: "CC0 1.0",
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+    page: "https://commons.wikimedia.org/wiki/File:Cityscapes_of_Tbilisi_-_TbilisiCityscapes8107.jpg",
+  },
+  "tunisia": {
+    src: "/photos/tunisia.jpg",
+    alt: "White houses and a minaret above the Gulf of Tunis at Sidi Bou Said",
+    artist: "Habib M'henni",
+    license: "CC BY 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/4.0",
+    page: "https://commons.wikimedia.org/wiki/File:Sidi_Bou_Said,_Tunisia,_19_March_2018_DSC_8004.jpg",
+  },
 };

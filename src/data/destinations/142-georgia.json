@@ -1,0 +1,249 @@
+{
+  "order": 142,
+  "id": "georgia",
+  "kind": "country",
+  "name": "Georgia",
+  "countrySlug": "georgia",
+  "countryName": "Georgia",
+  "path": "/georgia/",
+  "dek": "The country, not the US state. Tbilisi, WMO 37445, at 432 m: August highs near 32 °C, a January low just below freezing, and the Georgian lari.",
+  "paragraphs": [
+    "This sheet is the country of Georgia, in the Caucasus, not the US state. The reference station is Tbilisi, WMO 37445, height 432 m, at 41|45|00 N, 44|46|10 E, in the capital. NOAA NCEI's 1991–2020 collection has 21 Georgia files, including Kutaisi, Poti, Kobuleti, Zugdidi and Telavi; none was averaged with Tbilisi. So this table is the capital, not the Black Sea coast and not the mountains. Every temperature and precipitation month in the file is built from 30 years.",
+    "The highest average high in the table is 31.9 °C, in August, and the lowest is 7.1 °C, in January. January is the only month with an average low below freezing, at −0.4 °C. The wettest month is June, at 84.0 mm, and the driest is January, at 16.4 mm; the annual total is 511.5 mm. The file prints no sunshine row. Under our month-list rule four months clear the bar: May, June, September and October. July (31.7 °C) and August (31.9 °C) fail on heat. The Georgian National Tourism Administration calls spring (April to early June) and autumn (September to late November) the ideal times for cultural and historical tours. No official tipping or tap-water page was found on this pass, so there is no tipping line and the water line is CDC's."
+  ],
+  "season": [],
+  "climate": {
+    "caption": "Reference station: Tbilisi, WMO 37445, at 432 m in the capital. Kutaisi, Poti, Kobuleti and 17 other Georgia files in the NOAA NCEI 1991–2020 collection were not averaged with it.",
+    "stationName": "Tbilisi",
+    "stationId": "WMO 37445",
+    "period": "1991-2020",
+    "elevation": "432 m",
+    "latitude": "41|45|00|N",
+    "longitude": "044|46|10|E",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "7.1",
+        "low": "-0.4",
+        "rain": "16.4",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "8.7",
+        "low": "0.3",
+        "rain": "18.2",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "13.5",
+        "low": "3.8",
+        "rain": "29.1",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "18.8",
+        "low": "8.0",
+        "rain": "63.8",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "23.9",
+        "low": "12.9",
+        "rain": "82.9",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "28.7",
+        "low": "17.1",
+        "rain": "84.0",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "31.7",
+        "low": "20.1",
+        "rain": "41.6",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "31.9",
+        "low": "20.0",
+        "rain": "39.4",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "26.7",
+        "low": "15.9",
+        "rain": "34.8",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "20.2",
+        "low": "10.6",
+        "rain": "46.3",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "13.0",
+        "low": "4.6",
+        "rain": "34.2",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "8.2",
+        "low": "0.9",
+        "rain": "20.8",
+        "precip": null
+      }
+    ],
+    "note": "World Meteorological Organization 1991–2020 climatological standard normals, distributed by NOAA NCEI. Monthly values are copied as printed, with leading spaces removed; a value printed with no leading zero, such as -.3, is shown as -0.3. Whole-number values such as 15 are shown as 15.0.",
+    "sourceTitle": "WMO climate normals 1991-2020, Tbilisi (37445)",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-6-WMO-Normals-9120/Georgia/CSV/Tbilisi_37445.csv",
+    "asOf": "2026-12-12"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Type C and F, 220 V, 50 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026, shows Georgia at 220 V and 50 Hz with plug types C and F.",
+    "asOf": "2026-12-12",
+    "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+    "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs"
+  },
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "Article 31(1) of the Law of Georgia on Road Traffic (No. 1830-რს, 24 December 2013) says: \"The traffic on all roads in the territory of Georgia shall be right-hand.\" Paragraph 5 says drivers, to the extent circumstances permit, keep to the right-hand edge of the carriageway. The quotation is the English translation on Matsne, the Legislative Herald of Georgia, which covers the consolidated version of 28 June 2019 to 17 March 2020; the Georgian text has later consolidations, the latest listed 25 June 2026, and only the Georgian text is authoritative.",
+    "asOf": "2026-12-12",
+    "sourceTitle": "Legislative Herald of Georgia (Matsne), Law of Georgia on Road Traffic, Article 31",
+    "sourceUrl": "https://matsne.gov.ge/en/document/view/2169396"
+  },
+  "tipping": null,
+  "water": {
+    "label": "Tap water",
+    "value": "No yes-or-no line from CDC",
+    "detail": "CDC's traveler page for Georgia, last reviewed August 25, 2026, does not say whether tap water is safe or unsafe. It says food and water standards around the world vary based on the destination, that standards may also differ within a country, and that risk may change depending on the activity. No Georgian government or tourism-administration page on tap water was found on this pass. This line is not a yes or a no.",
+    "asOf": "2026-12-12",
+    "sources": [
+      {
+        "sourceTitle": "CDC Travelers' Health, Georgia",
+        "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/georgia",
+        "asOf": "2026-12-12"
+      }
+    ]
+  },
+  "currency": {
+    "label": "Currency",
+    "value": "Georgian lari (GEL)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives Georgia the currency name Lari and the code GEL, with 2 decimal places as printed in the list.",
+    "asOf": "2026-12-12",
+    "sources": [
+      {
+        "sourceTitle": "ISO 4217 currency list (SIX)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2026-12-12"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "Asia/Tbilisi",
+    "detail": "IANA's zone.tab and zone1970.tab each give Georgia one row, Asia/Tbilisi. The sheet prints that name.",
+    "asOf": "2026-12-12",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-12"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-12"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Georgian National Tourism Administration (Georgia Travel), Visa Application",
+    "url": "https://georgia.travel/coming-to-georgia/georgia-travel-visa-application",
+    "note": "The Georgian National Tourism Administration's visa page, which lists the countries whose citizens do not need a visa and points to the Foreign Ministry's consular site, geoconsul.gov.ge. That site returned a server error to our fetcher on 12 December 2026, so it is not linked directly. We do not restate a visa rule.",
+    "asOf": "2026-12-12"
+  },
+  "bestTime": {
+    "intro": "Month by month for Tbilisi, from the table above (1991–2020, 432 m). The Georgian National Tourism Administration calls spring, from April to early June, and autumn, from September to late November, the ideal times for cultural and historical tours, and points to the mountains for summer hiking and to Gudauri and Bakuriani for winter skiing; those lines are the administration's, and the numbers are the station file's. The rule line is our month-list test, not a recommendation: it rewards an average high of 20–30 °C and under 100 mm, and in Tbilisi May, June, September and October clear both. July and August fail on heat; April (18.8 °C) is just too cool. The Black Sea coast and the mountains are not this table.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 7.1 °C, low -0.4 °C, 16.4 mm. The lowest average high, the only month with an average low below freezing, and the driest month in the Tbilisi table. Fails our month-list rule on temperature: the average high is below 20 °C."
+      },
+      {
+        "month": "February",
+        "note": "Average high 8.7 °C, low 0.3 °C, 18.2 mm. Fails our month-list rule on temperature: the average high is below 20 °C."
+      },
+      {
+        "month": "March",
+        "note": "Average high 13.5 °C, low 3.8 °C, 29.1 mm. Fails our month-list rule on temperature: the average high is below 20 °C."
+      },
+      {
+        "month": "April",
+        "note": "Average high 18.8 °C, low 8.0 °C, 63.8 mm. The Georgian National Tourism Administration calls spring, from April to early June, one of the ideal times for cultural and historical tours. Fails our month-list rule on temperature: the average high is below 20 °C."
+      },
+      {
+        "month": "May",
+        "note": "Average high 23.9 °C, low 12.9 °C, 82.9 mm. The month with the most days with 1 mm or more of precipitation in the file, 10.4. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "June",
+        "note": "Average high 28.7 °C, low 17.1 °C, 84.0 mm. The wettest month in the table. The Georgian National Tourism Administration's spring runs to early June. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "July",
+        "note": "Average high 31.7 °C, low 20.1 °C, 41.6 mm. The highest average low in the table. Fails our month-list rule on heat: the average high is above 30 °C."
+      },
+      {
+        "month": "August",
+        "note": "Average high 31.9 °C, low 20.0 °C, 39.4 mm. The highest average high in the table. Fails our month-list rule on heat: the average high is above 30 °C."
+      },
+      {
+        "month": "September",
+        "note": "Average high 26.7 °C, low 15.9 °C, 34.8 mm. The Georgian National Tourism Administration calls autumn, from September to late November, one of the ideal times for cultural and historical tours. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "October",
+        "note": "Average high 20.2 °C, low 10.6 °C, 46.3 mm. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "November",
+        "note": "Average high 13.0 °C, low 4.6 °C, 34.2 mm. The Georgian National Tourism Administration's autumn runs to late November. Fails our month-list rule on temperature: the average high is below 20 °C."
+      },
+      {
+        "month": "December",
+        "note": "Average high 8.2 °C, low 0.9 °C, 20.8 mm. Fails our month-list rule on temperature: the average high is below 20 °C."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Tbilisi (37445)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-6-WMO-Normals-9120/Georgia/CSV/Tbilisi_37445.csv",
+        "asOf": "2026-12-12"
+      },
+      {
+        "sourceTitle": "Georgian National Tourism Administration (Georgia Travel), Frequently Asked Questions",
+        "sourceUrl": "https://georgia.travel/faq",
+        "asOf": "2026-12-12"
+      }
+    ],
+    "asOf": "2026-12-12"
+  }
+}

@@ -8,7 +8,7 @@
   "path": "/malaysia/",
   "dek": "Subang, WMO 48647. The Kuala Lumpur area, not Sabah or Sarawak.",
   "paragraphs": [
-    "The reference station is Subang, WMO 48647, height 17 m, in the Kuala Lumpur area. Penang and East Malaysia are not this table. No official driving-side or tipping page was opened on this pass, so those lines are missing.",
+    "The reference station is Subang, WMO 48647, height 17 m, in the Kuala Lumpur area. Penang and East Malaysia are not this table. No official tipping page was opened on this pass, so that line is missing.",
     "The highest average high in the table is 33.7 °C, in March and April. The lowest average low is 23.8 °C, in January. The wettest month by the precipitation column is November, at 355.8 mm, and the driest is June, at 145.8 mm."
   ],
   "climate": {
@@ -120,7 +120,14 @@
     "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
     "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs"
   },
-  "driving": null,
+  "driving": {
+    "label": "Driving side",
+    "value": "Left",
+    "detail": "The Ministry of Foreign Affairs of Malaysia's High Commission in Wellington, in its FAQs, says traffic moves on the left side of the road, as in New Zealand, and that both right-hand and left-hand drive cars may be driven on Malaysian roads. This is a government page, not the Road Traffic Rules 1959 themselves, which we did not open in an official copy.",
+    "asOf": "2026-12-12",
+    "sourceTitle": "Ministry of Foreign Affairs Malaysia, High Commission in Wellington, FAQs",
+    "sourceUrl": "https://www.kln.gov.my/web/nzl_wellington/faqs"
+  },
   "tipping": null,
   "water": {
     "label": "Tap water",

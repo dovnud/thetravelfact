@@ -619,3 +619,25 @@ Why: the April companion to the December, February and March stories, same metho
 Rejected: best places to visit in europe in april (1,000) — things-to-do intent we have no data for; europe weather in april (480) — weather-by-month intent better served by the sheets.
 
 Site unit: Sofia and Belgrade added to the Europe best-time story (42 rated stations; May 24, June 30, July 26, August 23, September 22) with a new Sofia-and-Belgrade section; Accra and Antananarivo added to the Africa best-time story (nine stations; October and July now tie at six, so the title and short answer changed from "October and November" to "October, then July").
+
+## 12 December 2026
+
+DataForSEO keyword_overview (US, English), one call, $0.015 (logged in api_spend_log.csv).
+
+### Country candidates (volume, KD, intent)
+
+Denmark: denmark currency 9,900 (KD 4), best time to visit copenhagen 1,600 (KD 0), best time to visit denmark 480, denmark plug type 390 (transactional). Oman: oman currency 6,600 (KD 1), best time to visit oman 320. Georgia (country): georgia country currency 2,400 (KD 12), georgia currency 2,400 (KD 10), best time to visit georgia country 590 (KD 0), tbilisi weather by month 170 (KD 2). Tunisia: tunisia currency 1,600 (KD 6), best time to visit tunisia 320 (KD 0), tunisia weather by month 70. Estonia: estonia currency 2,400 (KD 0), best time to visit estonia 170. Kazakhstan: kazakhstan currency 2,400 (KD 0), best time to visit kazakhstan 320.
+
+**Picks: Georgia and Tunisia.** Georgia (2,400 + 2,400 + 590 + 170; Tbilisi 37445, complete rows, 30 years) and Tunisia (1,600 + 320 + 70; Tunis-Carthage 60715, complete rows). Denmark, the highest demand, was **not built**: DMI says its 1991–2020 normals for mean maximum and minimum will be released in 2027, and no NCEI Danish file prints both. Oman (6,600) was **not built**: the Muscat, Salalah and Sohar NCEI files print precipitation only. Estonia and Kazakhstan (2,400 each) are next in line.
+
+### Story pick, 12 December 2026
+
+17. **warmest places in europe in may** — 30, KD 0, informational. URL: /journal/warmest-places-in-europe-in-may/.
+
+Cluster (all informational): europe weather in may 480 (KD 0), warmest place in europe in may 50 (KD 0), where is warm in europe in may 40 (KD 0), warmest places in europe in may 30 (KD 0), warm places in europe in may 20 (KD 0), warmest country in europe in may 10, warmest european cities in may 10, plus best places to visit in europe in may 720 (KD 0; things-to-do intent, not targeted). The exact "warmest" phrases are much smaller than the February to April companions (about 160 a month together), so the story is also written for "europe weather in may" (480): it gives May highs, lows, rain, sunshine and rain days for 40 European stations.
+
+Why: completes the warmest-in-Europe month run from December, February, March and April with the same method (40 stations; Naples drops out because its May max/min is blank). 24 stations pass the May rule, up from six in April; Podgorica passes at 98.0 mm; Ljubljana is the only warm-enough station that fails on rain; Seville, Podgorica and Larnaka exceed 30 °C in June. It links the two new sheets (Tunis 26.5 °C, Tbilisi 23.9 °C) without counting them. No cannibalization: the May month list is global and rule-based; the Europe story gives May one row; the April story is a different month and now links here from its May bullet.
+
+Rejected: best places to visit in europe in may (720) — things-to-do intent we have no data for; best time to visit copenhagen (1,600) — no Copenhagen high/low source until DMI publishes; best time to visit scandinavia — still no Denmark sheet.
+
+Site unit: official driving-side lines for five left-driving sheets that had none — Sri Lanka (Motor Traffic Act s. 148), Mauritius (High Commission consular guidance, MTPA, Road Traffic Act s. 123AM), Malaysia (Foreign Ministry, High Commission in Wellington), Tanzania (Road Traffic Act Cap. 168 s. 61) and Seychelles (Road Transport Regulations reg. 66). All five now appear on /countries-that-drive-on-the-left/ (26 rows, up from 21).

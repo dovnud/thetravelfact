@@ -8,7 +8,7 @@
   "path": "/seychelles/",
   "dek": "Seychelles International Airport, WMO 63980, on Mahé.",
   "paragraphs": [
-    "The only station in the Seychelles submission is Seychelles International Airport, WMO 63980, height 3 m, on Mahé. The station is 4°40′S. No official driving-side or tipping page was opened on this pass, so those lines are missing, and the entry link is the official tourism site because immigration and foreign-ministry hosts did not return a usable page.",
+    "The only station in the Seychelles submission is Seychelles International Airport, WMO 63980, height 3 m, on Mahé. The station is 4°40′S. No official tipping page was opened on this pass, so that line is missing, and the entry link is the official tourism site because immigration and foreign-ministry hosts did not return a usable page.",
     "The highest average high in the table is 31.7 °C, in April. The lowest average low is 24.3 °C, in July. The wettest month by the precipitation column is January, at 426.6 mm, and the driest is July, at 79.9 mm."
   ],
   "climate": {
@@ -120,7 +120,14 @@
     "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
     "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs"
   },
-  "driving": null,
+  "driving": {
+    "label": "Driving side",
+    "value": "Left",
+    "detail": "Regulation 66 of the Road Transport Regulations under Seychelles' Road Transport Act (Cap. 206) says: \"The rule for all kinds of traffic is 'keep to the left'\", with a proviso on when vehicles may take the centre of the road. The text is the National Assembly of Seychelles' copy of Cap. 206, consolidated to 30 June 2012; later amendments were not checked.",
+    "asOf": "2026-12-12",
+    "sourceTitle": "National Assembly of Seychelles, Road Transport Act Cap. 206 (consolidated to 30 June 2012), Road Transport Regulations, regulation 66",
+    "sourceUrl": "https://www.nationalassembly.sc/sites/default/files/2020-09/Cap-206-Road-Transport-Act.pdf"
+  },
   "tipping": null,
   "water": {
     "label": "Tap water",

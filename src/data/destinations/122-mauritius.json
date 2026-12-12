@@ -8,7 +8,7 @@
   "path": "/mauritius/",
   "dek": "Plaisance, WMO 61990. The international airport; January is midsummer.",
   "paragraphs": [
-    "The reference station is Plaisance, WMO 61990, height 50 m, at the international airport in the south-east. Vacoas has its own file and was not averaged in; Rodrigues and the outer islands are not this table. The station is 20°26′S, so January is midsummer. No official driving-side or tipping page was opened on this pass, so those lines are missing.",
+    "The reference station is Plaisance, WMO 61990, height 50 m, at the international airport in the south-east. Vacoas has its own file and was not averaged in; Rodrigues and the outer islands are not this table. The station is 20°26′S, so January is midsummer. No official tipping page was opened on this pass, so that line is missing.",
     "The highest average high in the table is 30.2 °C, in January and February. The lowest average low is 18.8 °C, in August. The wettest month by the precipitation column is February, at 263.0 mm, and the driest is October, at 49.7 mm."
   ],
   "climate": {
@@ -120,7 +120,31 @@
     "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
     "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs"
   },
-  "driving": null,
+  "driving": {
+    "label": "Driving side",
+    "value": "Left",
+    "detail": "The consular guidance published by the High Commission of the Republic of Mauritius in Canberra (November 2026) says driving is on the left side of the road and the steering wheel is on the right. The Mauritius Tourism Promotion Authority's getting-around page says the same. Section 123AM of the Road Traffic Act 1962, in the Ministry of Land Transport's revised copy, requires drivers on a dual carriageway to use the left lane except when turning right, overtaking or in the other listed cases, and bars overtaking on the left except in listed cases; it is not a general keep-left rule, so the government guidance is the line printed.",
+    "asOf": "2026-12-12",
+    "sourceTitle": "High Commission of the Republic of Mauritius, Canberra, Consular Guidance (PDF)",
+    "sourceUrl": "https://mauritius-canberra.govmu.org/Documents/2026/Consular%20Handbook%20Final%20-%20Consular%20Guidance.pdf",
+    "sources": [
+      {
+        "sourceTitle": "High Commission of the Republic of Mauritius, Canberra, Consular Guidance (PDF)",
+        "sourceUrl": "https://mauritius-canberra.govmu.org/Documents/2026/Consular%20Handbook%20Final%20-%20Consular%20Guidance.pdf",
+        "asOf": "2026-12-12"
+      },
+      {
+        "sourceTitle": "Mauritius Tourism Promotion Authority, Getting around Mauritius",
+        "sourceUrl": "https://mauritiusnow.com/getting-around-mauritius/",
+        "asOf": "2026-12-12"
+      },
+      {
+        "sourceTitle": "Ministry of Land Transport (Mauritius), Road Traffic Act 1962, revised copy, section 123AM",
+        "sourceUrl": "https://landtransport.govmu.org/Documents/Legislations/Road%20Traffic%20Act-I9.pdf",
+        "asOf": "2026-12-12"
+      }
+    ]
+  },
   "tipping": null,
   "water": {
     "label": "Tap water",
