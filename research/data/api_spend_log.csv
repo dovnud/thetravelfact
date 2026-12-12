@@ -68,3 +68,4 @@ endpoint,cost,note,local_time,utc_time,status_code
 /dataforseo_labs/google/keyword_overview/live,0.01476,keyword_overview n=24 (country candidates: Denmark/Bulgaria/Nigeria/Saudi Arabia/Serbia/Tunisia etc currency + best time),2026-12-10T21:43:00+07:00,2026-12-10T14:43:00+00:00,20000
 /dataforseo_labs/google/keyword_overview/live,0.01332,keyword_overview n=13 (warmest places in europe in march cluster),2026-12-10T21:52:06+07:00,2026-12-10T14:52:06+00:00,20000
 /dataforseo_labs/google/keyword_overview/live,0.01452,keyword_overview n=24 (country candidates Serbia/Uzbekistan/Georgia/Tunisia/Denmark + warmest places in europe in april cluster),2026-12-11T21:36:50+07:00,2026-12-11T14:36:50+00:00,20000
+/dataforseo_labs/google/keyword_overview/live,0.015,keyword_overview n=25 (country candidates Georgia/Tunisia/Denmark/Estonia/Kazakhstan/Oman + warmest places in europe in may cluster),2026-12-12T22:42:00+08:00,2026-12-12T14:42:00+00:00,20000

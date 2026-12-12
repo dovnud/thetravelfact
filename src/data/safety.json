@@ -2198,5 +2198,57 @@
    "sourceTitle": "GOV.UK FCDO travel advice, Uzbekistan: Getting help",
    "sourceUrl": "https://www.gov.uk/foreign-travel-advice/uzbekistan/getting-help"
   }
+ },
+ "georgia": {
+  "advisory": {
+   "label": "Travel advisory",
+   "value": "Level 1: Exercise Normal Precautions",
+   "detail": "The U.S. Department of State's travel advisory for Georgia (the country) is Level 1, \"Exercise Normal Precautions\". The State Department's feed dates this advisory 13 March 2025 and says Georgia is generally a safe destination for travelers. It also says do not travel to the Russian-occupied Georgian regions of South Ossetia and Abkhazia, due to risk of crime, unrest and landmines. Levels run from 1 (exercise normal precautions) to 4 (do not travel).",
+   "asOf": "2026-12-12",
+   "sourceTitle": "U.S. Department of State, Georgia Travel Advisory",
+   "sourceUrl": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.geo.html"
+  },
+  "health": {
+   "label": "Health and vaccines",
+   "value": "Routine shots, plus Hepatitis A and Hepatitis B",
+   "detail": "Hepatitis A vaccine is recommended for unvaccinated travelers one year old or older. Hepatitis B vaccine is recommended for unvaccinated travelers younger than 60, and unvaccinated travelers 60 and older may get it. CDC says dogs infected with rabies are commonly found in Georgia, that rabies is also present in some wildlife, and that rabies vaccine is typically available throughout most of the country. CDC does not recommend yellow fever vaccine for this destination, and Georgia does not require it. Travel health notices on the page: Global Measles (Level 1, May 28, 2025). This is a short summary of CDC's traveler page, last reviewed August 25, 2026, not medical advice; CDC advises seeing a doctor at least a month before the trip.",
+   "asOf": "2026-12-12",
+   "sourceTitle": "CDC Travelers' Health, Georgia",
+   "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/georgia"
+  },
+  "emergency": {
+   "label": "Emergency numbers",
+   "value": "112 (ambulance, fire, police)",
+   "detail": "The UK Foreign, Commonwealth & Development Office's travel advice for Georgia, under Emergency services, lists 112 for ambulance, fire and police. The Georgian National Tourism Administration also names 112 as the safety assistance number.",
+   "asOf": "2026-12-12",
+   "sourceTitle": "GOV.UK FCDO travel advice, Georgia: Getting help",
+   "sourceUrl": "https://www.gov.uk/foreign-travel-advice/georgia/getting-help"
+  }
+ },
+ "tunisia": {
+  "advisory": {
+   "label": "Travel advisory",
+   "value": "Level 2: Exercise Increased Caution",
+   "detail": "The U.S. Department of State's travel advisory for Tunisia is Level 2, \"Exercise Increased Caution\", due to terrorism, crime and unrest, and some areas have increased risk. The State Department's feed dates this advisory 21 May 2026. It says there is a country-wide state of emergency in effect, and says do not travel to within 16 km of the Algerian border (except the cities of Tabarka and Ain Draham), within 16 km of the border with Libya, Mount Chaambi National Park, Mount Salloum, Mount Sammamma and Mount Mghila in Kasserine governorate, the Mount Orbata area in Gafsa governorate, or the desert south of Remada, which is a military zone. Levels run from 1 (exercise normal precautions) to 4 (do not travel).",
+   "asOf": "2026-12-12",
+   "sourceTitle": "U.S. Department of State, Tunisia Travel Advisory",
+   "sourceUrl": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tun.html"
+  },
+  "health": {
+   "label": "Health and vaccines",
+   "value": "Routine shots, plus Hepatitis A, Hepatitis B and typhoid",
+   "detail": "Hepatitis A vaccine is recommended for unvaccinated travelers one year old or older. Hepatitis B vaccine is recommended for unvaccinated travelers younger than 60, and unvaccinated travelers 60 and older may get it. Typhoid vaccine is recommended for most travelers. CDC says dogs infected with rabies are commonly found in Tunisia and that rabies vaccine is typically available throughout most of the country. CDC does not recommend yellow fever vaccine for this destination, and Tunisia does not require it. Travel health notices on the page: Global Measles (Level 1, May 28, 2025). This is a short summary of CDC's traveler page, last reviewed August 25, 2026, not medical advice; CDC advises seeing a doctor at least a month before the trip.",
+   "asOf": "2026-12-12",
+   "sourceTitle": "CDC Travelers' Health, Tunisia",
+   "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/tunisia"
+  },
+  "emergency": {
+   "label": "Emergency numbers",
+   "value": "Ambulance 190 · Fire and car accidents 198 · Police 197 · National Guard 193",
+   "detail": "The UK Foreign, Commonwealth & Development Office's travel advice for Tunisia, under Emergency services, lists 190 for an ambulance, 198 for fire and car accidents, 197 for the police in towns and cities, and 193 for the National Guard in rural areas and small villages. The Tunisian National Tourism Office lists 197 for the tourist police and 190 for medical emergencies.",
+   "asOf": "2026-12-12",
+   "sourceTitle": "GOV.UK FCDO travel advice, Tunisia: Getting help",
+   "sourceUrl": "https://www.gov.uk/foreign-travel-advice/tunisia/getting-help"
+  }
  }
 }

@@ -8,7 +8,7 @@
   "path": "/sri-lanka/",
   "dek": "Colombo, WMO 43466. Not the hill country and not the east coast.",
   "paragraphs": [
-    "The reference station is Colombo, WMO 43466, height 7 m. Hambantota has its own file and was not averaged in; Kandy and the east coast are not this table. No official driving-side or tipping page was opened on this pass, so those lines are missing.",
+    "The reference station is Colombo, WMO 43466, height 7 m. Hambantota has its own file and was not averaged in; Kandy and the east coast are not this table. No official tipping page was opened on this pass, so that line is missing.",
     "The highest average high in the table is 32.0 °C, in March and April. The lowest average low is 23.1 °C, in January. The wettest month by the precipitation column is October, at 359.3 mm, and the driest is February, at 77.4 mm."
   ],
   "climate": {
@@ -120,7 +120,14 @@
     "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
     "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs"
   },
-  "driving": null,
+  "driving": {
+    "label": "Driving side",
+    "value": "Left",
+    "detail": "Section 148(1) of Sri Lanka's Motor Traffic Act (Chapter 203), as substituted by Act No. 21 of 1981 and amended by Act No. 40 of 1984, says a motor vehicle being driven shall be kept to the left or near side of the road, except when it is overtaking other traffic or turning right; a proviso lets vehicles use two of three or more marked lanes in one direction, but not the lane closest to the centre of the road. The text is the LankaLAW consolidation (2024), not the Government Printer's edition; the Ministry of Justice's LawNet copy did not load for our fetcher on 12 December 2026.",
+    "asOf": "2026-12-12",
+    "sourceTitle": "LankaLAW, Motor Traffic Act (Consolidated 2024), section 148",
+    "sourceUrl": "https://lankalaw.net/wp-content/uploads/2025/03/Motor-Traffic-Consolidated-2024.pdf"
+  },
   "tipping": null,
   "water": {
     "label": "Tap water",

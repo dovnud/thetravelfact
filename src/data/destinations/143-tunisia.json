@@ -1,0 +1,259 @@
+{
+  "order": 143,
+  "id": "tunisia",
+  "kind": "country",
+  "name": "Tunisia",
+  "countrySlug": "tunisia",
+  "countryName": "Tunisia",
+  "path": "/tunisia/",
+  "dek": "Tunis-Carthage, WMO 60715, at 3 m. An August average high of 34.5 °C, 4.4 mm of rain in July, a spring and autumn window, and the Tunisian dinar.",
+  "paragraphs": [
+    "The reference station is Tunis-Carthage, WMO 60715, height 3 m, at 36|50 N, 10|14 E, the capital's airport on the north coast. NOAA NCEI's 1991–2020 collection has 27 Tunisia files, including Bizerte, Monastir, Sfax, Jerba and Tozeur; none was averaged with Tunis-Carthage. So this table is Tunis, not Djerba, the Sahel coast or the desert south. Every temperature and precipitation month in the file is built from 30 years, except the January and July average lows, which are built from 29.",
+    "The highest average high in the table is 34.5 °C, in August, and the lowest is 16.4 °C, in January. The lowest average low is 8.1 °C, in February; no month has an average low below freezing. The wettest month is December, at 68.1 mm, and the driest is July, at 4.4 mm; the annual total is 485.6 mm. The file prints no sunshine row. Under our month-list rule four months clear the bar: April, May, October and November. June to September fail on heat, with average highs from 30.5 °C to 34.5 °C. The Tunisian National Tourism Office (ONTT) says the coast is pleasant in summer thanks to the sea breeze, and that spring and autumn temperatures are around 25°. No official tipping or tap-water page was found on this pass, so there is no tipping line and the water line is CDC's."
+  ],
+  "season": [],
+  "climate": {
+    "caption": "Reference station: Tunis-Carthage, WMO 60715, at 3 m, the capital's airport. Bizerte, Monastir, Sfax, Jerba, Tozeur and 21 other Tunisia files in the NOAA NCEI 1991–2020 collection were not averaged with it.",
+    "stationName": "Tunis-Carthage",
+    "stationId": "WMO 60715",
+    "period": "1991-2020",
+    "elevation": "3 m",
+    "latitude": "36|50|N",
+    "longitude": "10|14|E",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "16.4",
+        "low": "8.2",
+        "rain": "58.9",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "16.8",
+        "low": "8.1",
+        "rain": "54.9",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "19.4",
+        "low": "9.8",
+        "rain": "45.8",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "22.3",
+        "low": "12.1",
+        "rain": "37.9",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "26.5",
+        "low": "15.4",
+        "rain": "22.4",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "31.0",
+        "low": "19.3",
+        "rain": "12.8",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "34.0",
+        "low": "22.1",
+        "rain": "4.4",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "34.5",
+        "low": "22.9",
+        "rain": "14.5",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "30.5",
+        "low": "20.7",
+        "rain": "58.2",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "26.7",
+        "low": "17.3",
+        "rain": "54.7",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "21.5",
+        "low": "12.8",
+        "rain": "53.1",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "17.6",
+        "low": "9.4",
+        "rain": "68.1",
+        "precip": null
+      }
+    ],
+    "note": "World Meteorological Organization 1991–2020 climatological standard normals, distributed by NOAA NCEI. Monthly values are copied as printed, with leading spaces removed; a value printed with no leading zero, such as -.3, is shown as -0.3. Whole-number values such as 15 are shown as 15.0.",
+    "sourceTitle": "WMO climate normals 1991-2020, Tunis-Carthage (60715)",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-1-WMO-Normals-9120/Tunisia/CSV/TunisCarthage_60715.csv",
+    "asOf": "2026-12-12"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Type C and E, 230 V, 50 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026, shows Tunisia at 230 V and 50 Hz with plug types C and E.",
+    "asOf": "2026-12-12",
+    "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+    "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs"
+  },
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "Article 9 of Tunisia's Code de la route, promulgated by Law No. 99-71 of 26 July 1999 (Journal Officiel No. 61, 30 July 1999, page 1239), says every driver, in normal driving, must keep the vehicle near the right edge of the carriageway, even when the road is clear (\"près du bord droit de la chaussée même lorsque la route est libre\"); in dense traffic, vehicles may run in parallel lines where there are two or more lanes in one direction. The text is the French translation published for information on the official gazette site JORT; only the Arabic text is authoritative, and later amendments were not checked.",
+    "asOf": "2026-12-12",
+    "sourceTitle": "JORT, Loi n° 99-71 du 26 juillet 1999 (Code de la route), article 9",
+    "sourceUrl": "https://jort.tn/view/journal-officiel/fr/1999/061/loi-99-71/"
+  },
+  "tipping": null,
+  "water": {
+    "label": "Tap water",
+    "value": "No yes-or-no line from CDC",
+    "detail": "CDC's traveler page for Tunisia, last reviewed August 25, 2026, does not say whether tap water is safe or unsafe. It says food and water standards around the world vary based on the destination, that standards may also differ within a country, and that risk may change depending on the activity. It recommends typhoid vaccine for most travelers. No Tunisian government or tourism-office page on tap water was found on this pass. This line is not a yes or a no.",
+    "asOf": "2026-12-12",
+    "sources": [
+      {
+        "sourceTitle": "CDC Travelers' Health, Tunisia",
+        "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/tunisia",
+        "asOf": "2026-12-12"
+      }
+    ]
+  },
+  "currency": {
+    "label": "Currency",
+    "value": "Tunisian dinar (TND)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives Tunisia the currency name Tunisian Dinar and the code TND, with 3 decimal places as printed in the list. The Tunisian National Tourism Office says the dinar is divided into 1,000 millimes and can be neither imported nor exported.",
+    "asOf": "2026-12-12",
+    "sources": [
+      {
+        "sourceTitle": "ISO 4217 currency list (SIX)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2026-12-12"
+      },
+      {
+        "sourceTitle": "Office National du Tourisme Tunisien (Discover Tunisia), Informations générales",
+        "sourceUrl": "https://www.discovertunisia.com/infos-pratiques/informations-generales",
+        "asOf": "2026-12-12"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "Africa/Tunis",
+    "detail": "IANA's zone.tab and zone1970.tab each give Tunisia one row, Africa/Tunis. The sheet prints that name. The Tunisian National Tourism Office gives the time zone as GMT + 1.",
+    "asOf": "2026-12-12",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-12"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-12"
+      },
+      {
+        "sourceTitle": "Office National du Tourisme Tunisien (Discover Tunisia), Informations générales",
+        "sourceUrl": "https://www.discovertunisia.com/infos-pratiques/informations-generales",
+        "asOf": "2026-12-12"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Embassy of the Republic of Tunisia in Washington, Visa services",
+    "url": "https://www.tunisianembassy.org/visa-services",
+    "note": "The Tunisian Embassy in Washington's visa page, which lists the documents and fees for visa applications made from the United States; it does not say which nationalities need a visa. The Foreign Ministry's site did not answer from our fetcher on 12 December 2026, and the Tunisian National Tourism Office's entry-formalities page was last updated 14 June 2024, so neither is used. We do not restate a visa rule.",
+    "asOf": "2026-12-12"
+  },
+  "bestTime": {
+    "intro": "Month by month for Tunis, from the table above (1991–2020, 3 m). The Tunisian National Tourism Office describes a Mediterranean climate with dry, hot summers and cool, wet winters, says the coast is pleasant in summer thanks to the sea breeze, and puts spring and autumn temperatures around 25°; those lines are the office's, and the numbers are the station file's. The rule line is our month-list test, not a recommendation: it rewards an average high of 20–30 °C and under 100 mm, and in Tunis April, May, October and November clear both. June to September fail on heat; December to March are too cool. Djerba, the Sahel coast and the desert south are not this table.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 16.4 °C, low 8.2 °C, 58.9 mm. The lowest average high in the Tunis table. Fails our month-list rule on temperature: the average high is below 20 °C."
+      },
+      {
+        "month": "February",
+        "note": "Average high 16.8 °C, low 8.1 °C, 54.9 mm. The lowest average low in the table. Fails our month-list rule on temperature: the average high is below 20 °C."
+      },
+      {
+        "month": "March",
+        "note": "Average high 19.4 °C, low 9.8 °C, 45.8 mm. Fails our month-list rule on temperature: the average high is below 20 °C."
+      },
+      {
+        "month": "April",
+        "note": "Average high 22.3 °C, low 12.1 °C, 37.9 mm. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "May",
+        "note": "Average high 26.5 °C, low 15.4 °C, 22.4 mm. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "June",
+        "note": "Average high 31.0 °C, low 19.3 °C, 12.8 mm. Fails our month-list rule on heat: the average high is above 30 °C."
+      },
+      {
+        "month": "July",
+        "note": "Average high 34.0 °C, low 22.1 °C, 4.4 mm. The driest month in the table, with 0.5 days of 1 mm or more of precipitation. The Tunisian National Tourism Office says summer is pleasant on the coast thanks to the sea breeze, and dry and hot in other regions. Fails our month-list rule on heat: the average high is above 30 °C."
+      },
+      {
+        "month": "August",
+        "note": "Average high 34.5 °C, low 22.9 °C, 14.5 mm. The highest average high and the highest average low in the table. Fails our month-list rule on heat: the average high is above 30 °C."
+      },
+      {
+        "month": "September",
+        "note": "Average high 30.5 °C, low 20.7 °C, 58.2 mm. Fails our month-list rule on heat: the average high is above 30 °C."
+      },
+      {
+        "month": "October",
+        "note": "Average high 26.7 °C, low 17.3 °C, 54.7 mm. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "November",
+        "note": "Average high 21.5 °C, low 12.8 °C, 53.1 mm. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "December",
+        "note": "Average high 17.6 °C, low 9.4 °C, 68.1 mm. The wettest month in the table. Fails our month-list rule on temperature: the average high is below 20 °C."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Tunis-Carthage (60715)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-1-WMO-Normals-9120/Tunisia/CSV/TunisCarthage_60715.csv",
+        "asOf": "2026-12-12"
+      },
+      {
+        "sourceTitle": "Office National du Tourisme Tunisien (Discover Tunisia), La météo",
+        "sourceUrl": "https://www.discovertunisia.com/infos-pratiques/la-meteo",
+        "asOf": "2026-12-12"
+      }
+    ],
+    "asOf": "2026-12-12"
+  }
+}

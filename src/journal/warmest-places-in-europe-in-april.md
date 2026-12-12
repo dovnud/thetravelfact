@@ -4,7 +4,7 @@ slug: warmest-places-in-europe-in-april
 kicker: "Europe"
 dek: "Seville is still first, at 23.7 °C, but in April six European stations clear our warm-and-dry bar, up from one in March. Here is the top fifteen, the sunniest and driest of the warm places, and the inland cities that gain most."
 published: "2026-12-11"
-updated: "2026-12-11"
+updated: "2026-12-12"
 photo: mallorca
 related:
   - /spain/seville/
@@ -169,7 +169,7 @@ By our rule, in six places: Seville, Larnaka, Valencia, Lisbon, Palma and Floren
 
 What changes if you can move the dates:
 
-- **Wait for May.** Twenty-four European stations pass in May, by the count in our [best time to visit Europe](/journal/best-time-to-visit-europe/) story. Seville averages 27.8 °C, Larnaka 27.0 °C and Podgorica 25.8 °C, with 98.0 mm, just under the rain line; see the [May list](/best-places-to-visit-in-may/).
+- **Wait for May.** Twenty-four European stations pass in May, by the count in our [best time to visit Europe](/journal/best-time-to-visit-europe/) story. Seville averages 27.8 °C, Larnaka 27.0 °C and Podgorica 25.8 °C, with 98.0 mm, just under the rain line; see the [May list](/best-places-to-visit-in-may/) and our ranking of [the warmest places in Europe in May](/journal/warmest-places-in-europe-in-may/).
 - **Or go earlier.** In [March](/journal/warmest-places-in-europe-in-march/), only Seville passes, at 21.5 °C.
 - **Or look outside Europe.** Our [April list](/best-places-to-visit-in-april/) for the world has every station that passes, and our [Mediterranean](/journal/best-time-to-visit-the-mediterranean/) story runs the rule on the coast alone.
 
