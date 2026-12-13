@@ -2250,5 +2250,57 @@
    "sourceTitle": "GOV.UK FCDO travel advice, Tunisia: Getting help",
    "sourceUrl": "https://www.gov.uk/foreign-travel-advice/tunisia/getting-help"
   }
+ },
+ "nigeria": {
+  "advisory": {
+   "label": "Travel advisory",
+   "value": "Level 3: Reconsider Travel",
+   "detail": "The U.S. Department of State's travel advisory for Nigeria is Level 3, \"Reconsider Travel\", due to crime, terrorism, unrest, kidnapping and inconsistent availability of health care services, and it says some areas have increased risk. The State Department's feed dates this advisory 12 June 2026. It says violent crime, including armed robbery, assault, carjacking, kidnapping and roadside banditry, is common throughout Nigeria, and that kidnapping gangs have stopped drivers on interstate roads. Under \"Do Not Travel to\" it lists Borno, Jigawa, Kogi, Kwara, Niger, Plateau, Taraba, Yobe and northern Adamawa states due to terrorism, crime and kidnapping; Bauchi, Gombe, Kaduna, Kano, Katsina, Sokoto and Zamfara states due to unrest, crime and kidnapping; and Abia, Anambra, Bayelsa, Delta, Enugu, Imo and Rivers states, with the exception of Port Harcourt, due to crime, kidnapping and unrest. Levels run from 1 (exercise normal precautions) to 4 (do not travel).",
+   "asOf": "2026-12-13",
+   "sourceTitle": "U.S. Department of State, Nigeria Travel Advisory",
+   "sourceUrl": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.nga.html"
+  },
+  "health": {
+   "label": "Health and vaccines",
+   "value": "Routine shots, plus Hepatitis A, Hepatitis B and typhoid; yellow fever and malaria medicine",
+   "detail": "Hepatitis A vaccine is recommended for unvaccinated travelers one year old or older. Hepatitis B vaccine is recommended for unvaccinated travelers of all ages. Typhoid vaccine is recommended for most travelers. CDC recommends yellow fever vaccine for all travelers aged 9 months or older; Nigeria does not require it for direct travel from the United States, but requires it for travelers aged 9 months or older arriving from countries with risk of yellow fever transmission, including airport transits. CDC recommends that travelers going to Nigeria take prescription medicine to prevent malaria, and says malaria is a risk in Nigeria. CDC recommends meningococcal vaccine for travelers aged 2 months or older going to areas of Nigeria in the meningitis belt during the dry season, roughly December to June. It says poliovirus has been identified in Nigeria in the past year, and that adults who completed the series as children may receive a single lifetime booster. CDC says dogs infected with rabies are commonly found in Nigeria. Travel health notices on the page: Global Polio (Level 2, updated December 9, 2026), Diphtheria in Africa (Level 1, updated December 8, 2026) and Global Measles (Level 1, May 28, 2025). This is a short summary of CDC's traveler page, last reviewed December 9, 2026, not medical advice; CDC advises seeing a doctor at least a month before the trip.",
+   "asOf": "2026-12-13",
+   "sourceTitle": "CDC Travelers' Health, Nigeria",
+   "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/nigeria"
+  },
+  "emergency": {
+   "label": "Emergency numbers",
+   "value": "112 (ambulance, fire, police)",
+   "detail": "The UK Foreign, Commonwealth & Development Office's travel advice for Nigeria, under Emergency services, lists 112 for ambulance, fire and police. It adds that there is no national ambulance service and that hospital-owned services are extremely limited, so travelers may need to get local advice or arrange local transport.",
+   "asOf": "2026-12-13",
+   "sourceTitle": "GOV.UK FCDO travel advice, Nigeria: Getting help",
+   "sourceUrl": "https://www.gov.uk/foreign-travel-advice/nigeria/getting-help"
+  }
+ },
+ "laos": {
+  "advisory": {
+   "label": "Travel advisory",
+   "value": "Level 2: Exercise Increased Caution",
+   "detail": "The U.S. Department of State's travel advisory for Laos is Level 2, \"Exercise Increased Caution\", due to crime, unrest and unexploded ordnance, and it says some areas have increased risk. The State Department's feed dates this advisory 28 July 2026. It says to reconsider travel to Xaisomboun Province due to civil unrest. It says to exercise increased caution due to crime in areas on the border with Burma, in Savannakhet, Xieng Khouang, Salavan, Khammouane, Sekong, Champasak, Houaphanh, Attapeu, Luang Prabang and Vientiane provinces, and along Route 7, Route 9 and Route 20; and due to unexploded ordnance in those provinces and along Route 7. Levels run from 1 (exercise normal precautions) to 4 (do not travel).",
+   "asOf": "2026-12-13",
+   "sourceTitle": "U.S. Department of State, Laos Travel Advisory",
+   "sourceUrl": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lao.html"
+  },
+  "health": {
+   "label": "Health and vaccines",
+   "value": "Routine shots, plus Hepatitis A, Hepatitis B and typhoid",
+   "detail": "Hepatitis A vaccine is recommended for unvaccinated travelers one year old or older. Hepatitis B vaccine is recommended for unvaccinated travelers younger than 60, and unvaccinated travelers 60 and older may get it. Typhoid vaccine is recommended for most travelers. CDC recommends Japanese encephalitis vaccine for travelers moving to an area with the disease, spending a month or more there, or traveling there frequently, and says to consider it for shorter stays with higher-risk activities such as visiting rural areas. CDC recommends malaria medicine for travelers going to certain areas of Laos: it says malaria is present in the southern provinces of Attapeu, Champasak, Khammouane, Salavan, Savannakhet and Sekong, with rare cases in the north, and none in the cities of Luang Prabang and Vientiane. It says poliovirus has been identified in Laos in the past year. CDC says dogs infected with rabies are commonly found in Laos. CDC does not recommend yellow fever vaccine for this destination, and Laos does not require it. Travel health notices on the page: Global Polio (Level 2, updated December 9, 2026) and Global Measles (Level 1, May 28, 2025). This is a short summary of CDC's traveler page, last reviewed December 9, 2026, not medical advice; CDC advises seeing a doctor at least a month before the trip.",
+   "asOf": "2026-12-13",
+   "sourceTitle": "CDC Travelers' Health, Laos",
+   "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/laos"
+  },
+  "emergency": {
+   "label": "Emergency numbers",
+   "value": "Ambulance 1195 · Fire 1190 · Police 1191",
+   "detail": "The UK Foreign, Commonwealth & Development Office's travel advice for Laos, under Emergency services, lists 1190 for fire, 1191 for the police, and 1195 or 030 525 7239 for an ambulance. It also lists alternative numbers for police stations (241162, 241163, 241164 and 212703) and the tourist police in Vientiane, 021 251 128.",
+   "asOf": "2026-12-13",
+   "sourceTitle": "GOV.UK FCDO travel advice, Laos: Getting help",
+   "sourceUrl": "https://www.gov.uk/foreign-travel-advice/laos/getting-help"
+  }
  }
 }

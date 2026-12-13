@@ -1,10 +1,10 @@
 ---
-title: "The best time to visit Africa, by the numbers: October, then July"
+title: "The best time to visit Africa, by the numbers: October leads, with Tunis and Ikeja added"
 slug: best-time-to-visit-africa
 kicker: "Africa"
-dek: "Nine weather stations, from Rabat to Cape Town, Accra and Antananarivo, and one plain weather rule. October and July tie, with six of the nine passing. North Africa is too hot in summer, Cape Town too cool in winter, Accra too hot for most of the year, and the islands too wet."
+dek: "Eleven weather stations, from Rabat to Cape Town, Accra, Antananarivo, Tunis and Lagos, and one plain weather rule. October leads with seven of the eleven passing. North Africa is too hot in summer, Cape Town too cool in winter, Accra and Lagos too hot for most of the year, and the islands too wet."
 published: "2026-11-23"
-updated: "2026-12-11"
+updated: "2026-12-13"
 photo: tanzania
 related:
   - /morocco/
@@ -16,6 +16,8 @@ related:
   - /seychelles/
   - /ghana/
   - /madagascar/
+  - /tunisia/
+  - /nigeria/
   - /best-places-to-visit-in-october/
   - /best-places-to-visit-in-november/
   - /best-places-to-visit-in-july/
@@ -56,22 +58,30 @@ sources:
   - title: "WMO 1991–2020 climate normals, Antananarivo (67085), NOAA NCEI"
     url: "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-1-WMO-Normals-9120/Madagascar/CSV/ANTANANARIVO_67085.csv"
     asOf: "2026-12-09"
+  - title: "WMO 1991–2020 climate normals, Tunis-Carthage (60715), NOAA NCEI"
+    url: "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-1-WMO-Normals-9120/Tunisia/CSV/TunisCarthage_60715.csv"
+    asOf: "2026-12-12"
+  - title: "WMO 1991–2020 climate normals, Ikeja (65201), NOAA NCEI"
+    url: "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-1-WMO-Normals-9120/Nigeria/CSV/Ikeja_65201.csv"
+    asOf: "2026-12-13"
   - title: "TheTravelFact month lists (rule and per-month tables)"
     url: "https://thetravelfact.com/best-places-to-visit-in-october/"
     asOf: "2026-11-23"
 ---
 
-**Short answer:** Africa reaches well into both hemispheres, so there is no single best month. If you want one answer for a trip that crosses it, it is **October**. Six of the nine African weather stations on our sheets pass the plain rule our month lists use in October: [Rabat](/morocco/#weather), [Marrakech](/morocco/marrakech/#weather), [Cairo](/egypt/#weather), [Cape Town](/south-africa/#weather), [Mauritius](/mauritius/#weather) and [Antananarivo](/madagascar/#weather). **July** ties it at six, but with a different six: Rabat, [Dar es Salaam](/tanzania/#weather), Mauritius, the [Seychelles](/seychelles/#weather), [Accra](/ghana/#weather) and Antananarivo. November is next, at five.
+**Short answer:** Africa reaches well into both hemispheres, so there is no single best month. If you want one answer for a trip that crosses it, it is **October**. Seven of the eleven African weather stations on our sheets pass the plain rule our month lists use in October: [Rabat](/morocco/#weather), [Marrakech](/morocco/marrakech/#weather), [Cairo](/egypt/#weather), [Cape Town](/south-africa/#weather), [Mauritius](/mauritius/#weather), [Antananarivo](/madagascar/#weather) and [Tunis](/tunisia/#weather). **April, July and November** tie for second, with six each, but with different stations: April has Rabat, Marrakech, Cairo, Cape Town, Antananarivo and Tunis; July has Rabat, [Dar es Salaam](/tanzania/#weather), Mauritius, the [Seychelles](/seychelles/#weather), [Accra](/ghana/#weather) and Antananarivo; November has Rabat, Marrakech, Cairo, Cape Town, Mauritius and Tunis.
 
 *Updated 11 December 2026.* This story first ran on 23 November with seven stations, when October and November tied at five. Accra (Ghana) and Antananarivo (Madagascar) are now in the counts; the section on them is below.
 
-That is an editorial call, made from nine tables. Here is how we made it, and where the tables stop.
+*Updated 13 December 2026.* Two more stations are in the counts: [Tunis-Carthage](/tunisia/) (WMO 60715, 3 m) and [Ikeja](/nigeria/) (WMO 65201, 59 m, in Lagos). Tunis passes in April, May, October and November, which takes October from six to seven and breaks its tie with July, and takes April and November from five to six. Ikeja passes only in August, which takes August from four to five. The sections on both are below.
 
-## The rule, and the nine stations
+That is an editorial call, made from eleven tables. Here is how we made it, and where the tables stop.
+
+## The rule, and the eleven stations
 
 Our [month lists](/best-places-to-visit-in-october/) use one rule: a place passes in a month when its **average daily high is from 20 °C to 30 °C** and it gets **less than 100 mm** of precipitation. Nothing else counts. We have no sourced data on prices, crowds, safari sightings or festivals, so they are not in the count.
 
-We have eight African country sheets and one African city sheet. Each prints a single named station with its 1991–2020 monthly normals, distributed by NOAA NCEI:
+We have ten African country sheets and one African city sheet. Each prints a single named station with its 1991–2020 monthly normals, distributed by NOAA NCEI:
 
 | Sheet | Station | Height | What it is |
 |---|---|---:|---|
@@ -84,39 +94,51 @@ We have eight African country sheets and one African city sheet. Each prints a s
 | [Seychelles](/seychelles/) | Seychelles International Airport | 3 m | On Mahé, the only Seychelles file. |
 | [Ghana](/ghana/) | Accra | 62 m | The capital, on the Gulf of Guinea. Not Kumasi or the north. |
 | [Madagascar](/madagascar/) | Antananarivo | 1,310 m | The capital, on the central highlands. Not the coasts or Nosy Be. |
+| [Tunisia](/tunisia/) | Tunis-Carthage | 3 m | The capital's airport, on the north coast. Not Djerba or the desert south. |
+| [Nigeria](/nigeria/) | Ikeja | 59 m | In Lagos, on the Gulf of Guinea. Not Abuja, the Jos Plateau or the north. |
 
-Three of the nine are in North Africa, one is at the continent's southern tip, and five, Accra, Dar es Salaam, Plaisance, Mahé and Antananarivo, are in the tropics by their NCEI positions. By the same files, Rabat sits at 34°03′ N and Cape Town at 33°57′ S, almost the same distance from the equator on opposite sides, so their summers fall six months apart.
+Four of the eleven are in North Africa, one is at the continent's southern tip, and six, Accra, Ikeja, Dar es Salaam, Plaisance, Mahé and Antananarivo, are in the tropics by their NCEI positions. By the same files, Rabat sits at 34°03′ N and Cape Town at 33°57′ S, almost the same distance from the equator on opposite sides, so their summers fall six months apart.
 
 ## The year in one table
 
-Stations passing the rule, by month, out of nine:
+Stations passing the rule, by month, out of eleven:
 
 | Month | Passing | Which | List |
 |---|---:|---|---|
 | January | 1 | Cape Town | [January](/best-places-to-visit-in-january/) |
 | February | 3 | Marrakech, Cairo, Cape Town | [February](/best-places-to-visit-in-february/) |
 | March | 4 | Rabat, Marrakech, Cairo, Cape Town | [March](/best-places-to-visit-in-march/) |
-| April | 5 | Rabat, Marrakech, Cairo, Cape Town, Antananarivo | [April](/best-places-to-visit-in-april/) |
-| May | 4 | Rabat, Marrakech, Cape Town, Antananarivo | [May](/best-places-to-visit-in-may/) |
+| April | 6 | Rabat, Marrakech, Cairo, Cape Town, Antananarivo, Tunis | [April](/best-places-to-visit-in-april/) |
+| May | 5 | Rabat, Marrakech, Cape Town, Antananarivo, Tunis | [May](/best-places-to-visit-in-may/) |
 | June | 4 | Rabat, Dar es Salaam, Mauritius, Antananarivo | [June](/best-places-to-visit-in-june/) |
 | July | 6 | Rabat, Dar es Salaam, Mauritius, Seychelles, Accra, Antananarivo | [July](/best-places-to-visit-in-july/) |
-| August | 4 | Rabat, Mauritius, Accra, Antananarivo | [August](/best-places-to-visit-in-august/) |
+| August | 5 | Rabat, Mauritius, Accra, Antananarivo, Ikeja | [August](/best-places-to-visit-in-august/) |
 | September | 4 | Rabat, Mauritius, Accra, Antananarivo | [September](/best-places-to-visit-in-september/) |
-| October | 6 | Rabat, Marrakech, Cairo, Cape Town, Mauritius, Antananarivo | [October](/best-places-to-visit-in-october/) |
-| November | 5 | Rabat, Marrakech, Cairo, Cape Town, Mauritius | [November](/best-places-to-visit-in-november/) |
+| October | 7 | Rabat, Marrakech, Cairo, Cape Town, Mauritius, Antananarivo, Tunis | [October](/best-places-to-visit-in-october/) |
+| November | 6 | Rabat, Marrakech, Cairo, Cape Town, Mauritius, Tunis | [November](/best-places-to-visit-in-november/) |
 | December | 3 | Marrakech, Cairo, Cape Town | [December](/best-places-to-visit-in-december/) |
 
-Every month has at least one passing station, and no month has more than six of the nine. The pattern is a seesaw. From June to September, North Africa's inland cities overheat and Cape Town drops into winter, while the Indian Ocean side has its dry, cooler months. In October and November both ends are in their shoulder seasons at once.
+Every month has at least one passing station, and no month has more than seven of the eleven. The pattern is a seesaw. From June to September, North Africa's inland cities overheat and Cape Town drops into winter, while the Indian Ocean side has its dry, cooler months. In October and November both ends are in their shoulder seasons at once.
 
 ## North Africa: a spring and an autumn, and a summer that is too hot
 
 Rain is almost never the problem in the north. [Cairo's](/egypt/) table prints less than 7 mm in every month, and 0 mm from June to September. [Marrakech](/morocco/marrakech/) never gets more than 35.2 mm, in March. The problem is heat.
 
 - **Cairo** passes in February, March and April, then again in October, November and December. From May to September the average high is 32.19 °C to 35 °C. October scrapes through at 29.98 °C, which is how the file prints it, to two decimals. January misses at 18.93 °C.
-- **Marrakech** passes February to May and October to December. Its summer is the hottest of the nine tables: 37.7 °C in July and 37.4 °C in August. Winter nights are cold, with an average low of 5.9 °C in January.
+- **Marrakech** passes February to May and October to December. Its summer is the hottest of the eleven tables: 37.7 °C in July and 37.4 °C in August. Winter nights are cold, with an average low of 5.9 °C in January.
 - **Rabat** is the gentlest. The Atlantic keeps its highest average high at 27.8 °C, in August, so it passes for nine straight months, March to November. It fails only from December to February, on temperature, with highs of 17.4 °C to 18.6 °C. July has 0.4 mm of rain.
 
 So for Morocco and Egypt together, the safe windows are **March and April** or **October and November**, when Rabat, Marrakech and Cairo all pass. Our [Europe story](/journal/best-time-to-visit-europe/) covers the Mediterranean's north shore.
+
+## Tunis and Ikeja: a Mediterranean spring and autumn, and one cooler, drier month in Lagos
+
+The two stations added on 12 and 13 December 2026 sit at opposite ends of the northern half of the continent.
+
+[Tunis](/tunisia/), on the Mediterranean coast, follows the same pattern as our [Mediterranean story](/journal/best-time-to-visit-the-mediterranean/): a spring and an autumn window, with summer too hot. It passes in **April** (22.3 °C, 37.9 mm), **May** (26.5 °C, 22.4 mm), **October** (26.7 °C, 54.7 mm) and **November** (21.5 °C, 53.1 mm). June to September fail on heat, with average highs from 30.5 °C in September to 34.5 °C in August; December to March are too cool, from 16.4 °C to 19.4 °C. Its summer is dry: July has 4.4 mm, the driest month in the table. The Tunisian National Tourism Office, as quoted on the sheet, says the coast is pleasant in summer thanks to the sea breeze.
+
+[Ikeja](/nigeria/), in Lagos, is hot all year, like Accra further along the same coast. Every month's average high is at least 28.7 °C, and seven months are above our 30 °C line, from 30.1 °C in June to 34.0 °C in February. It passes only in **August**, at 28.7 °C with 72.4 mm, the dip in rain between July (195.1 mm) and September (205.8 mm). The Federal Ministry of Aviation and Aerospace Development, presenting the Nigerian Meteorological Agency's 2026 seasonal prediction, names the "Little Dry Season (August Break)" among the season's features. July (28.8 °C, 195.1 mm) and September (29.3 °C, 205.8 mm) are cool enough but too wet by our rule. June is the wettest month, at 291.0 mm.
+
+Tunis adds one passing station to April, May, October and November. Ikeja adds one to August. With Tunis, October is the only month with seven passing stations.
 
 ## Cape Town: the opposite calendar
 
@@ -132,7 +154,7 @@ The three tropical stations are warm all year. Their months turn on rain, and on
 
 - **[Dar es Salaam](/tanzania/)** passes only in **June and July**. June averages exactly 30 °C with 31.3 mm; July 29.7 °C with 15.8 mm. August has even less rain, 17.8 mm, but its 30.1 °C average high is a tenth over the line. The wettest month is April, at 263.6 mm.
 - **[Mauritius](/mauritius/)** passes for six months, **June to November**. Plaisance is the coolest tropical station of the three, with highs of 24.6 °C to 30.2 °C, and October is its driest month, at 49.7 mm. February is its wettest, at 263.0 mm.
-- **The [Seychelles](/seychelles/)** pass only in **July**, at 28.7 °C and 79.9 mm. Every other month has more than 100 mm, and January has 426.6 mm, the wettest month in any of the nine tables.
+- **The [Seychelles](/seychelles/)** pass only in **July**, at 28.7 °C and 79.9 mm. Every other month has more than 100 mm, and January has 426.6 mm, the wettest month in any of the eleven tables.
 
 Tanzania National Parks (TANAPA), the government park authority, splits the year into the same blocks the Dar es Salaam table shows. Its trip-planning page, read on 23 November 2026, names a dry season from June to October, which it calls easier for wildlife spotting around water sources; short rains in November and December, with greener scenery and fewer crowds; and long rains from March to May, when it says to check road conditions and lodge availability. The Dar es Salaam table matches that split: March to May have 169.6 mm, 263.6 mm and 172.2 mm, and June to October all stay under 80 mm. TANAPA says Tanzania has varied micro-climates; we have no table for the northern parks, so we do not score the Serengeti.
 
@@ -148,7 +170,7 @@ Antananarivo adds one passing station to every month from April to October, and 
 
 ## Our picks
 
-- **One window for a trip that crosses the continent:** October (Rabat, Marrakech, Cairo, Cape Town, Mauritius and Antananarivo all pass), then November.
+- **One window for a trip that crosses the continent:** October (Rabat, Marrakech, Cairo, Cape Town, Mauritius, Antananarivo and Tunis all pass), then April, July and November, with six each.
 - **For the tropics, Accra included:** July, the only month Accra, Dar es Salaam, Mauritius, the Seychelles and Antananarivo all pass.
 - **Morocco and Egypt together:** March and April, or October and November.
 - **Cape Town:** October to May; South African Tourism's own pick is April and May or September and October.
@@ -157,18 +179,20 @@ Antananarivo adds one passing station to every month from April to October, and 
 - **Seychelles:** July is the only month that passes.
 - **Accra:** July to September; every other month is too hot or too wet by our rule.
 - **Antananarivo:** April to October, with June to September the driest.
+- **Tunis:** April, May, October and November; June to September are too hot, December to March too cool.
+- **Lagos (Ikeja):** August, the only month that passes; July and September are cool enough but too wet.
 - **The months to avoid for North Africa's inland cities:** June to September, on heat.
 
 ## Before you go
 
-The plugs are a patchwork. Our sheets list Types C and E at 127 V and 220 V in [Morocco](/morocco/#plugs); C and F at 220 V in [Egypt](/egypt/#plugs); C, M and N at 230 V in [South Africa](/south-africa/#plugs); D and G at 230 V in [Tanzania](/tanzania/#plugs); C and G at 230 V in [Mauritius](/mauritius/#plugs); Type G at 240 V in the [Seychelles](/seychelles/#plugs); D and G at 230 V in [Ghana](/ghana/#plugs); and five types (C, D, E, J and K) at 127 V or 220 V in [Madagascar](/madagascar/#plugs). Our [plug list](/plug-types-by-country/) has them side by side.
+The plugs are a patchwork. Our sheets list Types C and E at 127 V and 220 V in [Morocco](/morocco/#plugs); C and F at 220 V in [Egypt](/egypt/#plugs); C, M and N at 230 V in [South Africa](/south-africa/#plugs); D and G at 230 V in [Tanzania](/tanzania/#plugs); C and G at 230 V in [Mauritius](/mauritius/#plugs); Type G at 240 V in the [Seychelles](/seychelles/#plugs); D and G at 230 V in [Ghana](/ghana/#plugs); five types (C, D, E, J and K) at 127 V or 220 V in [Madagascar](/madagascar/#plugs); C and E at 230 V in [Tunisia](/tunisia/#plugs); and D and G at 230 V in [Nigeria](/nigeria/#plugs). Our [plug list](/plug-types-by-country/) has them side by side.
 
-The emergency numbers are just as mixed. As printed on our sheets from the UK Foreign, Commonwealth & Development Office's lists, Morocco uses police 190 and ambulance and fire 150; Egypt police 122, ambulance 123 and fire 180; South Africa police 10111 and ambulance and fire 10177; Tanzania 112; the Seychelles 999; Mauritius 999, with 112, 114 and 115 also listed; Ghana 999 or 112, with 192 for the police; and Madagascar 17 for ambulance or police (117 from a mobile) and 18 for fire (118). Our [112 story](/journal/112-emergency-number/) explains where that number works.
+The emergency numbers are just as mixed. As printed on our sheets from the UK Foreign, Commonwealth & Development Office's lists, Morocco uses police 190 and ambulance and fire 150; Egypt police 122, ambulance 123 and fire 180; South Africa police 10111 and ambulance and fire 10177; Tanzania 112; the Seychelles 999; Mauritius 999, with 112, 114 and 115 also listed; Ghana 999 or 112, with 192 for the police; Madagascar 17 for ambulance or police (117 from a mobile) and 18 for fire (118); Tunisia 190 for an ambulance, 198 for fire and 197 for the police; and Nigeria 112. Our [112 story](/journal/112-emergency-number/) explains where that number works.
 
-Only two of the eight countries have a driving line on our sheets. [South Africa](/south-africa/#driving) drives on the left, and it is on our [drive-on-the-left list](/countries-that-drive-on-the-left/). [Ghana](/ghana/#driving) drives on the right, from the National Road Safety Authority as reported by the Ghana News Agency, not from regulation text. The others are left blank until we find an official source.
+Seven of the ten countries have a driving line on our sheets. [South Africa](/south-africa/#driving), [Tanzania](/tanzania/#driving), [Mauritius](/mauritius/#driving) and the [Seychelles](/seychelles/#driving) drive on the left, and they are on our [drive-on-the-left list](/countries-that-drive-on-the-left/). [Ghana](/ghana/#driving) drives on the right, from the National Road Safety Authority as reported by the Ghana News Agency, not from regulation text; [Tunisia](/tunisia/#driving) and [Nigeria](/nigeria/#driving) drive on the right, from their road codes. Morocco, Egypt and Madagascar are left blank until we find an official source.
 
-The U.S. State Department's advisories, as our sheets print them, put the Seychelles at Level 1 and Morocco, Egypt, South Africa, Tanzania, Mauritius, Ghana and Madagascar at Level 2, "Exercise Increased Caution". Read the full advisory on each sheet before you book.
+The U.S. State Department's advisories, as our sheets print them, put the Seychelles at Level 1, Morocco, Egypt, South Africa, Tanzania, Mauritius, Ghana, Madagascar and Tunisia at Level 2, "Exercise Increased Caution", and Nigeria at Level 3, "Reconsider Travel". Read the full advisory on each sheet before you book.
 
 ## What this does not cover
 
-Nine stations are not a continent. We have no table for Kenya, the Sahara, the Serengeti, Kilimanjaro, Kruger, Johannesburg, Luxor or Zanzibar, and no sheet for most of Africa's countries. Antananarivo is on Madagascar's central highlands, so its coasts and Nosy Be are not in the counts, and Accra is not Kumasi, the forest belt or Ghana's north. Kenya was left out of our sheets because no usable named-station normal was found. We do not rank months on prices, crowds, wildlife or events, because we have no sourced data on them. Every figure above is printed, with its station and its source, on the sheet we linked.
+Eleven stations are not a continent. We have no table for Kenya, the Sahara, the Serengeti, Kilimanjaro, Kruger, Johannesburg, Luxor or Zanzibar, and no sheet for most of Africa's countries. Antananarivo is on Madagascar's central highlands, so its coasts and Nosy Be are not in the counts, Accra is not Kumasi, the forest belt or Ghana's north, Ikeja is not Abuja or the north, and Tunis is not Djerba or the south. Kenya was left out of our sheets because no usable named-station normal was found. We do not rank months on prices, crowds, wildlife or events, because we have no sourced data on them. Every figure above is printed, with its station and its source, on the sheet we linked.

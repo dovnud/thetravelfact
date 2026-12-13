@@ -1,0 +1,279 @@
+{
+  "order": 145,
+  "id": "laos",
+  "kind": "country",
+  "name": "Laos",
+  "countrySlug": "laos",
+  "countryName": "Laos",
+  "path": "/laos/",
+  "dek": "Vientiane Capital, WMO 48940, at 171 m. December and January highs just under 30 °C, an April high of 34.8 °C, August rains of 340.8 mm, and the kip.",
+  "paragraphs": [
+    "The reference station is Vientiane Capital, WMO 48940, height 171 m, at 17|58|12 N, 102|34|14 E, in the capital on the Mekong. NOAA NCEI's 1991–2020 collection has 8 Laos files: Luang Prabang, Xayabouly, Thakhek, Savannakhet, Seno, Salavane and Pakse besides Vientiane. None was averaged with Vientiane, so this table is the capital, not Luang Prabang, the northern mountains or the south.",
+    "The highest average high in the table is 34.8 °C, in April, and the lowest is 28.9 °C, in December. The lowest average low is 18.2 °C, in January, tied with December at 19.2 °C as the cool nights of the year; the highest is 25.4 °C, in June. The wettest month is August, at 340.8 mm, and the driest is December, at 5.0 mm; the annual total is 1,663.2 mm. Every month's average high is at least 28.9 °C. Under our month-list rule only December (28.9 °C, 5.0 mm) and January (29.0 °C, 7.4 mm) clear both bars; February to November all have an average high above 30 °C. The Luang Prabang tourism office says November to March is mostly dry, a little cooler, and a great time to explore, and calls April to mid-October the Green Season, \"a time of cooling rains\". No official tipping page was found on this pass, so there is no tipping line."
+  ],
+  "season": [],
+  "climate": {
+    "caption": "Reference station: Vientiane Capital, WMO 48940, at 171 m in the capital. Luang Prabang, Pakse, Savannakhet and four other Laos files in the NOAA NCEI 1991–2020 collection were not averaged with it.",
+    "stationName": "Vientiane Capital",
+    "stationId": "WMO 48940",
+    "period": "1991-2020",
+    "elevation": "171 m",
+    "latitude": "17|58|12|N",
+    "longitude": "102|34|14|E",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "29.0",
+        "low": "18.2",
+        "rain": "7.4",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "31.0",
+        "low": "19.3",
+        "rain": "16.8",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "33.4",
+        "low": "21.7",
+        "rain": "43.8",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "34.8",
+        "low": "24.2",
+        "rain": "89.4",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "33.6",
+        "low": "25.0",
+        "rain": "225.6",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "32.6",
+        "low": "25.4",
+        "rain": "263.8",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "31.8",
+        "low": "25.3",
+        "rain": "299.8",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "31.4",
+        "low": "25.0",
+        "rain": "340.8",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "31.7",
+        "low": "24.6",
+        "rain": "265.0",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "31.7",
+        "low": "23.9",
+        "rain": "87.4",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "30.8",
+        "low": "21.5",
+        "rain": "18.4",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "28.9",
+        "low": "19.2",
+        "rain": "5.0",
+        "precip": null
+      }
+    ],
+    "note": "World Meteorological Organization 1991–2020 climatological standard normals, distributed by NOAA NCEI. Monthly values are copied as printed, with leading spaces removed; a value printed with no leading zero, such as -.3, is shown as -0.3. Whole-number values such as 15 are shown as 15.0.",
+    "sourceTitle": "WMO climate normals 1991-2020, Vientiane Capital (48940)",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-2-WMO-Normals-9120/Laos/CSV/VientianeCapital_48940.csv",
+    "asOf": "2026-12-13"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Type A, B, C, E and F, 230 V, 50 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026, lists Laos as \"Lao Peoples Democratic Republic\" at 230 V and 50 Hz with plug types A, B, C, E and F. The Luang Prabang tourism office says the standard electrical current used in Laos is 220 volts and that plugs with two and three square prongs can be used. Both are printed as read.",
+    "asOf": "2026-12-13",
+    "sources": [
+      {
+        "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+        "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs",
+        "asOf": "2026-12-13"
+      },
+      {
+        "sourceTitle": "Official Website for Tourism Luang Prabang, Basic Information",
+        "sourceUrl": "https://tourismluangprabang.org/travel-guide/basic-information/",
+        "asOf": "2026-12-13"
+      }
+    ]
+  },
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "Article 9 (amended), \"General Regulations\", of the Law on Land Traffic (Amended), No. 23/NA of 12 December 2012, says: \"Road traffic in the Lao PDR is on the right hand side\". The quotation is from the English text on the Lao Services Portal of the Ministry of Industry and Commerce, in the copy archived on 30 June 2023; the live portal did not answer from our fetcher on 13 December 2026. The Lao Trade Portal's copy of the law is in Lao only, and only the Lao text is authoritative.",
+    "asOf": "2026-12-13",
+    "sourceTitle": "Lao Services Portal (Ministry of Industry and Commerce), Law on Land Traffic (Amended) No. 23/NA, Article 9 (archived 30 June 2023)",
+    "sourceUrl": "https://web.archive.org/web/20230630120018/http://lsp.moic.gov.la/?r=site%2Fdisplaylegal&id=235"
+  },
+  "tipping": null,
+  "water": {
+    "label": "Tap water",
+    "value": "Tourism ministry: drink bottled water",
+    "detail": "The Lao tourism ministry's Before You Go page lists \"drinking bottled water\" among the precautions that \"will help prevent most common ailments\", beside eating only well-cooked food and avoiding mosquito bites. It does not say in so many words that tap water is unsafe. CDC's traveler page for Laos, last reviewed December 9, 2026, does not say whether tap water is safe or unsafe. It says food and water standards around the world vary based on the destination, that standards may also differ within a country, and that risk may change depending on the activity. The two lines are printed side by side and are not a ruling on Vientiane's mains.",
+    "asOf": "2026-12-13",
+    "sources": [
+      {
+        "sourceTitle": "Lao Tourism (Ministry of Culture and Tourism, Tourism Marketing and Promotion Department), Before You Go",
+        "sourceUrl": "https://www.tourismlaos.org/before-you-go/",
+        "asOf": "2026-12-13"
+      },
+      {
+        "sourceTitle": "CDC Travelers' Health, Laos",
+        "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/laos",
+        "asOf": "2026-12-13"
+      }
+    ]
+  },
+  "currency": {
+    "label": "Currency",
+    "value": "Lao kip (LAK)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives the Lao People's Democratic Republic the currency name Lao Kip and the code LAK, with 2 decimal places as printed in the list. The Lao tourism ministry's Before You Go page says the kip is the official currency and lists notes of 500 to 100,000 kip, and says US dollars, euros and Thai baht are the best currencies to use when exchanging money.",
+    "asOf": "2026-12-13",
+    "sources": [
+      {
+        "sourceTitle": "ISO 4217 currency list (SIX)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2026-12-13"
+      },
+      {
+        "sourceTitle": "Lao Tourism (Ministry of Culture and Tourism, Tourism Marketing and Promotion Department), Before You Go",
+        "sourceUrl": "https://www.tourismlaos.org/before-you-go/",
+        "asOf": "2026-12-13"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "Asia/Vientiane",
+    "detail": "IANA's zone.tab gives Laos one row, Asia/Vientiane. zone1970.tab puts Laos on the Asia/Bangkok row it shares with Thailand, Christmas Island, Cambodia and Vietnam, and the backward file links Asia/Vientiane to Asia/Bangkok. The sheet prints the zone.tab name. The Lao tourism ministry's Before You Go page says the time in Laos is 7 hours ahead of Greenwich Mean Time (GMT +7).",
+    "asOf": "2026-12-13",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-13"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-13"
+      },
+      {
+        "sourceTitle": "IANA tzdb backward",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/backward",
+        "asOf": "2026-12-13"
+      },
+      {
+        "sourceTitle": "Lao Tourism (Ministry of Culture and Tourism, Tourism Marketing and Promotion Department), Before You Go",
+        "sourceUrl": "https://www.tourismlaos.org/before-you-go/",
+        "asOf": "2026-12-13"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Lao Official Online Visa (Lao eVisa)",
+    "url": "https://laoevisa.gov.la/",
+    "note": "The official Lao eVisa site. The Lao tourism ministry's Before You Go page points travelers to laoevisa.gov.la to obtain an e-visa online. We do not restate a visa rule or fee.",
+    "asOf": "2026-12-13"
+  },
+  "bestTime": {
+    "intro": "Month by month for Vientiane, from the table above (1991–2020, 171 m), and the Luang Prabang tourism office's seasons. That office says November to March is mostly dry, a little cooler, and a great time to explore, and calls April to mid-October the Green Season, \"a time of cooling rains\"; it adds that January to February is winter and that it can get chilly in the cool season. Those lines are the tourism office's, and the numbers are the station file's. The rule line is our month-list test, not a recommendation: it rewards an average high of 20–30 °C and under 100 mm, and in Vientiane only December and January clear both. February to November all have an average high above 30 °C, and May to September also have more than 200 mm of rain. Luang Prabang, the north and the south are not this table.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 29.0 °C, low 18.2 °C, 7.4 mm. The lowest average low in the table. The Luang Prabang tourism office says November to March is mostly dry, a little cooler, and a great time to explore. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "February",
+        "note": "Average high 31.0 °C, low 19.3 °C, 16.8 mm. Fails our month-list rule on heat: the average high is above 30 °C. The Luang Prabang tourism office says November to March is mostly dry, a little cooler, and a great time to explore."
+      },
+      {
+        "month": "March",
+        "note": "Average high 33.4 °C, low 21.7 °C, 43.8 mm. Fails our month-list rule on heat: the average high is above 30 °C."
+      },
+      {
+        "month": "April",
+        "note": "Average high 34.8 °C, low 24.2 °C, 89.4 mm. The highest average high in the table. The Luang Prabang tourism office calls April to mid-October the Green Season, \"a time of cooling rains\". Fails our month-list rule on heat: the average high is above 30 °C."
+      },
+      {
+        "month": "May",
+        "note": "Average high 33.6 °C, low 25.0 °C, 225.6 mm. Fails our month-list rule on both heat (above 30 °C) and precipitation (100 mm or more)."
+      },
+      {
+        "month": "June",
+        "note": "Average high 32.6 °C, low 25.4 °C, 263.8 mm. The highest average low in the table. Fails our month-list rule on both heat (above 30 °C) and precipitation (100 mm or more)."
+      },
+      {
+        "month": "July",
+        "note": "Average high 31.8 °C, low 25.3 °C, 299.8 mm. The least sunny month in the file, at 116.0 hours. Fails our month-list rule on both heat (above 30 °C) and precipitation (100 mm or more)."
+      },
+      {
+        "month": "August",
+        "note": "Average high 31.4 °C, low 25.0 °C, 340.8 mm. The wettest month in the table, with 21 days of 1 mm or more of precipitation, the most in the file. Fails our month-list rule on both heat (above 30 °C) and precipitation (100 mm or more)."
+      },
+      {
+        "month": "September",
+        "note": "Average high 31.7 °C, low 24.6 °C, 265.0 mm. Fails our month-list rule on both heat (above 30 °C) and precipitation (100 mm or more)."
+      },
+      {
+        "month": "October",
+        "note": "Average high 31.7 °C, low 23.9 °C, 87.4 mm. Fails our month-list rule on heat: the average high is above 30 °C."
+      },
+      {
+        "month": "November",
+        "note": "Average high 30.8 °C, low 21.5 °C, 18.4 mm. The Luang Prabang tourism office says November to March is mostly dry, a little cooler, and a great time to explore. Fails our month-list rule on heat: the average high is above 30 °C. The sunniest month in the file, at 225.3 hours."
+      },
+      {
+        "month": "December",
+        "note": "Average high 28.9 °C, low 19.2 °C, 5.0 mm. The driest month in the table and the lowest average high. The Luang Prabang tourism office says November to March is mostly dry, a little cooler, and a great time to explore. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Vientiane Capital (48940)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-2-WMO-Normals-9120/Laos/CSV/VientianeCapital_48940.csv",
+        "asOf": "2026-12-13"
+      },
+      {
+        "sourceTitle": "Official Website for Tourism Luang Prabang, Basic Information",
+        "sourceUrl": "https://tourismluangprabang.org/travel-guide/basic-information/",
+        "asOf": "2026-12-13"
+      }
+    ],
+    "asOf": "2026-12-13"
+  }
+}
