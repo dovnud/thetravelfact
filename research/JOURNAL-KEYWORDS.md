@@ -641,3 +641,25 @@ Why: completes the warmest-in-Europe month run from December, February, March an
 Rejected: best places to visit in europe in may (720) — things-to-do intent we have no data for; best time to visit copenhagen (1,600) — no Copenhagen high/low source until DMI publishes; best time to visit scandinavia — still no Denmark sheet.
 
 Site unit: official driving-side lines for five left-driving sheets that had none — Sri Lanka (Motor Traffic Act s. 148), Mauritius (High Commission consular guidance, MTPA, Road Traffic Act s. 123AM), Malaysia (Foreign Ministry, High Commission in Wellington), Tanzania (Road Traffic Act Cap. 168 s. 61) and Seychelles (Road Transport Regulations reg. 66). All five now appear on /countries-that-drive-on-the-left/ (26 rows, up from 21).
+
+## 13 December 2026
+
+DataForSEO keyword_overview (US, English), two calls, $0.02352 + $0.01992 = $0.04344 (logged in api_spend_log.csv). Balance $26.990948 → $26.947508.
+
+### Country candidates (volume, KD, intent)
+
+Nigeria: nigeria currency 8,100 (KD 22), best time to visit nigeria 140 (KD 0), nigeria plug type 50, nigeria weather by month 20. Laos: laos currency 4,400 (KD 0), best time to visit laos 390 (KD 0), laos weather by month 50, laos plug type 30. Cape Verde: cape verde currency 1,600 (KD 1), cabo verde currency 1,600 (KD 2), best time to visit cape verde / cabo verde 390 (KD 0), cape verde weather by month 170. Estonia: estonia currency 2,400, best time 170, weather by month 140. Kazakhstan: kazakhstan currency 2,400, best time 320.
+
+**Picks: Nigeria and Laos.** Both have complete 1991–2020 max/min/precipitation normals (Ikeja 65201, Vientiane Capital 48940). Cape Verde (Praia and Sal complete) stays a candidate.
+
+### Story pick, 13 December 2026
+
+18. **warmest places in europe in january** — 320, KD 0, informational. URL: /journal/warmest-places-in-europe-in-january/.
+
+Cluster (all KD 0, informational): warmest place in europe in january 590, warmest country in europe in january 590, warm places in europe in january 480, warmest city in europe in january 390, warmest european cities in january 390, warmest places in europe in january 320, where is warm in europe in january 210, plus europe weather in january 260 (weather-by-month intent) and best places to visit in europe in january 1,600 / where to go in europe in january 390 (things-to-do intent, not targeted).
+
+Why: the January companion to the December, February, March, April and May stories, same method, 41 stations. It completes the run from December to May. Larnaka leads at 17.1 °C, ahead of Valencia, Palma and Seville; all 41 stations are cooler in January than in December. No cannibalization: the January month list is global and rule-based; the Europe story gives January one row and now links here; the December and February stories cover other months.
+
+Rejected for now: warmest places in europe in november (260; cluster warmest country in europe in november 320, warm places in europe in november 260) — smaller than the January cluster; next in line for the series. best places to visit in europe in january (1,600) — things-to-do intent we have no data for.
+
+Site unit: Tunis added to the Africa and Mediterranean best-time stories, Ikeja added to the Africa story, Tbilisi added to the Europe best-time story outside the count.

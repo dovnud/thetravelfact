@@ -4,7 +4,7 @@ slug: best-time-to-visit-europe
 kicker: "Europe"
 dek: "We ran one plain weather rule across 42 European weather stations on our sheets. June wins, May and September are close behind, and the south in high summer is the trap."
 published: "2026-11-15"
-updated: "2026-12-11"
+updated: "2026-12-13"
 photo: seville
 related:
   - /spain/seville/
@@ -44,6 +44,7 @@ related:
   - /cyprus/
   - /bulgaria/
   - /serbia/
+  - /georgia/
 sources:
   - title: "TheTravelFact month lists (rule and per-month tables)"
     url: "https://thetravelfact.com/best-places-to-visit-in-june/"
@@ -163,6 +164,12 @@ The two Balkan capitals added on 10 and 11 December 2026 are the most forgiving 
 
 Put next to [Bucharest](/romania/), which misses July and August on heat, and [Podgorica](/montenegro/), which is too hot from June to August, Sofia and Belgrade stay under the 30 °C ceiling all summer. Neither passes in April or October: Sofia's April is 16.7 °C and Belgrade's 18.8 °C.
 
+*Updated 13 December 2026.* The [Georgia](/georgia/) sheet, added on 12 December, uses Tbilisi (WMO 37445, 432 m). Georgia is in the Caucasus, on the edge of Europe, so Tbilisi is not added to the 42-station counts above, just as it was left out of our warmest-in-Europe rankings. It is covered on its own below.
+
+## Just outside the count: Tbilisi
+
+[Tbilisi](/georgia/), the capital of the country of Georgia, passes our rule in four months: **May** (23.9 °C, 82.9 mm), **June** (28.7 °C, 84.0 mm), **September** (26.7 °C, 34.8 mm) and **October** (20.2 °C, 46.3 mm). July (31.7 °C) and August (31.9 °C) fail on heat, and April (18.8 °C) is just too cool. That is close to [Cyprus](/cyprus/): Larnaka also passes in May and October, but its spring starts earlier, in April, and it fails June on heat. Tbilisi's winter is colder than any month on the Mediterranean: January averages 7.1 °C by day and −0.4 °C at night, the only month with an average low below freezing. The Georgian National Tourism Administration calls spring, from April to early June, and autumn, from September to late November, the ideal times for cultural and historical tours. Tbilisi is not the Black Sea coast or the mountains.
+
 ## The north never quite gets there, and that is fine
 
 Some places never pass the rule at all, and it is worth knowing which ones before you plan around warm weather:
@@ -177,7 +184,7 @@ That is not a reason to skip them. It is a reason to pack a layer for Scotland a
 
 ## Winter: chase the Spanish coast, not the sun
 
-No European station on our sheets passes the rule from December to February, so be honest about what a winter trip is. If you want the mildest January, the tables point to Cyprus, Spain and Portugal. [Larnaka](/cyprus/) averages 17.1 °C, the warmest January high on our European sheets, but with 83.2 mm of rain. [Valencia](/spain/valencia/) averages 16.7 °C, [Mallorca](/spain/mallorca/) 16.5 °C, Seville 16.2 °C and Lisbon 15.1 °C. Lisbon is also wet in winter (103.8 mm in January). Valencia is drier, at 38.6 mm. For December alone, with sunshine hours and rain days, see [the warmest places in Europe in December](/journal/warmest-places-in-europe-in-december/).
+No European station on our sheets passes the rule from December to February, so be honest about what a winter trip is. If you want the mildest January, the tables point to Cyprus, Spain and Portugal. [Larnaka](/cyprus/) averages 17.1 °C, the warmest January high on our European sheets, but with 83.2 mm of rain. [Valencia](/spain/valencia/) averages 16.7 °C, [Mallorca](/spain/mallorca/) 16.5 °C, Seville 16.2 °C and Lisbon 15.1 °C. Lisbon is also wet in winter (103.8 mm in January). Valencia is drier, at 38.6 mm. For the full January ranking, see [the warmest places in Europe in January](/journal/warmest-places-in-europe-in-january/); for December, with sunshine hours and rain days, see [the warmest places in Europe in December](/journal/warmest-places-in-europe-in-december/).
 
 At the other end, [Warsaw](/poland/) averages 1.0 °C in January, Kraków 1.6 °C and Prague 2.7 °C. [Helsinki](/finland/) averages -0.7 °C in January and -1.3 °C in February, and [Oslo](/norway/) 0.1 °C in January. Those are highs, not lows.
 

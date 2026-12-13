@@ -1152,4 +1152,20 @@ export const photos: Record<string, PhotoCredit> = {
     licenseUrl: "https://creativecommons.org/licenses/by/4.0",
     page: "https://commons.wikimedia.org/wiki/File:Sidi_Bou_Said,_Tunisia,_19_March_2018_DSC_8004.jpg",
   },
+  "nigeria": {
+    src: "/photos/nigeria.jpg",
+    alt: "Tinubu Square in Lagos, with high-rise buildings behind the square's sign and sculptures",
+    artist: "Jeremy Weate from Abuja, Nigeria",
+    license: "CC BY 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0",
+    page: "https://commons.wikimedia.org/wiki/File:2014_Tinubu_Square_Lagos_Nigeria_14640600637.jpg",
+  },
+  "laos": {
+    src: "/photos/laos.jpg",
+    alt: "The golden Pha That Luang stupa and the King Sayasetthathirath statue in Vientiane",
+    artist: "Stefan Fussan",
+    license: "CC BY-SA 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
+    page: "https://commons.wikimedia.org/wiki/File:Vientiane_-_Pha_That_Luang_-_0001.jpg",
+  },
 };

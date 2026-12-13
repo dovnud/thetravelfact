@@ -148,7 +148,7 @@ What changes if you can move the dates:
 
 - **Go in November instead.** Larnaka averages **23.3 °C** in November with 42.0 mm, and Palma, Valencia and Seville all average **20.1 °C**, with 67.8 mm, 51.6 mm and 72.2 mm of rain. All four pass our rule and appear on the [November list](/best-places-to-visit-in-november/).
 - **Or wait for late winter.** Seville's February high is **18.2 °C**, the warmest February on our European sheets (Larnaka is next, at 17.5 °C), and its February rain (46.2 mm) is lower than December's. Valencia's February high is 17.4 °C, slightly above its December figure. Our [February ranking](/journal/warmest-places-in-europe-in-february/) has the full table.
-- **January is the low point.** Larnaka (17.1 °C), Valencia (16.7 °C), Mallorca (16.5 °C) and Seville (16.2 °C) are still the warmest European stations we cover, but all four are cooler than in December.
+- **January is the low point.** Larnaka (17.1 °C), Valencia (16.7 °C), Mallorca (16.5 °C) and Seville (16.2 °C) are still the warmest European stations we cover, but all four are cooler than in December. Our [January ranking](/journal/warmest-places-in-europe-in-january/) has the full table.
 
 For the full year, including why June is the best month for Europe as a whole, see our [best time to visit Europe](/journal/best-time-to-visit-europe/) story.
 

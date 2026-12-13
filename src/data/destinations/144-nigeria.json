@@ -1,0 +1,249 @@
+{
+  "order": 144,
+  "id": "nigeria",
+  "kind": "country",
+  "name": "Nigeria",
+  "countrySlug": "nigeria",
+  "countryName": "Nigeria",
+  "path": "/nigeria/",
+  "dek": "Ikeja, WMO 65201, at 59 m in Lagos. Average highs of 28.7 to 34.0 °C all year, June rains of 291.0 mm, an August dip, and the naira.",
+  "paragraphs": [
+    "The reference station is Ikeja, WMO 65201, height 59 m, at 6|34|48 N, 3|19|48 E, in Lagos, on the Gulf of Guinea coast in the south-west. NOAA NCEI's 1991–2020 collection has 47 Nigeria files, including Lagos Roof, Abuja, Kano, Port Harcourt, Jos and Maiduguri; none was averaged with Ikeja. So this table is Lagos, not Abuja, the Jos Plateau or the far north. Every temperature and precipitation month in the file is built from 30 years.",
+    "The highest average high in the table is 34.0 °C, in February, and the lowest is 28.7 °C, in August. The lowest average low is 22.2 °C, in November, and the highest is 25.3 °C, in March. The wettest month is June, at 291.0 mm, and the driest is December, at 22.6 mm; the annual total is 1,549.3 mm. Rain dips in August, to 72.4 mm, between July (195.1 mm) and September (205.8 mm). The Federal Ministry of Aviation and Aerospace Development, presenting the Nigerian Meteorological Agency's 2026 seasonal prediction, names the \"Little Dry Season (August Break)\" among the season's features. The file prints no sunshine row. Every month's average high is at least 28.7 °C, so under our month-list rule the 30 °C ceiling and the rain decide the month, and only August clears both. No official Nigerian tipping page was found on this pass, so there is no tipping line, and the water line is CDC's."
+  ],
+  "season": [],
+  "climate": {
+    "caption": "Reference station: Ikeja, WMO 65201, at 59 m in Lagos. Lagos Roof, Abuja, Kano, Port Harcourt and 43 other Nigeria files in the NOAA NCEI 1991–2020 collection were not averaged with it.",
+    "stationName": "Ikeja",
+    "stationId": "WMO 65201",
+    "period": "1991-2020",
+    "elevation": "59 m",
+    "latitude": "6|34|48|N",
+    "longitude": "3|19|48|E",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "33.2",
+        "low": "23.5",
+        "rain": "23.7",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "34.0",
+        "low": "24.8",
+        "rain": "43.6",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "33.7",
+        "low": "25.3",
+        "rain": "71.4",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "33.0",
+        "low": "25.0",
+        "rain": "141.6",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "31.9",
+        "low": "24.4",
+        "rain": "205.3",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "30.1",
+        "low": "22.8",
+        "rain": "291.0",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "28.8",
+        "low": "22.7",
+        "rain": "195.1",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "28.7",
+        "low": "22.6",
+        "rain": "72.4",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "29.3",
+        "low": "22.5",
+        "rain": "205.8",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "30.6",
+        "low": "22.5",
+        "rain": "183.1",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "32.3",
+        "low": "22.2",
+        "rain": "93.8",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "33.2",
+        "low": "23.4",
+        "rain": "22.6",
+        "precip": null
+      }
+    ],
+    "note": "World Meteorological Organization 1991–2020 climatological standard normals, distributed by NOAA NCEI. Monthly values are copied as printed, with leading spaces removed; a value printed with no leading zero, such as -.3, is shown as -0.3. Whole-number values such as 15 are shown as 15.0.",
+    "sourceTitle": "WMO climate normals 1991-2020, Ikeja (65201)",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-1-WMO-Normals-9120/Nigeria/CSV/Ikeja_65201.csv",
+    "asOf": "2026-12-13"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Type D and G, 230 V, 50 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026, shows Nigeria at 230 V and 50 Hz with plug types D and G.",
+    "asOf": "2026-12-13",
+    "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+    "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs"
+  },
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "Regulation 162 of Nigeria's National Road Traffic Regulations, 2012 (Federal Road Safety Commission (Establishment) Act, 2007; Official Gazette No. 101, 25 December 2012, S.I. No. 61), headed \"Overtaking\", says in paragraph (1) that a driver approaching and passing another vehicle coming from the opposite direction \"shall ... drive his vehicle on the right or near side of the public road\", and in paragraph (3) that a driver rounding any curve or corner shall \"keep as close as possible to the right hand side of the road\". Schedule 15, the driving-test requirements, lists \"Keep well to the right in normal driving.\" The text is the copy of the regulations published on the Federal Road Safety Corps website (frsc.gov.ng); the 2016 amendment regulations were not checked against it.",
+    "asOf": "2026-12-13",
+    "sourceTitle": "Federal Road Safety Corps, National Road Traffic Regulations, 2012 (regulation 162 and Schedule 15)",
+    "sourceUrl": "https://frsc.gov.ng/old/NATROADTRAFFICREGS2012.pdf"
+  },
+  "tipping": null,
+  "water": {
+    "label": "Tap water",
+    "value": "No yes-or-no line from CDC",
+    "detail": "CDC's traveler page for Nigeria, last reviewed December 9, 2026, does not say whether tap water is safe or unsafe. It says food and water standards around the world vary based on the destination, that standards may also differ within a country, and that risk may change depending on the activity. It says active cholera transmission is widespread in Nigeria, and that avoiding unsafe food and water and washing hands can help prevent cholera. No official Nigerian government or tourism page on tap water was found on this pass. This line is not a yes or a no.",
+    "asOf": "2026-12-13",
+    "sources": [
+      {
+        "sourceTitle": "CDC Travelers' Health, Nigeria",
+        "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/nigeria",
+        "asOf": "2026-12-13"
+      }
+    ]
+  },
+  "currency": {
+    "label": "Currency",
+    "value": "Naira (NGN)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives Nigeria the currency name Naira and the code NGN, with 2 decimal places as printed in the list.",
+    "asOf": "2026-12-13",
+    "sources": [
+      {
+        "sourceTitle": "ISO 4217 currency list (SIX)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2026-12-13"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "Africa/Lagos",
+    "detail": "IANA's zone.tab gives Nigeria one row, Africa/Lagos. zone1970.tab puts Nigeria on the Africa/Lagos row it shares with Angola, Benin, DR Congo (west), Central African Republic, Republic of the Congo, Cameroon, Gabon, Equatorial Guinea and Niger, and labels that row West Africa Time. The sheet prints the zone name.",
+    "asOf": "2026-12-13",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-13"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-13"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Nigeria Immigration Service, Tourism Visa (F5A)",
+    "url": "https://immigration.gov.ng/info-center/tourism-visa-f5a/",
+    "note": "The Nigeria Immigration Service's tourism visa page, which says applications are made online through the e-Visa or an embassy. From our fetcher on 13 December 2026 the page returned a bot-check page, so we read the copy archived on 26 November 2026; the link is the live address. We do not restate a visa rule or fee.",
+    "asOf": "2026-12-13"
+  },
+  "bestTime": {
+    "intro": "Month by month for Ikeja, in Lagos, from the table above (1991–2020, 59 m). The rule line is our month-list test, not a recommendation: it rewards an average high of 20–30 °C and under 100 mm, and in Ikeja only August clears both (28.7 °C, 72.4 mm). July (28.8 °C) and September (29.3 °C) are cool enough but have 195.1 mm and 205.8 mm of rain; June is 0.1 °C over the 30 °C line and the wettest month. No national seasons page from the Nigerian Meteorological Agency was opened, because nimet.gov.ng did not load from our fetcher on 13 December 2026, so the notes are the table, the month-list rule and one line from the aviation ministry. Lagos is not Abuja, the plateau or the north.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 33.2 °C, low 23.5 °C, 23.7 mm. One of the driest months in the Ikeja table, at 23.7 mm, with 1.3 days of 1 mm or more of precipitation. Fails our month-list rule on heat: the average high is above 30 °C."
+      },
+      {
+        "month": "February",
+        "note": "Average high 34.0 °C, low 24.8 °C, 43.6 mm. The highest average high in the table. Fails our month-list rule on heat: the average high is above 30 °C."
+      },
+      {
+        "month": "March",
+        "note": "Average high 33.7 °C, low 25.3 °C, 71.4 mm. Fails our month-list rule on heat: the average high is above 30 °C."
+      },
+      {
+        "month": "April",
+        "note": "Average high 33.0 °C, low 25.0 °C, 141.6 mm. Fails our month-list rule on both heat (above 30 °C) and precipitation (100 mm or more)."
+      },
+      {
+        "month": "May",
+        "note": "Average high 31.9 °C, low 24.4 °C, 205.3 mm. Fails our month-list rule on both heat (above 30 °C) and precipitation (100 mm or more)."
+      },
+      {
+        "month": "June",
+        "note": "Average high 30.1 °C, low 22.8 °C, 291.0 mm. The wettest month in the table, with 15.1 days of 1 mm or more of precipitation, the most in the file. Fails our month-list rule on both heat (above 30 °C) and precipitation (100 mm or more)."
+      },
+      {
+        "month": "July",
+        "note": "Average high 28.8 °C, low 22.7 °C, 195.1 mm. Fails our month-list rule on precipitation: 100 mm or more."
+      },
+      {
+        "month": "August",
+        "note": "Average high 28.7 °C, low 22.6 °C, 72.4 mm. The lowest average high in the table, and a sharp dip in rain between July (195.1 mm) and September (205.8 mm). The Federal Ministry of Aviation and Aerospace Development, presenting the Nigerian Meteorological Agency's 2026 seasonal prediction, names the \"Little Dry Season (August Break)\" among the season's features. It is the only month in the Ikeja table that passes. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "September",
+        "note": "Average high 29.3 °C, low 22.5 °C, 205.8 mm. The second-wettest month in the table. Fails our month-list rule on precipitation: 100 mm or more."
+      },
+      {
+        "month": "October",
+        "note": "Average high 30.6 °C, low 22.5 °C, 183.1 mm. Fails our month-list rule on both heat (above 30 °C) and precipitation (100 mm or more)."
+      },
+      {
+        "month": "November",
+        "note": "Average high 32.3 °C, low 22.2 °C, 93.8 mm. The lowest average low in the table. Fails our month-list rule on heat: the average high is above 30 °C."
+      },
+      {
+        "month": "December",
+        "note": "Average high 33.2 °C, low 23.4 °C, 22.6 mm. The driest month in the table, with 1.7 days of 1 mm or more of precipitation. Fails our month-list rule on heat: the average high is above 30 °C."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Ikeja (65201)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-1-WMO-Normals-9120/Nigeria/CSV/Ikeja_65201.csv",
+        "asOf": "2026-12-13"
+      },
+      {
+        "sourceTitle": "Federal Ministry of Aviation and Aerospace Development, press release on the 2026 Seasonal Climate Prediction (NiMet)",
+        "sourceUrl": "https://aviation.gov.ng/aviation-news/press-release/fg-unveils-2026-seasonal-climate-prediction,-reaffirms-commitment-to-climate-informed-development",
+        "asOf": "2026-12-13"
+      }
+    ],
+    "asOf": "2026-12-13"
+  }
+}
