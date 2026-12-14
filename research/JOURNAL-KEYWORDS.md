@@ -663,3 +663,25 @@ Why: the January companion to the December, February, March, April and May stori
 Rejected for now: warmest places in europe in november (260; cluster warmest country in europe in november 320, warm places in europe in november 260) — smaller than the January cluster; next in line for the series. best places to visit in europe in january (1,600) — things-to-do intent we have no data for.
 
 Site unit: Tunis added to the Africa and Mediterranean best-time stories, Ikeja added to the Africa story, Tbilisi added to the Europe best-time story outside the count.
+
+## 14 December 2026
+
+DataForSEO keyword_overview (US, English), one call, 98 keywords, $0.02304 (logged in api_spend_log.csv). Balance $26.947508 → $26.924468.
+
+### Country candidates (volume, KD, intent)
+
+Venezuela: venezuela currency 18,100 (KD 22), best time to visit venezuela 90. Ecuador: ecuador currency 14,800 (KD 0), best time 1,000. Honduras: honduras currency 9,900, best time 390. Cambodia: cambodia currency 8,100, best time 880. Paraguay: paraguay currency 6,600 (KD 0), best time 90. Nicaragua, Bolivia and Qatar: currency 6,600 each. Albania: albania currency 5,400, best time 590. Others: kenya currency 4,400, trinidad and tobago currency 3,600, bangladesh currency 4,400 (13 December), estonia, kazakhstan, latvia, lithuania, slovakia, luxembourg, jordan, lebanon, guyana, suriname and myanmar currency 2,400 each, cape verde / cabo verde currency 1,600.
+
+**Picks: Venezuela and Paraguay.** Venezuela has the largest demand of any unbuilt country and complete Caracas-La Carlota normals; Paraguay (6,600, KD 0) has complete Asunción-Silvio Pettirossi normals and was a named candidate. Not built: Ecuador (the only NCEI file, Rumipamba-Salcedo, has no max/min), Honduras, Nicaragua, Bolivia, Cambodia, Qatar and Albania (no NCEI 1991–2020 folder).
+
+### Story pick, 14 December 2026
+
+19. **warmest places in europe in november** — 260, KD 0, informational. URL: /journal/warmest-places-in-europe-in-november/.
+
+Cluster (all KD 0, informational): warmest place in europe in november 320, warmest country in europe in november 320, warmest places in europe in november 260, warm places in europe in november 260, where is warm in europe in november 110, plus europe weather in november 320 (weather-by-month intent).
+
+Why: the planned November companion to the December-to-May stories, same method, 41 stations. Larnaka leads at 23.3 °C; Valencia, Seville and Palma tie at 20.1 °C, and those four are the only European stations on our sheets on the November list. No cannibalization: the November month list is global and rule-based; the Europe story gives November one row; the December and January stories cover other months and now link here.
+
+Rejected: best places to visit in europe in november (2,400) — things-to-do intent we have no data for; cheapest countries to visit in europe (5,400) — we have no sourced price data; warmest places in europe in october (170) — smaller; best time to visit the canary islands (590, KD 2) — no Canary Islands table.
+
+Site unit: Uruguay, Venezuela and Paraguay added to the South America best-time story (now eight stations; September and February tie at four each).

@@ -68,7 +68,7 @@ sources:
 
 **Short answer:** of the 41 European weather stations on our sheets that print a January average high, the warmest is **Larnaka, on the south coast of Cyprus, at 17.1 °C**. Among the places on the western side of the Mediterranean, **Valencia, at 16.7 °C**, leads, with [Palma de Mallorca](/spain/mallorca/) (16.5 °C) and [Seville](/spain/seville/) (16.2 °C) close behind, then [Lisbon](/portugal/lisbon/) (15.1 °C). Spain holds three of the top four places. None of them is beach weather: no European station on our sheets reaches the 20 °C average high our [January list](/best-places-to-visit-in-january/) asks for, and the closest, Larnaka, is 2.9 °C short.
 
-That is a ranking of the stations we cover, not of every town in Europe. Every number below is printed on one of our destination sheets, which name the station and the source, or comes from the same official station file. It is the January companion to our [December](/journal/warmest-places-in-europe-in-december/), [February](/journal/warmest-places-in-europe-in-february/), [March](/journal/warmest-places-in-europe-in-march/), [April](/journal/warmest-places-in-europe-in-april/) and [May](/journal/warmest-places-in-europe-in-may/) stories and uses the same method.
+That is a ranking of the stations we cover, not of every town in Europe. Every number below is printed on one of our destination sheets, which name the station and the source, or comes from the same official station file. It is the January companion to our [November](/journal/warmest-places-in-europe-in-november/), [December](/journal/warmest-places-in-europe-in-december/), [February](/journal/warmest-places-in-europe-in-february/), [March](/journal/warmest-places-in-europe-in-march/), [April](/journal/warmest-places-in-europe-in-april/) and [May](/journal/warmest-places-in-europe-in-may/) stories and uses the same method.
 
 ## How we ranked them
 
@@ -163,7 +163,7 @@ What changes if you can move the dates:
 - **Go in December or February instead.** Larnaka averages 18.9 °C in December and Seville 18.2 °C in February, the warmest December and February on our European sheets. See the [December](/journal/warmest-places-in-europe-in-december/) and [February](/journal/warmest-places-in-europe-in-february/) rankings.
 - **Wait for March, and Seville passes** (full ranking in our [March story](/journal/warmest-places-in-europe-in-march/)). Its March average high is 21.5 °C, and it is the only European station on our sheets on the [March list](/best-places-to-visit-in-march/).
 - **By April, the south opens up.** Seville, Larnaka, Valencia, Lisbon and Palma all pass in April; see the [April list](/best-places-to-visit-in-april/).
-- **Or go back to November.** Larnaka averages 23.3 °C in November, and Palma, Valencia and Seville 20.1 °C; all four are on the [November list](/best-places-to-visit-in-november/).
+- **Or go back to November.** Larnaka averages 23.3 °C in November, and Palma, Valencia and Seville 20.1 °C; all four are on the [November list](/best-places-to-visit-in-november/). For the full November ranking, see [the warmest places in Europe in November](/journal/warmest-places-in-europe-in-november/).
 
 For the full year, including why June is the best month for Europe as a whole, see our [best time to visit Europe](/journal/best-time-to-visit-europe/) story, and for the coast alone, [the best time to visit the Mediterranean](/journal/best-time-to-visit-the-mediterranean/).
 

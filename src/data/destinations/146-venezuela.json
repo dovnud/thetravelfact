@@ -1,0 +1,247 @@
+{
+  "order": 146,
+  "id": "venezuela",
+  "kind": "country",
+  "name": "Venezuela",
+  "countrySlug": "venezuela",
+  "countryName": "Venezuela",
+  "path": "/venezuela/",
+  "dek": "Caracas-La Carlota, WMO 80416, at 850 m in the capital. Average highs between 27.1 and 29.4 °C all year, March the driest month at 20.7 mm, October the wettest at 144.3 mm, and the bolívar soberano.",
+  "paragraphs": [
+    "The reference station is Caracas-La Carlota, WMO 80416, height 850 m, at 10|29|17 N, 066|51|04 W, in the capital. NOAA NCEI's 1991–2020 collection has 36 Venezuela files, including Maiquetía airport on the coast, Maracaibo, Mérida, Porlamar on Margarita Island, Ciudad Bolívar and Santa Elena de Uairén; none was averaged with La Carlota. So this table is Caracas, not the Caribbean coast, the Andes, the Llanos or the south. Every temperature, precipitation and rain-day month in the file is built from 30 years.",
+    "The average high barely moves: the highest is 29.4 °C, in May, and the lowest is 27.1 °C, in December and January. The lowest average low is 17.3 °C, in January, and the highest is 21.2 °C, in May. The wettest month is October, at 144.3 mm, and the driest is March, at 20.7 mm; the annual total is 1,104.1 mm. INAMEH, the national meteorological institute, said in April 2025 that Venezuela has two main seasons: the dry period, from November to April, and the rainy period, which begins in April and spreads gradually to the central region by the first days of June. Under our month-list rule January to May pass; June to December all have 100 mm or more. The file prints no sunshine row. No official driving-side text was opened on this pass, and no official Venezuelan tipping page was found, so there is no driving line and no tipping line."
+  ],
+  "season": [],
+  "climate": {
+    "caption": "Reference station: Caracas-La Carlota, WMO 80416, at 850 m in the capital. Maiquetía airport, Maracaibo, Mérida, Porlamar and 32 other Venezuela files in the NOAA NCEI 1991–2020 collection were not averaged with it.",
+    "stationName": "Caracas-La Carlota",
+    "stationId": "WMO 80416",
+    "period": "1991-2020",
+    "elevation": "850 m",
+    "latitude": "10|29|17|N",
+    "longitude": "066|51|04|W",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "27.1",
+        "low": "17.3",
+        "rain": "56.1",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "27.6",
+        "low": "17.7",
+        "rain": "42.5",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "28.6",
+        "low": "18.5",
+        "rain": "20.7",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "29.3",
+        "low": "20.0",
+        "rain": "48.1",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "29.4",
+        "low": "21.2",
+        "rain": "70.2",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "28.5",
+        "low": "21.0",
+        "rain": "112.6",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "28.0",
+        "low": "20.5",
+        "rain": "121.1",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "28.3",
+        "low": "20.8",
+        "rain": "132.7",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "28.8",
+        "low": "20.9",
+        "rain": "118.4",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "28.6",
+        "low": "20.8",
+        "rain": "144.3",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "28.1",
+        "low": "20.3",
+        "rain": "130.0",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "27.1",
+        "low": "18.6",
+        "rain": "107.4",
+        "precip": null
+      }
+    ],
+    "note": "World Meteorological Organization 1991–2020 climatological standard normals, distributed by NOAA NCEI. Monthly values are copied as printed, with leading spaces removed; a value printed with no leading zero, such as -.3, is shown as -0.3. Whole-number values such as 15 are shown as 15.0.",
+    "sourceTitle": "WMO climate normals 1991-2020, Caracas-La Carlota (80416)",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-3-WMO-Normals-9120/Venezuela/CSV/CaracasLaCalota_80416.csv",
+    "asOf": "2026-12-14"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Type A and B, 120 V, 60 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026, shows Venezuela at 120 V and 60 Hz with plug types A and B.",
+    "asOf": "2026-12-14",
+    "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+    "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs"
+  },
+  "driving": null,
+  "tipping": null,
+  "water": {
+    "label": "Tap water",
+    "value": "State Department: contaminated water is a source of significant gastrointestinal infection",
+    "detail": "The U.S. Department of State's travel advisory for Venezuela, dated 27 June 2026 in the State Department's feed, says: \"Contaminated water is a source of significant gastrointestinal infection in Venezuela.\" CDC's traveler page for Venezuela, last reviewed December 2, 2026, does not say whether tap water is safe or unsafe. It says food and water standards around the world vary based on the destination, that standards may also differ within a country, and that risk may change depending on the activity. The two lines are printed side by side and are not a ruling on any one city's mains.",
+    "asOf": "2026-12-14",
+    "sources": [
+      {
+        "sourceTitle": "U.S. Department of State, Venezuela Travel Advisory (feed dated 27 June 2026)",
+        "sourceUrl": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.ven.html",
+        "asOf": "2026-12-14"
+      },
+      {
+        "sourceTitle": "CDC Travelers' Health, Venezuela",
+        "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/venezuela",
+        "asOf": "2026-12-14"
+      }
+    ]
+  },
+  "currency": {
+    "label": "Currency",
+    "value": "Bolívar soberano (VES, VED)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives Venezuela (Bolivarian Republic of) two rows, both with the currency name Bolívar Soberano and 2 decimal places as printed in the list: one with the code VES and one with the code VED. The list does not explain the two codes, so both are printed as listed.",
+    "asOf": "2026-12-14",
+    "sources": [
+      {
+        "sourceTitle": "ISO 4217 currency list (SIX)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2026-12-14"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "America/Caracas",
+    "detail": "IANA's zone.tab gives Venezuela one row, America/Caracas, and zone1970.tab gives it the same single row. The sheet prints the zone name.",
+    "asOf": "2026-12-14",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-14"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-14"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Consulate General of Venezuela in Barcelona, list of countries whose citizens do not need a tourist visa",
+    "url": "https://consuladobarcelona.gob.ve/webalterna/paises-cuyos-ciudadanos-no-requieren-visado-de-turista-para-ingresar-en-venezuela/",
+    "note": "A page of the Consulate General of Venezuela in Barcelona listing the countries whose citizens do not need a tourist visa to enter Venezuela. The migration service SAIME's own site did not answer from our fetcher on 14 December 2026. We do not restate a visa rule or fee.",
+    "asOf": "2026-12-14"
+  },
+  "bestTime": {
+    "intro": "Month by month for Caracas-La Carlota, in the capital, from the table above (1991–2020, 850 m), and INAMEH's seasons. INAMEH's president said in April 2025 that Venezuela has two main seasons, the dry period from November to April and the rainy period, which begins in April and spreads gradually to the central region by the first days of June; he also said the tropical cyclone season begins officially on 1 June. Those lines are INAMEH's, and the numbers are the station file's. The rule line is our month-list test, not a recommendation: it rewards an average high of 20–30 °C and under 100 mm, and in Caracas January to May clear both. June to December fail only on rain; no month's average high is above 30 °C or below 20 °C. The coast, the Andes, the Llanos and the south are not this table.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 27.1 °C, low 17.3 °C, 56.1 mm. Tied with December for the lowest average high in the table. INAMEH's president said in April 2025 that Venezuela has two main seasons, the dry period from November to April and the rainy period. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "February",
+        "note": "Average high 27.6 °C, low 17.7 °C, 42.5 mm. INAMEH's president said in April 2025 that Venezuela has two main seasons, the dry period from November to April and the rainy period. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "March",
+        "note": "Average high 28.6 °C, low 18.5 °C, 20.7 mm. The driest month in the table, with 2.2 days of 1 mm or more of precipitation, the fewest in the file. INAMEH's president said in April 2025 that Venezuela has two main seasons, the dry period from November to April and the rainy period. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "April",
+        "note": "Average high 29.3 °C, low 20.0 °C, 48.1 mm. INAMEH's president said in April 2025 that the rainy period begins in April and spreads gradually to the central region by the first days of June. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "May",
+        "note": "Average high 29.4 °C, low 21.2 °C, 70.2 mm. The highest average high and the highest average low in the table. INAMEH's president said in April 2025 that the rainy period begins in April and spreads gradually to the central region by the first days of June. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "June",
+        "note": "Average high 28.5 °C, low 21.0 °C, 112.6 mm. INAMEH's president said in April 2025 that the rainy period begins in April and spreads gradually to the central region by the first days of June. Fails our month-list rule on precipitation: 100 mm or more."
+      },
+      {
+        "month": "July",
+        "note": "Average high 28.0 °C, low 20.5 °C, 121.1 mm. The lowest average high since January, tied with December and January, and 12.7 days of 1 mm or more of precipitation, the most in the file. Fails our month-list rule on precipitation: 100 mm or more."
+      },
+      {
+        "month": "August",
+        "note": "Average high 28.3 °C, low 20.8 °C, 132.7 mm. Fails our month-list rule on precipitation: 100 mm or more."
+      },
+      {
+        "month": "September",
+        "note": "Average high 28.8 °C, low 20.9 °C, 118.4 mm. Fails our month-list rule on precipitation: 100 mm or more."
+      },
+      {
+        "month": "October",
+        "note": "Average high 28.6 °C, low 20.8 °C, 144.3 mm. The wettest month in the table. Fails our month-list rule on precipitation: 100 mm or more."
+      },
+      {
+        "month": "November",
+        "note": "Average high 28.1 °C, low 20.3 °C, 130.0 mm. INAMEH's president said in April 2025 that Venezuela has two main seasons, the dry period from November to April and the rainy period. Fails our month-list rule on precipitation: 100 mm or more."
+      },
+      {
+        "month": "December",
+        "note": "Average high 27.1 °C, low 18.6 °C, 107.4 mm. Tied with January for the lowest average high in the table. INAMEH's president said in April 2025 that Venezuela has two main seasons, the dry period from November to April and the rainy period. Fails our month-list rule on precipitation: 100 mm or more."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Caracas-La Carlota (80416)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-3-WMO-Normals-9120/Venezuela/CSV/CaracasLaCalota_80416.csv",
+        "asOf": "2026-12-14"
+      },
+      {
+        "sourceTitle": "INAMEH (Instituto Nacional de Meteorología e Hidrología), INAMEH advierte sobre ondas tropicales y fenómenos climáticos en Venezuela (30 April 2025)",
+        "sourceUrl": "http://www.inameh.gob.ve/web/prensa/notic.php?n=2624",
+        "asOf": "2026-12-14"
+      }
+    ],
+    "asOf": "2026-12-14"
+  }
+}
