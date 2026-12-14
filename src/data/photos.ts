@@ -1168,4 +1168,20 @@ export const photos: Record<string, PhotoCredit> = {
     licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     page: "https://commons.wikimedia.org/wiki/File:Vientiane_-_Pha_That_Luang_-_0001.jpg",
   },
+  "venezuela": {
+    src: "/photos/venezuela.jpg",
+    alt: "The Caracas skyline and the green Ávila mountains, seen from the grounds of the Universidad Central de Venezuela",
+    artist: "JCFG1989",
+    license: "CC BY-SA 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
+    page: "https://commons.wikimedia.org/wiki/File:Caracas_view_from_UCV_grounds_towards_the_east_2012.jpg",
+  },
+  "paraguay": {
+    src: "/photos/paraguay.jpg",
+    alt: "The white Palacio de los López, the government palace, with its central tower and gardens in Asunción",
+    artist: "W. Bulach",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    page: "https://commons.wikimedia.org/wiki/File:00_3819_Asunci%C3%B3n_-_Paraguay_(S%C3%BCdamerika).jpg",
+  },
 };

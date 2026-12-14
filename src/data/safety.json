@@ -2302,5 +2302,57 @@
    "sourceTitle": "GOV.UK FCDO travel advice, Laos: Getting help",
    "sourceUrl": "https://www.gov.uk/foreign-travel-advice/laos/getting-help"
   }
+ },
+ "venezuela": {
+  "advisory": {
+   "label": "Travel advisory",
+   "value": "Level 3: Reconsider Travel",
+   "detail": "The U.S. Department of State's travel advisory for Venezuela is Level 3, \"Reconsider Travel\", due to risk of crime, kidnapping, terrorism, poor health infrastructure and natural disaster, and it says some areas have increased risk. The State Department's feed dates this advisory 27 June 2026. It says that on 24 June 2026 Venezuela experienced a powerful foreshock and earthquake in rapid succession, which caused extensive damage and disruption to transportation, infrastructure and emergency services, and that the Consular Section at the U.S. Embassy in Caracas is currently providing emergency services only to U.S. citizens. It warns of violent crime and kidnapping, says travelers face increased risk using unregulated taxis from Maiquetía Simón Bolívar International Airport serving Caracas, and says nighttime travel between cities is risky. It says Venezuela's healthcare system is in a state of severe crisis. It says do not travel to the Venezuela-Colombia border region (20 miles from the border), Amazonas, Apure, Guárico and Táchira states, Aragua state outside Maracay, and rural areas of Bolívar state. Levels run from 1 (exercise normal precautions) to 4 (do not travel).",
+   "asOf": "2026-12-14",
+   "sourceTitle": "U.S. Department of State, Venezuela Travel Advisory",
+   "sourceUrl": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.ven.html"
+  },
+  "health": {
+   "label": "Health and vaccines",
+   "value": "Routine shots, plus Hepatitis A and Hepatitis B; yellow fever and malaria medicine for some areas",
+   "detail": "Hepatitis A vaccine is recommended for unvaccinated travelers one year old or older. Hepatitis B vaccine is recommended for unvaccinated travelers younger than 60, and unvaccinated travelers 60 and older may get it. CDC says to consider a typhoid vaccine if you might travel to areas with poor sanitation and unsafe water, including rural areas, spend a long time in Venezuela, or visit friends or relatives. CDC recommends yellow fever vaccine for all travelers aged 9 months or older, except that it is generally not recommended for travel limited to the Distrito Capital or the states of Aragua, Carabobo, Miranda, Vargas or Yaracuy, and not recommended for travel limited to areas above 2,300 m in Mérida, Táchira or Trujillo, the states of Falcón or Lara, Margarita Island, or the cities of Caracas or Valencia. CDC says Venezuela does not require yellow fever vaccine from travelers arriving directly from the United States, but requires it for travelers aged 1 year or older arriving from Brazil. CDC recommends malaria medicine for travelers going to certain areas: all areas below 1,700 m and Angel Falls. CDC says dogs infected with rabies are sometimes found in Venezuela and that rabies is also present in bats. Travel health notices on the page: Yellow Fever in Venezuela (Level 2, December 02, 2026), which says the Venezuelan Ministry of Health has reported yellow fever cases in La Guaira, where vaccine was previously not recommended, and that travelers to La Guaira are now recommended to get vaccinated; and Global Measles (Level 1, May 28, 2025). This is a short summary of CDC's traveler page, last reviewed December 2, 2026, not medical advice; CDC advises seeing a doctor at least a month before the trip.",
+   "asOf": "2026-12-14",
+   "sourceTitle": "CDC Travelers' Health, Venezuela",
+   "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/venezuela"
+  },
+  "emergency": {
+   "label": "Emergency numbers",
+   "value": "911 (ambulance, fire, police)",
+   "detail": "The UK Foreign, Commonwealth & Development Office's travel advice for Venezuela, under Emergency services, lists 911 for ambulance, fire and police.",
+   "asOf": "2026-12-14",
+   "sourceTitle": "GOV.UK FCDO travel advice, Venezuela: Getting help",
+   "sourceUrl": "https://www.gov.uk/foreign-travel-advice/venezuela/getting-help"
+  }
+ },
+ "paraguay": {
+  "advisory": {
+   "label": "Travel advisory",
+   "value": "Level 1: Exercise Normal Precautions",
+   "detail": "The U.S. Department of State's travel advisory for Paraguay is Level 1, \"Exercise Normal Precautions\", due to crime. The State Department's feed dates this advisory 19 August 2026. It says Paraguay is generally a safe destination for travelers and that some areas have increased crime risk. It says to exercise increased caution in the departments of Alto Paraná, Amambay, Canindeyú, Concepción and San Pedro due to crime, and that U.S. government employees are prohibited from using municipal buses in Paraguay because of the risk of robbery and assault. Levels run from 1 (exercise normal precautions) to 4 (do not travel).",
+   "asOf": "2026-12-14",
+   "sourceTitle": "U.S. Department of State, Paraguay Travel Advisory",
+   "sourceUrl": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.pry.html"
+  },
+  "health": {
+   "label": "Health and vaccines",
+   "value": "Routine shots, plus Hepatitis A and Hepatitis B; yellow fever for most areas",
+   "detail": "Hepatitis A vaccine is recommended for unvaccinated travelers one year old or older. Hepatitis B vaccine is recommended for unvaccinated travelers younger than 60, and unvaccinated travelers 60 and older may get it. CDC says to consider a typhoid vaccine if you might travel to areas with poor sanitation and unsafe water, including rural areas, spend a long time in Paraguay, or visit friends or relatives. CDC recommends yellow fever vaccine for all travelers aged 9 months or older, except that it is generally not recommended for travel limited to the city of Asunción. CDC says Paraguay does not require yellow fever vaccine from travelers arriving directly from the United States, but requires it for travelers aged 1 year or older arriving from Bolivia, Brazil, Peru or Venezuela. CDC says dogs infected with rabies are commonly found in Paraguay, and that rabies is also commonly found in some terrestrial wildlife species and bats. The page lists malaria as a risk in some parts of Paraguay, and lists dengue, spread by mosquito bites, among the diseases to avoid. Travel health notice on the page: Global Measles (Level 1, May 28, 2025). This is a short summary of CDC's traveler page, last reviewed September 3, 2026, not medical advice; CDC advises seeing a doctor at least a month before the trip.",
+   "asOf": "2026-12-14",
+   "sourceTitle": "CDC Travelers' Health, Paraguay",
+   "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/paraguay"
+  },
+  "emergency": {
+   "label": "Emergency numbers",
+   "value": "Ambulance 141 · Fire 132 · Police 911",
+   "detail": "The UK Foreign, Commonwealth & Development Office's travel advice for Paraguay, under Emergency services, lists 141 for an ambulance, 132 for fire and 911 for the police.",
+   "asOf": "2026-12-14",
+   "sourceTitle": "GOV.UK FCDO travel advice, Paraguay: Getting help",
+   "sourceUrl": "https://www.gov.uk/foreign-travel-advice/paraguay/getting-help"
+  }
  }
 }

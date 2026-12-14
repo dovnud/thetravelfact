@@ -1,0 +1,279 @@
+{
+  "order": 147,
+  "id": "paraguay",
+  "kind": "country",
+  "name": "Paraguay",
+  "countrySlug": "paraguay",
+  "countryName": "Paraguay",
+  "path": "/paraguay/",
+  "dek": "Asunción-Silvio Pettirossi airport, WMO 86218, at 83 m. January highs of 34.0 °C, July lows of 12.9 °C, a drier winter from June to September, and the guaraní.",
+  "paragraphs": [
+    "The reference station is Asunción, WMO 86218, whose file names it Aeropuerto Silvio Pettirossi, height 83 m, at 25|14|9 S, 57|30|53 W, the airport outside the capital. NOAA NCEI's 1991–2020 collection has 19 Paraguay files, including Encarnación, Ciudad del Este's Aeropuerto Guaraní, Mariscal Estigarribia in the Chaco, Concepción and Villarrica; none was averaged with the airport. Every temperature and precipitation month in the file is built from 30 years.",
+    "This is a southern-hemisphere table: the hottest months are December to February and the coolest are June to August. The highest average high is 34.0 °C, in January, and the lowest is 23.5 °C, in June. The lowest average low is 12.9 °C, in July, and the highest is 23.1 °C, in January. The wettest month is November, at 195.0 mm, and the driest is August, at 38.7 mm; the annual total is 1,462.3 mm. SENATUR, the national tourism secretariat, calls Paraguay's climate subtropical and says temperatures average between 25° and 35° in summer, which can be higher in the Chaco, and between 10° and 20° in winter, which can be lower in the south of the country. Under our month-list rule June to September pass; October to March fail on heat, and April and May fail on rain. The file prints no sunshine row and no rain-day row. No official Paraguayan tipping page was found on this pass, so there is no tipping line."
+  ],
+  "season": [],
+  "climate": {
+    "caption": "Reference station: Asunción-Silvio Pettirossi airport, WMO 86218, at 83 m. Encarnación, Aeropuerto Guaraní, Mariscal Estigarribia and 15 other Paraguay files in the NOAA NCEI 1991–2020 collection were not averaged with it.",
+    "stationName": "Asunción (Silvio Pettirossi airport)",
+    "stationId": "WMO 86218",
+    "period": "1991-2020",
+    "elevation": "83 m",
+    "latitude": "25|14|9|S",
+    "longitude": "57|30|53|W",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "34.0",
+        "low": "23.1",
+        "rain": "132.6",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "33.0",
+        "low": "22.5",
+        "rain": "146.4",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "31.9",
+        "low": "21.5",
+        "rain": "131.3",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "29.2",
+        "low": "18.9",
+        "rain": "151.7",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "24.9",
+        "low": "15.5",
+        "rain": "134.1",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "23.5",
+        "low": "14.2",
+        "rain": "70.7",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "23.6",
+        "low": "12.9",
+        "rain": "48.2",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "26.2",
+        "low": "14.6",
+        "rain": "38.7",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "27.9",
+        "low": "16.5",
+        "rain": "79.2",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "30.1",
+        "low": "19.5",
+        "rain": "157.9",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "31.2",
+        "low": "20.3",
+        "rain": "195.0",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "32.8",
+        "low": "22.2",
+        "rain": "176.5",
+        "precip": null
+      }
+    ],
+    "note": "World Meteorological Organization 1991–2020 climatological standard normals, distributed by NOAA NCEI. Monthly values are copied as printed, with leading spaces removed; a value printed with no leading zero, such as -.3, is shown as -0.3. Whole-number values such as 15 are shown as 15.0.",
+    "sourceTitle": "WMO climate normals 1991-2020, Asunción-Silvio Pettirossi airport (86218)",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-3-WMO-Normals-9120/Paraguay/CSV/Asuncion_86218.csv",
+    "asOf": "2026-12-14"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Type C, 220 V, 50 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026, shows Paraguay at 220 V and 50 Hz with plug type C. SENATUR's Visit Paraguay trip-planning page says the usual voltage in Paraguay is 220 V, the frequency 50 Hz and the sockets are type C, and recommends that visitors bring an adapter or transformer.",
+    "asOf": "2026-12-14",
+    "sources": [
+      {
+        "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+        "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs",
+        "asOf": "2026-12-14"
+      },
+      {
+        "sourceTitle": "SENATUR (Secretaría Nacional de Turismo), Visit Paraguay, Planea tu viaje",
+        "sourceUrl": "https://visitparaguay.travel/planea-tu-viaje",
+        "asOf": "2026-12-14"
+      }
+    ]
+  },
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "Article 57 of Paraguay's Ley N° 5016/14, the national traffic and road safety law, headed \"Circulación en la vía pública\", says drivers must, in item (d), \"Utilizar únicamente la calzada, sobre la derecha y en el sentido señalizado\": use only the roadway, on the right and in the signed direction. The text is the copy published by the Biblioteca y Archivo Central del Congreso Nacional (bacn.gov.py). Article 63(e) of the same law, quoted by the Ministry of Public Works and Communications (MOPC) on 27 June 2025, says passenger and cargo vehicles must drive only in the right lane and use the lane to their left only to overtake.",
+    "asOf": "2026-12-14",
+    "sources": [
+      {
+        "sourceTitle": "Biblioteca y Archivo Central del Congreso Nacional, Ley N° 5016 / Nacional de Tránsito y Seguridad Vial, Artículo 57",
+        "sourceUrl": "https://www.bacn.gov.py/leyes-paraguayas/4418/ley-n-5016-nacional-de-transito-y-seguridad-vial",
+        "asOf": "2026-12-14"
+      },
+      {
+        "sourceTitle": "MOPC, Camiones, buses y motos deben circular por la derecha (27 June 2025)",
+        "sourceUrl": "https://mopc.gov.py/camiones-buses-y-motos-deben-circular-por-la-derecha-una-medida-clave-para-la-seguridad-vial/",
+        "asOf": "2026-12-14"
+      }
+    ]
+  },
+  "tipping": null,
+  "water": {
+    "label": "Tap water",
+    "value": "SENATUR: the country's water is potable",
+    "detail": "SENATUR's Visit Paraguay trip-planning page says, under Agua: \"El agua de nuestro país es potable\", the water of our country is drinkable, and that it is drawn from the Paraguay, Paraná and Pilcomayo rivers. It does not say whether that covers tap water everywhere. CDC's traveler page for Paraguay, last reviewed September 3, 2026, does not say whether tap water is safe or unsafe. It says food and water standards around the world vary based on the destination, that standards may also differ within a country, and that risk may change depending on the activity. CDC also says to consider a typhoid vaccine if you might travel to areas with poor sanitation and unsafe water, including rural areas. The lines are printed side by side.",
+    "asOf": "2026-12-14",
+    "sources": [
+      {
+        "sourceTitle": "SENATUR (Secretaría Nacional de Turismo), Visit Paraguay, Planea tu viaje",
+        "sourceUrl": "https://visitparaguay.travel/planea-tu-viaje",
+        "asOf": "2026-12-14"
+      },
+      {
+        "sourceTitle": "CDC Travelers' Health, Paraguay",
+        "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/paraguay",
+        "asOf": "2026-12-14"
+      }
+    ]
+  },
+  "currency": {
+    "label": "Currency",
+    "value": "Guaraní (PYG)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives Paraguay the currency name Guarani and the code PYG, with 0 decimal places as printed in the list. SENATUR's Visit Paraguay page says the official currency is the guaraní (PYG), in circulation since 1944.",
+    "asOf": "2026-12-14",
+    "sources": [
+      {
+        "sourceTitle": "ISO 4217 currency list (SIX)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2026-12-14"
+      },
+      {
+        "sourceTitle": "SENATUR (Secretaría Nacional de Turismo), Visit Paraguay, Planea tu viaje",
+        "sourceUrl": "https://visitparaguay.travel/planea-tu-viaje",
+        "asOf": "2026-12-14"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "America/Asuncion",
+    "detail": "IANA's zone.tab gives Paraguay one row, America/Asuncion, and zone1970.tab gives it the same single row. The sheet prints the zone name.",
+    "asOf": "2026-12-14",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-14"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-14"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Dirección Nacional de Migraciones, Requerimientos Migratorios de Ingreso y Salida del Paraguay",
+    "url": "https://migraciones.gov.py/entrada-y-salida-del-pais/requerimientos-migratorios-de-ingreso-y-salida-del-paraguay/",
+    "note": "The migration authority's page on entry and exit requirements, which lists valid travel documents for visitors and says a consular or on-arrival visa is needed where a visa is required. From our fetcher on 14 December 2026 the site did not answer, so the page was read through a web fetch. We do not restate a visa rule or fee.",
+    "asOf": "2026-12-14"
+  },
+  "bestTime": {
+    "intro": "Month by month for the Silvio Pettirossi airport outside Asunción, from the table above (1991–2020, 83 m), and SENATUR's seasons. SENATUR calls Paraguay's climate subtropical, with average temperatures between 25° and 35° in summer and between 10° and 20° in winter. Those lines are SENATUR's, and the numbers are the station file's. The rule line is our month-list test, not a recommendation: it rewards an average high of 20–30 °C and under 100 mm, and at the airport June to September clear both. October to March have an average high above 30 °C, and April and May have more than 100 mm of rain. The Chaco, Encarnación and Ciudad del Este are not this table.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 34.0 °C, low 23.1 °C, 132.6 mm. The highest average high and the highest average low in the table. Fails our month-list rule on both heat (above 30 °C) and precipitation (100 mm or more)."
+      },
+      {
+        "month": "February",
+        "note": "Average high 33.0 °C, low 22.5 °C, 146.4 mm. Fails our month-list rule on both heat (above 30 °C) and precipitation (100 mm or more)."
+      },
+      {
+        "month": "March",
+        "note": "Average high 31.9 °C, low 21.5 °C, 131.3 mm. Fails our month-list rule on both heat (above 30 °C) and precipitation (100 mm or more)."
+      },
+      {
+        "month": "April",
+        "note": "Average high 29.2 °C, low 18.9 °C, 151.7 mm. Fails our month-list rule on precipitation: 100 mm or more."
+      },
+      {
+        "month": "May",
+        "note": "Average high 24.9 °C, low 15.5 °C, 134.1 mm. Fails our month-list rule on precipitation: 100 mm or more."
+      },
+      {
+        "month": "June",
+        "note": "Average high 23.5 °C, low 14.2 °C, 70.7 mm. The lowest average high in the table. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "July",
+        "note": "Average high 23.6 °C, low 12.9 °C, 48.2 mm. The lowest average low in the table. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "August",
+        "note": "Average high 26.2 °C, low 14.6 °C, 38.7 mm. The driest month in the table. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "September",
+        "note": "Average high 27.9 °C, low 16.5 °C, 79.2 mm. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "October",
+        "note": "Average high 30.1 °C, low 19.5 °C, 157.9 mm. Just over the 30 °C line. Fails our month-list rule on both heat (above 30 °C) and precipitation (100 mm or more)."
+      },
+      {
+        "month": "November",
+        "note": "Average high 31.2 °C, low 20.3 °C, 195.0 mm. The wettest month in the table. Fails our month-list rule on both heat (above 30 °C) and precipitation (100 mm or more)."
+      },
+      {
+        "month": "December",
+        "note": "Average high 32.8 °C, low 22.2 °C, 176.5 mm. Fails our month-list rule on both heat (above 30 °C) and precipitation (100 mm or more)."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Asunción-Silvio Pettirossi airport (86218)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-3-WMO-Normals-9120/Paraguay/CSV/Asuncion_86218.csv",
+        "asOf": "2026-12-14"
+      },
+      {
+        "sourceTitle": "SENATUR (Secretaría Nacional de Turismo), Visit Paraguay, Planea tu viaje",
+        "sourceUrl": "https://visitparaguay.travel/planea-tu-viaje",
+        "asOf": "2026-12-14"
+      }
+    ],
+    "asOf": "2026-12-14"
+  }
+}

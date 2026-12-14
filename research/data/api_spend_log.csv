@@ -71,3 +71,4 @@ endpoint,cost,note,local_time,utc_time,status_code
 /dataforseo_labs/google/keyword_overview/live,0.015,keyword_overview n=25 (country candidates Georgia/Tunisia/Denmark/Estonia/Kazakhstan/Oman + warmest places in europe in may cluster),2026-12-12T22:42:00+08:00,2026-12-12T14:42:00+00:00,20000
 /dataforseo_labs/google/keyword_overview/live,0.02352,keyword_overview n=98 (country candidates Nigeria/Laos/Cape Verde/Paraguay/Pakistan etc + story clusters),2026-12-13T21:00:00+08:00,2026-12-13T13:00:00+00:00,20000
 /dataforseo_labs/google/keyword_overview/live,0.01992,keyword_overview n=76 (country candidates + warmest places in europe in january/november clusters),2026-12-13T21:05:00+08:00,2026-12-13T13:05:00+00:00,20000
+/dataforseo_labs/google/keyword_overview/live,0.02304,keyword_overview n=98 (country candidates Venezuela/Paraguay/Ecuador/Honduras etc + warmest places in europe in november cluster),2026-12-14T06:49:58-08:00,2026-12-14T14:49:58+00:00,20000
