@@ -51,7 +51,7 @@ const jsonLd = {
       </table>
     </div>
     <h2>Everywhere else on the site keeps right</h2>
-    <p>{right.map((d, i) => <>{i > 0 && ", "}<a href={`${d.path}#driving`}>{d.name}</a></>)}.</p>
+    <p>{right.map((d, i) => <>{i > 0 && ", "}<a href={`${d.path}#driving`}>{d.name}</a></>)}. Each of those has its source on <a href="/countries-that-drive-on-the-right/">countries that drive on the right</a>.</p>
     <h2>No official source on file</h2>
     <p>{none.length ? <>These sheets have no driving line yet, so they are on neither list: {none.map((d, i) => <>{i > 0 && ", "}<a href={d.path}>{d.name}</a></>)}. See the <a href="/sources/#gaps">gaps</a>.</> : "None."}</p>
   </article>

@@ -1,0 +1,254 @@
+{
+  "order": 148,
+  "id": "pakistan",
+  "kind": "country",
+  "name": "Pakistan",
+  "countrySlug": "pakistan",
+  "countryName": "Pakistan",
+  "path": "/pakistan/",
+  "dek": "Islamabad Airport, WMO 41571, at 507 m. June highs of 38.3 °C, January lows of 3.6 °C, a monsoon peak of 317.0 mm in August, left-hand traffic, and the Pakistan rupee.",
+  "paragraphs": [
+    "The reference station is Islamabad Airport, WMO 41571, height 507 m, at 33|37|00 N, 73|6|00 E, as the file prints it. NOAA NCEI's 1991–2020 collection has 25 Pakistan files, including Karachi, Lahore, Peshawar, Quetta, Multan, Hyderabad and Parachinar; none was averaged with Islamabad. So this table is the capital area, not the Karachi coast, the Punjab plain around Lahore, the Balochistan plateau or the northern mountains. Every temperature, precipitation and rain-day month in the file is built from 30 years.",
+    "The highest average high is 38.3 °C, in June, and the lowest is 17.7 °C, in January. The lowest average low is 3.6 °C, in January, and the highest is 24.9 °C, in July. July and August carry the rain: 310.6 mm and 317.0 mm, with 12.3 and 11.9 days of 1 mm or more. The driest month is November, at 17.7 mm; the annual total is 1,261.2 mm. Under our month-list rule February, March, November and December pass. January fails on temperature, April to June and October on heat, and July to September on both heat and rain. The file prints no sunshine row. No official Pakistani tipping page was found on this pass, so there is no tipping line."
+  ],
+  "season": [],
+  "climate": {
+    "caption": "Reference station: Islamabad Airport, WMO 41571, at 507 m. Karachi, Lahore, Peshawar, Quetta and 20 other Pakistan files in the NOAA NCEI 1991–2020 collection were not averaged with it.",
+    "stationName": "Islamabad Airport",
+    "stationId": "WMO 41571",
+    "period": "1991-2020",
+    "elevation": "507 m",
+    "latitude": "33|37|00|N",
+    "longitude": "73|6|00|E",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "17.7",
+        "low": "3.6",
+        "rain": "55.2",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "20.0",
+        "low": "6.8",
+        "rain": "93.4",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "24.8",
+        "low": "11.4",
+        "rain": "95.2",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "30.6",
+        "low": "16.6",
+        "rain": "58.1",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "36.1",
+        "low": "21.5",
+        "rain": "39.9",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "38.3",
+        "low": "24.5",
+        "rain": "78.4",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "35.4",
+        "low": "24.9",
+        "rain": "310.6",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "33.9",
+        "low": "24.2",
+        "rain": "317.0",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "33.4",
+        "low": "21.7",
+        "rain": "135.4",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "30.9",
+        "low": "15.6",
+        "rain": "34.4",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "25.4",
+        "low": "9.1",
+        "rain": "17.7",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "20.4",
+        "low": "4.7",
+        "rain": "25.9",
+        "precip": null
+      }
+    ],
+    "note": "World Meteorological Organization 1991–2020 climatological standard normals, distributed by NOAA NCEI. Monthly values are copied as printed, with leading spaces removed; a value printed with no leading zero, such as -.3, is shown as -0.3. Whole-number values such as 15 are shown as 15.0.",
+    "sourceTitle": "WMO climate normals 1991-2020, Islamabad Airport (41571)",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-2-WMO-Normals-9120/Pakistan/CSV/Islamabad_41571.csv",
+    "asOf": "2026-12-15"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Type C, D, G and M, 230 V, 50 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026, shows Pakistan at 230 V and 50 Hz with plug types C, D, G and M.",
+    "asOf": "2026-12-15",
+    "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+    "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs"
+  },
+  "driving": {
+    "label": "Driving side",
+    "value": "Left",
+    "detail": "The Eighth Schedule of Pakistan's National Highways Safety Ordinance, 2000 (Ordinance No. XL of 2000), Part II, for drivers of road vehicles, says the driver shall, in item (ix), \"keep well to the left of the road on a two lane road\", in item (x), keep a slow-moving vehicle in the extreme left lane, and in item (xi), when passing oncoming traffic on a two-way road, move over to the left half of the road. The ordinance covers national highways; the text read is the Gazette of Pakistan copy of 5 September 2000 published by the National Highways and Motorway Police. CDC's traveler page for Pakistan says traffic flows on the left side of the road in Pakistan.",
+    "asOf": "2026-12-15",
+    "sources": [
+      {
+        "sourceTitle": "National Highways and Motorway Police, National Highways Safety Ordinance, 2000 (Gazette of Pakistan, Extraordinary, 5 September 2000), Eighth Schedule, Part II",
+        "sourceUrl": "https://nhmp.gov.pk/storage/trafficrules/NHSO-PDF-VERSION-BOOK.pdf",
+        "asOf": "2026-12-15"
+      },
+      {
+        "sourceTitle": "CDC Travelers' Health, Pakistan",
+        "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/pakistan",
+        "asOf": "2026-12-15"
+      }
+    ]
+  },
+  "tipping": null,
+  "water": {
+    "label": "Tap water",
+    "value": "CDC does not say",
+    "detail": "CDC's traveler page for Pakistan, last reviewed December 9, 2026, does not say whether tap water is safe or unsafe. It says food and water standards around the world vary based on the destination, that standards may also differ within a country, and that risk may change depending on the activity. CDC recommends typhoid vaccine for most travelers to Pakistan and says avoiding unsafe food and water can help prevent cholera. No Pakistani government page on drinking tap water was opened on this pass.",
+    "asOf": "2026-12-15",
+    "sources": [
+      {
+        "sourceTitle": "CDC Travelers' Health, Pakistan",
+        "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/pakistan",
+        "asOf": "2026-12-15"
+      }
+    ]
+  },
+  "currency": {
+    "label": "Currency",
+    "value": "Pakistan rupee (PKR)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives Pakistan the currency name Pakistan Rupee and the code PKR, with 2 decimal places as printed in the list.",
+    "asOf": "2026-12-15",
+    "sources": [
+      {
+        "sourceTitle": "ISO 4217 currency list (SIX)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2026-12-15"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "Asia/Karachi",
+    "detail": "IANA's zone.tab gives Pakistan one row, Asia/Karachi, and zone1970.tab gives it the same single row. The sheet prints the zone name.",
+    "asOf": "2026-12-15",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-15"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-15"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Government of Pakistan, Pakistan Online Visa System, Tourist/Visit Visa",
+    "url": "https://visa.nadra.gov.pk/tourist-visa/",
+    "note": "The government's online visa portal page for tourist and visit visas, with eligibility, required documents and processing times, and a linked list of eligible countries. On 15 December 2026 the site returned 403 to our fetcher, so the page was read from a search engine's copy. We do not restate a visa rule or fee.",
+    "asOf": "2026-12-15"
+  },
+  "bestTime": {
+    "intro": "Month by month for Islamabad Airport, from the table above (1991–2020, 507 m). No official Pakistani seasons page was opened on this pass, so the notes are the station file and our month-list rule only. The rule line is our month-list test, not a recommendation: it rewards an average high of 20–30 °C and under 100 mm, and at Islamabad February, March, November and December clear both. January is cooler than 20 °C; April to June and October are above 30 °C; July to September are above 30 °C and wetter than 100 mm. Karachi, Lahore, Quetta and the northern mountains are not this table.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 17.7 °C, low 3.6 °C, 55.2 mm. The lowest average high and the lowest average low in the table, with 4.7 days of 1 mm or more. Fails our month-list rule on temperature: the average high is below 20 °C."
+      },
+      {
+        "month": "February",
+        "note": "Average high 20.0 °C, low 6.8 °C, 93.4 mm. Exactly on the 20 °C line, which the rule includes. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "March",
+        "note": "Average high 24.8 °C, low 11.4 °C, 95.2 mm. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "April",
+        "note": "Average high 30.6 °C, low 16.6 °C, 58.1 mm. Fails our month-list rule on heat: the average high is above 30 °C."
+      },
+      {
+        "month": "May",
+        "note": "Average high 36.1 °C, low 21.5 °C, 39.9 mm. Fails our month-list rule on heat: the average high is above 30 °C."
+      },
+      {
+        "month": "June",
+        "note": "Average high 38.3 °C, low 24.5 °C, 78.4 mm. The highest average high in the table. Fails our month-list rule on heat: the average high is above 30 °C."
+      },
+      {
+        "month": "July",
+        "note": "Average high 35.4 °C, low 24.9 °C, 310.6 mm. The highest average low in the table, and 12.3 days of 1 mm or more, the most in the file. Fails our month-list rule on both heat (above 30 °C) and precipitation (100 mm or more)."
+      },
+      {
+        "month": "August",
+        "note": "Average high 33.9 °C, low 24.2 °C, 317.0 mm. The wettest month in the table, with 11.9 days of 1 mm or more. Fails our month-list rule on both heat (above 30 °C) and precipitation (100 mm or more)."
+      },
+      {
+        "month": "September",
+        "note": "Average high 33.4 °C, low 21.7 °C, 135.4 mm. Fails our month-list rule on both heat (above 30 °C) and precipitation (100 mm or more)."
+      },
+      {
+        "month": "October",
+        "note": "Average high 30.9 °C, low 15.6 °C, 34.4 mm. Just over the 30 °C line; rain is low, at 34.4 mm. Fails our month-list rule on heat: the average high is above 30 °C."
+      },
+      {
+        "month": "November",
+        "note": "Average high 25.4 °C, low 9.1 °C, 17.7 mm. The driest month in the table, with 2.0 days of 1 mm or more, tied with December for the fewest. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "December",
+        "note": "Average high 20.4 °C, low 4.7 °C, 25.9 mm. 2.0 days of 1 mm or more, tied with November for the fewest. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Islamabad Airport (41571)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-2-WMO-Normals-9120/Pakistan/CSV/Islamabad_41571.csv",
+        "asOf": "2026-12-15"
+      }
+    ],
+    "asOf": "2026-12-15"
+  }
+}
