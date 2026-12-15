@@ -685,3 +685,25 @@ Why: the planned November companion to the December-to-May stories, same method,
 Rejected: best places to visit in europe in november (2,400) — things-to-do intent we have no data for; cheapest countries to visit in europe (5,400) — we have no sourced price data; warmest places in europe in october (170) — smaller; best time to visit the canary islands (590, KD 2) — no Canary Islands table.
 
 Site unit: Uruguay, Venezuela and Paraguay added to the South America best-time story (now eight stations; September and February tie at four each).
+
+## 15 December 2026
+
+DataForSEO keyword_overview (US, English), one call, 50 keywords, $0.01776 (logged in api_spend_log.csv). Balance $26.924468 → $26.906708.
+
+### Country candidates (volume, KD, intent)
+
+Pakistan: pakistan currency 5,400 (KD 18), best time to visit pakistan 90, pakistan plug type 50. Bangladesh: bangladesh currency 4,400 (KD 17), best time to visit bangladesh 50, bangladesh plug type 30. Others: trinidad and tobago currency 3,600 (KD 0), best time to visit trinidad 210; estonia, kazakhstan, latvia, lithuania, slovakia, lebanon, guyana, suriname and myanmar currency 2,400 each; luxembourg currency 1,900; cape verde currency 1,600; best time to visit kazakhstan 320, cape verde 390, estonia 170, latvia 140.
+
+**Picks: Pakistan and Bangladesh**, the two largest unbuilt demands with complete 1991–2020 max/min normals (Islamabad Airport 41571; Dhaka 41923). Trinidad and Tobago is next by demand and was not checked for normals.
+
+### Story pick, 15 December 2026
+
+20. **best time to visit southeast asia** — 720, KD 0, informational. URL: /journal/best-time-to-visit-southeast-asia/.
+
+Cluster (informational): best time to travel to southeast asia 720 (KD 0), rainy season in southeast asia 260 (KD 0), monsoon season southeast asia 260 (KD 9), southeast asia weather by month 20 (KD 1), best time to visit asia 260 (KD 0).
+
+Why: a regional best-time story in the same series as South America, Africa, Europe and the Mediterranean, built from eight Southeast Asian tables already on the sheets (Bangkok, Vientiane, Quezon City, Da Nang, Subang, Changi, Kemayoran, Denpasar). Because only Vientiane ever passes the month-list temperature band, the story counts stations under 100 mm per month instead and says so. January to April lead with four of eight. No cannibalization: no other story covers Asia; the month lists are global and rule-based; the country sheets are single-station.
+
+Rejected: best time to visit scandinavia (720) — still no Denmark sheet; best time to visit the canary islands (590, KD 2) — still no Canary Islands table; best time to visit central america (210) — Honduras and Nicaragua have no sheet; when is monsoon season in india (880, KD 33) — one Indian station, higher KD; warmest places in europe in october (170) — smaller.
+
+Site unit: **countries that drive on the right** — 9,900, KD 9, informational. New list page /countries-that-drive-on-the-right/ built from the sheets' sourced driving lines (51 places), the companion to the drive-on-the-left list; linked from the left list, every sheet's driving line, the home page and the plug-types list.

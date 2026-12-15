@@ -2354,5 +2354,57 @@
    "sourceTitle": "GOV.UK FCDO travel advice, Paraguay: Getting help",
    "sourceUrl": "https://www.gov.uk/foreign-travel-advice/paraguay/getting-help"
   }
+ },
+ "pakistan": {
+  "advisory": {
+   "label": "Travel advisory",
+   "value": "Level 3: Reconsider Travel",
+   "detail": "The U.S. Department of State's travel advisory for Pakistan is Level 3, \"Reconsider Travel\", due to armed conflict, terrorism, crime and kidnapping, and it says some areas have increased risk. The State Department's feed dates this advisory 16 June 2026. It says terrorist attacks typically happen in Balochistan and Khyber Pakhtunkhwa, including the former FATA, but have also occurred in major cities such as Karachi and Islamabad. It says local law prohibits protesting or demonstrating without a permit, that U.S. citizens have been detained for participating in protests, and that internet and mobile phone outages are common, especially during protests. It says the U.S. government has a limited ability to assist U.S. citizens in most areas outside Islamabad, Lahore and Karachi. It says do not travel to Balochistan Province and Khyber Pakhtunkhwa Province, including the former FATA, due to terrorism and kidnapping, or to the immediate vicinity of the Line of Control due to terrorism and the potential for armed conflict. Levels run from 1 (exercise normal precautions) to 4 (do not travel).",
+   "asOf": "2026-12-15",
+   "sourceTitle": "U.S. Department of State, Pakistan Travel Advisory",
+   "sourceUrl": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.pak.html"
+  },
+  "health": {
+   "label": "Health and vaccines",
+   "value": "Routine shots including polio, plus Hepatitis A, Hepatitis B and typhoid; malaria medicine below 2,500 m",
+   "detail": "Hepatitis A vaccine is recommended for unvaccinated travelers one year old or older, and Hepatitis B vaccine for unvaccinated travelers younger than 60; unvaccinated travelers 60 and older may get it. Typhoid vaccine is recommended for most travelers, and CDC says a significant proportion of Salmonella Typhi strains in Pakistan are extensively drug resistant. CDC says poliovirus has been identified in Pakistan in the past year: adults who completed a polio series as children may get a single lifetime booster, and travelers who are unvaccinated or not fully vaccinated should complete the series before travel. CDC recommends malaria medicine for travel to all areas, including all cities, below 2,500 m. Yellow fever vaccine is not recommended; Pakistan does not require it from travelers arriving directly from the United States, but requires it for travelers aged 1 year or older from countries with yellow fever risk, including airport transits of more than 12 hours there. CDC says dogs infected with rabies are commonly found in Pakistan and that rabies vaccines are typically not readily available there after an exposure. It lists Japanese encephalitis vaccine for some longer or rural stays and notes elevated chikungunya risk. Travel health notices on the page: Global Polio (Level 2, December 09, 2026) and Global Measles (Level 1, May 28, 2025). This is a short summary of CDC's traveler page, last reviewed December 9, 2026, not medical advice; CDC advises seeing a doctor at least a month before the trip.",
+   "asOf": "2026-12-15",
+   "sourceTitle": "CDC Travelers' Health, Pakistan",
+   "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/pakistan"
+  },
+  "emergency": {
+   "label": "Emergency numbers",
+   "value": "Ambulance and fire 1122 · Police 15",
+   "detail": "The UK Foreign, Commonwealth & Development Office's travel advice for Pakistan, under Emergency services, lists 1122 for ambulance and fire, and 15 for the police.",
+   "asOf": "2026-12-15",
+   "sourceTitle": "GOV.UK FCDO travel advice, Pakistan: Getting help",
+   "sourceUrl": "https://www.gov.uk/foreign-travel-advice/pakistan/getting-help"
+  }
+ },
+ "bangladesh": {
+  "advisory": {
+   "label": "Travel advisory",
+   "value": "Level 2: Exercise Increased Caution",
+   "detail": "The U.S. Department of State's travel advisory for Bangladesh is Level 2, \"Exercise Increased Caution\", due to unrest, crime, terrorism and kidnapping, and it says some areas have increased risk. The State Department's feed dates this advisory 30 July 2026. It says protests can occur and turn violent without notice and advises avoiding all gatherings, even peaceful ones. It says common crimes in the major cities include muggings, burglaries, assaults and illegal drug trafficking. It says U.S. government employees must consult the embassy security office before overnight travel within Dhaka or non-essential travel outside Dhaka, and that the U.S. government has limited ability to provide emergency services, particularly outside Dhaka. It says do not travel to the Chittagong Hill Tracts Region for any reason, or to areas near the border with Burma and the refugee camps near Cox's Bazar. Levels run from 1 (exercise normal precautions) to 4 (do not travel).",
+   "asOf": "2026-12-15",
+   "sourceTitle": "U.S. Department of State, Bangladesh Travel Advisory",
+   "sourceUrl": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bgd.html"
+  },
+  "health": {
+   "label": "Health and vaccines",
+   "value": "Routine shots, plus Hepatitis A, Hepatitis B and typhoid; malaria medicine for some districts, not Dhaka",
+   "detail": "Hepatitis A vaccine is recommended for unvaccinated travelers one year old or older, and Hepatitis B vaccine for unvaccinated travelers younger than 60; unvaccinated travelers 60 and older may get it. Typhoid vaccine is recommended for most travelers. CDC recommends malaria medicine for the Chittagong Hill Tract districts (Bandarban, Khagrachari and Rangamati) and for the districts of Chattogram, Cox's Bazar, Mymensingh, Netrakona, Sherpur, Kurigram, Habiganj, Moulvibazar, Sunamganj and Sylhet, and says there is no malaria transmission in Dhaka. CDC says areas of active cholera transmission are localized to the division of Chittagong. Yellow fever vaccine is not recommended; Bangladesh does not require it from travelers arriving directly from the United States, but requires it for travelers aged 1 year or older from countries with yellow fever risk, including airport transits of more than 12 hours there. CDC says dogs infected with rabies are commonly found in Bangladesh and that rabies vaccines are typically available throughout most of the country. It lists Japanese encephalitis vaccine for some longer or rural stays. Travel health notices on the page: Global Dengue (Level 1, November 10, 2026) and Global Measles (Level 1, May 28, 2025). This is a short summary of CDC's traveler page, last reviewed November 18, 2026, not medical advice; CDC advises seeing a doctor at least a month before the trip.",
+   "asOf": "2026-12-15",
+   "sourceTitle": "CDC Travelers' Health, Bangladesh",
+   "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/bangladesh"
+  },
+  "emergency": {
+   "label": "Emergency numbers",
+   "value": "999 (ambulance, fire, police)",
+   "detail": "The UK Foreign, Commonwealth & Development Office's travel advice for Bangladesh, under Emergency services, lists 999 for ambulance, fire and police.",
+   "asOf": "2026-12-15",
+   "sourceTitle": "GOV.UK FCDO travel advice, Bangladesh: Getting help",
+   "sourceUrl": "https://www.gov.uk/foreign-travel-advice/bangladesh/getting-help"
+  }
  }
 }

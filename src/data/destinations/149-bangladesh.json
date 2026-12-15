@@ -1,0 +1,254 @@
+{
+  "order": 149,
+  "id": "bangladesh",
+  "kind": "country",
+  "name": "Bangladesh",
+  "countrySlug": "bangladesh",
+  "countryName": "Bangladesh",
+  "path": "/bangladesh/",
+  "dek": "Dhaka, WMO 41923, at 8.45 m. April highs of 33.9 °C, January lows of 13.3 °C, 391.0 mm of rain in July against 7.0 mm in January, left-hand traffic, and the taka.",
+  "paragraphs": [
+    "The reference station is Dhaka, WMO 41923, height 8.45 m, at 23|46|00 N, 90|23|00 E, as the file prints it. NOAA NCEI's 1991–2020 collection has 35 Bangladesh files, including Chittagong, Cox's Bazar, Sylhet, Srimangal, Khulna, Rajshahi and Teknaf; none was averaged with Dhaka. So this table is the capital, not the coast at Cox's Bazar or the tea country around Sylhet. Every month of temperature, precipitation, rain days and sunshine in the file is built from 30 years; the precipitation and rain-day values are printed as whole numbers with .0.",
+    "The highest average high is 33.9 °C, in April, and the lowest is 24.6 °C, in January. The lowest average low is 13.3 °C, in January, and the highest is 26.5 °C, in August. The wettest month is July, at 391.0 mm, and the driest is January, at 7.0 mm; the annual total is 1,990.0 mm, and May to September each have more than 250 mm. July and August have 21.0 days of 1 mm or more; January and December have 1.0. Sunshine runs from 237.3 hours in March to 140.4 in July, 2,223.6 a year. Under our month-list rule January, February, November and December pass. March fails on heat, and April to October on both heat and rain. No official Bangladeshi tipping page was found on this pass, so there is no tipping line."
+  ],
+  "season": [],
+  "climate": {
+    "caption": "Reference station: Dhaka, WMO 41923, at 8.45 m. Chittagong, Cox's Bazar, Sylhet, Khulna and 30 other Bangladesh files in the NOAA NCEI 1991–2020 collection were not averaged with it.",
+    "stationName": "Dhaka",
+    "stationId": "WMO 41923",
+    "period": "1991-2020",
+    "elevation": "8.45 m",
+    "latitude": "23|46|00|N",
+    "longitude": "90|23|00|E",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "24.6",
+        "low": "13.3",
+        "rain": "7.0",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "28.3",
+        "low": "16.6",
+        "rain": "21.0",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "32.4",
+        "low": "21.1",
+        "rain": "48.0",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "33.9",
+        "low": "24.0",
+        "rain": "128.0",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "33.6",
+        "low": "24.9",
+        "rain": "272.0",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "32.8",
+        "low": "26.3",
+        "rain": "317.0",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "32.1",
+        "low": "26.4",
+        "rain": "391.0",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "32.3",
+        "low": "26.5",
+        "rain": "315.0",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "32.4",
+        "low": "26.0",
+        "rain": "285.0",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "31.9",
+        "low": "24.1",
+        "rain": "174.0",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "29.7",
+        "low": "19.5",
+        "rain": "21.0",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "26.1",
+        "low": "15.2",
+        "rain": "11.0",
+        "precip": null
+      }
+    ],
+    "note": "World Meteorological Organization 1991–2020 climatological standard normals, distributed by NOAA NCEI. Monthly values are copied as printed, with leading spaces removed; a value printed with no leading zero, such as -.3, is shown as -0.3. Whole-number values such as 15 are shown as 15.0.",
+    "sourceTitle": "WMO climate normals 1991-2020, Dhaka (41923)",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-2-WMO-Normals-9120/Bangladesh/CSV/Dhaka_41923.csv",
+    "asOf": "2026-12-15"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Type C, D, G and K, 220 V, 50 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026, shows Bangladesh at 220 V and 50 Hz with plug types C, D, G and K.",
+    "asOf": "2026-12-15",
+    "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+    "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs"
+  },
+  "driving": {
+    "label": "Driving side",
+    "value": "Left",
+    "detail": "Section 65 of the Dhaka Metropolitan Police Ordinance, 1976, in the official Laws of Bangladesh text, makes it an offence for anyone driving a vehicle along the street who, without sufficient reason, \"fails to keep on the left side of such street\", or who fails to keep on the right side of a vehicle being passed in the same direction. That ordinance covers the Dhaka metropolitan area; the national Road Transport Act, 2018 was not checked for a driving-side line. CDC's traveler page for Bangladesh says traffic flows on the left side of the road in Bangladesh.",
+    "asOf": "2026-12-15",
+    "sources": [
+      {
+        "sourceTitle": "Laws of Bangladesh (Legislative and Parliamentary Affairs Division), The Dhaka Metropolitan Police Ordinance, 1976, section 65",
+        "sourceUrl": "https://bdlaws.minlaw.gov.bd/act-511/section-13743.html",
+        "asOf": "2026-12-15"
+      },
+      {
+        "sourceTitle": "CDC Travelers' Health, Bangladesh",
+        "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/bangladesh",
+        "asOf": "2026-12-15"
+      }
+    ]
+  },
+  "tipping": null,
+  "water": {
+    "label": "Tap water",
+    "value": "CDC does not say",
+    "detail": "CDC's traveler page for Bangladesh, last reviewed November 18, 2026, does not say whether tap water is safe or unsafe. It says food and water standards around the world vary based on the destination, that standards may also differ within a country, and that risk may change depending on the activity. CDC recommends typhoid vaccine for most travelers to Bangladesh and says avoiding unsafe food and water can help prevent cholera. No Bangladeshi government page on drinking tap water was opened on this pass.",
+    "asOf": "2026-12-15",
+    "sources": [
+      {
+        "sourceTitle": "CDC Travelers' Health, Bangladesh",
+        "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/bangladesh",
+        "asOf": "2026-12-15"
+      }
+    ]
+  },
+  "currency": {
+    "label": "Currency",
+    "value": "Taka (BDT)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives Bangladesh the currency name Taka and the code BDT, with 2 decimal places as printed in the list.",
+    "asOf": "2026-12-15",
+    "sources": [
+      {
+        "sourceTitle": "ISO 4217 currency list (SIX)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2026-12-15"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "Asia/Dhaka",
+    "detail": "IANA's zone.tab gives Bangladesh one row, Asia/Dhaka, and zone1970.tab gives it the same single row. The sheet prints the zone name.",
+    "asOf": "2026-12-15",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-15"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-15"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Special Branch, Bangladesh Police (Immigration), Visa-on-Arrival in Bangladesh",
+    "url": "https://voa.specialbranch.gov.bd/public/voa-info.html",
+    "note": "The immigration police's page on Visa on Arrival and Landing Permits: who is eligible, the documents to carry, and the maximum stay it gives. Read on 15 December 2026. We do not restate a visa rule or fee; the page sets conditions, so check it and the Bangladesh mission that serves you before travel.",
+    "asOf": "2026-12-15"
+  },
+  "bestTime": {
+    "intro": "Month by month for Dhaka, from the table above (1991–2020, 8.45 m). The Bangladesh Tourism Board's site did not answer from our fetcher on 15 December 2026, and the Bangladesh Meteorological Department's climate page gives no season summary, so the notes are the station file and our month-list rule only. The rule line is our month-list test, not a recommendation: it rewards an average high of 20–30 °C and under 100 mm, and in Dhaka January, February, November and December clear both. March is above 30 °C; April to October are above 30 °C and wetter than 100 mm. Cox's Bazar, Chittagong and Sylhet are not this table.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 24.6 °C, low 13.3 °C, 7.0 mm. The lowest average high, the lowest average low and the driest month in the table, with 1.0 day of 1 mm or more and 190.9 hours of sunshine. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "February",
+        "note": "Average high 28.3 °C, low 16.6 °C, 21.0 mm. 207.0 hours of sunshine. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "March",
+        "note": "Average high 32.4 °C, low 21.1 °C, 48.0 mm. The sunniest month in the file, at 237.3 hours. Fails our month-list rule on heat: the average high is above 30 °C."
+      },
+      {
+        "month": "April",
+        "note": "Average high 33.9 °C, low 24.0 °C, 128.0 mm. The highest average high in the table. Fails our month-list rule on both heat (above 30 °C) and precipitation (100 mm or more)."
+      },
+      {
+        "month": "May",
+        "note": "Average high 33.6 °C, low 24.9 °C, 272.0 mm. Fails our month-list rule on both heat (above 30 °C) and precipitation (100 mm or more)."
+      },
+      {
+        "month": "June",
+        "note": "Average high 32.8 °C, low 26.3 °C, 317.0 mm. Fails our month-list rule on both heat (above 30 °C) and precipitation (100 mm or more)."
+      },
+      {
+        "month": "July",
+        "note": "Average high 32.1 °C, low 26.4 °C, 391.0 mm. The wettest month in the table, with 21.0 days of 1 mm or more, tied with August for the most, and 140.4 hours of sunshine, the fewest in the file. Fails our month-list rule on both heat (above 30 °C) and precipitation (100 mm or more)."
+      },
+      {
+        "month": "August",
+        "note": "Average high 32.3 °C, low 26.5 °C, 315.0 mm. The highest average low in the table, and 21.0 days of 1 mm or more, tied with July for the most. Fails our month-list rule on both heat (above 30 °C) and precipitation (100 mm or more)."
+      },
+      {
+        "month": "September",
+        "note": "Average high 32.4 °C, low 26.0 °C, 285.0 mm. Fails our month-list rule on both heat (above 30 °C) and precipitation (100 mm or more)."
+      },
+      {
+        "month": "October",
+        "note": "Average high 31.9 °C, low 24.1 °C, 174.0 mm. Fails our month-list rule on both heat (above 30 °C) and precipitation (100 mm or more)."
+      },
+      {
+        "month": "November",
+        "note": "Average high 29.7 °C, low 19.5 °C, 21.0 mm. 206.5 hours of sunshine. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "December",
+        "note": "Average high 26.1 °C, low 15.2 °C, 11.0 mm. 1.0 day of 1 mm or more, tied with January for the fewest. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Dhaka (41923)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-2-WMO-Normals-9120/Bangladesh/CSV/Dhaka_41923.csv",
+        "asOf": "2026-12-15"
+      }
+    ],
+    "asOf": "2026-12-15"
+  }
+}

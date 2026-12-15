@@ -1184,4 +1184,20 @@ export const photos: Record<string, PhotoCredit> = {
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
     page: "https://commons.wikimedia.org/wiki/File:00_3819_Asunci%C3%B3n_-_Paraguay_(S%C3%BCdamerika).jpg",
   },
+  "pakistan": {
+    src: "/photos/pakistan.jpg",
+    alt: "The Faisal Mosque in Islamabad, with its four tall minarets and tent-like roof, under storm clouds with the Margalla Hills behind",
+    artist: "Ali Mujtaba",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    page: "https://commons.wikimedia.org/wiki/File:Ali_Mujtaba_WLM2017_FAISAL_MOSQUE_02.jpg",
+  },
+  "bangladesh": {
+    src: "/photos/bangladesh.jpg",
+    alt: "The pink, domed Ahsan Manzil palace in Old Dhaka, with visitors on its wide front staircase and the Bangladesh flag beside it",
+    artist: "Tanvir Rahat",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    page: "https://commons.wikimedia.org/wiki/File:Ahsan_Manzil,_Dhaka,_Bangladesh_2.jpg",
+  },
 };
