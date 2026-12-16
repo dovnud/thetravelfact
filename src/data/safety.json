@@ -2406,5 +2406,57 @@
    "sourceTitle": "GOV.UK FCDO travel advice, Bangladesh: Getting help",
    "sourceUrl": "https://www.gov.uk/foreign-travel-advice/bangladesh/getting-help"
   }
+ },
+ "trinidad-and-tobago": {
+  "advisory": {
+   "label": "Travel advisory",
+   "value": "Level 3: Reconsider Travel",
+   "detail": "The U.S. Department of State's travel advisory for Trinidad and Tobago is Level 3, \"Reconsider Travel\", due to crime, health and terrorism, and it says some areas have increased risk. The State Department's feed dates this advisory 13 April 2026. The feed summary says that on March 2, 2026 the government declared a new nationwide State of Emergency after a spike in violent crime, that under it police can arrest people on suspicion of involvement in illegal activities and search and enter public and private property, that bail is suspended for those suspected of a crime, and that there were no curfews or restrictions on public gatherings, though measures may change with little or no notice. It says violent crime has dropped greatly since 2024 but remains a challenge, and that crime rates are lower in Tobago than in Trinidad. It says U.S. government employees are not allowed to travel to certain areas of Port of Spain, including Laventille and Beetham, Sea Lots and Cocorite, at any time, and to downtown Port of Spain, the beaches and the Queen's Park Savannah at night. It says there is a risk of terrorist violence, and to exercise increased caution because health care in rural areas of both islands is limited. Levels run from 1 (exercise normal precautions) to 4 (do not travel). The advisory page itself returned 403 to our fetcher, so this is the feed's summary, not the full page.",
+   "asOf": "2026-12-16",
+   "sourceTitle": "U.S. Department of State, Trinidad and Tobago Travel Advisory",
+   "sourceUrl": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tto.html"
+  },
+  "health": {
+   "label": "Health and vaccines",
+   "value": "Routine shots, plus Hepatitis A and Hepatitis B; yellow fever vaccine for densely forested areas of Trinidad",
+   "detail": "Hepatitis A vaccine is recommended for unvaccinated travelers one year old or older, and Hepatitis B vaccine for unvaccinated travelers younger than 60; unvaccinated travelers 60 and older may get it. CDC says to consider a typhoid vaccine if you might travel to areas with poor sanitation and unsafe water, including rural areas, or stay a month or more. Yellow fever vaccine is recommended for travelers 9 months or older going to densely forested areas on Trinidad, and not recommended for cruise ship passengers, airplane passengers in transit, or travel limited to Tobago; it is not required for entry. CDC says dogs infected with rabies are not commonly found in Trinidad and Tobago, that rabies is present in bats, and that rabies vaccines are typically available throughout most of the country. Its non-vaccine-preventable list includes leptospirosis, melioidosis, dengue, leishmaniasis and Zika. Travel health notice on the page: Global Measles (Level 1, May 28, 2025). This is a short summary of CDC's traveler page, last reviewed August 25, 2026, not medical advice; CDC advises seeing a doctor at least a month before the trip.",
+   "asOf": "2026-12-16",
+   "sourceTitle": "CDC Travelers' Health, Trinidad and Tobago",
+   "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/trinidad-and-tobago"
+  },
+  "emergency": {
+   "label": "Emergency numbers",
+   "value": "Ambulance 811 · Fire 990 · Police 999",
+   "detail": "The UK Foreign, Commonwealth & Development Office's travel advice for Trinidad and Tobago, under Emergency services, lists 811 for an ambulance, 990 for the fire service and 999 for the police.",
+   "asOf": "2026-12-16",
+   "sourceTitle": "GOV.UK FCDO travel advice, Trinidad and Tobago: Getting help",
+   "sourceUrl": "https://www.gov.uk/foreign-travel-advice/trinidad-and-tobago/getting-help"
+  }
+ },
+ "kazakhstan": {
+  "advisory": {
+   "label": "Travel advisory",
+   "value": "Level 1: Exercise Normal Precautions",
+   "detail": "The U.S. Department of State's travel advisory for Kazakhstan is Level 1, \"Exercise Normal Precautions\". The State Department's feed dates this advisory 18 August 2026. The feed summary says Kazakhstan is generally a safe destination for travelers, and that it regularly experiences flooding. Levels run from 1 (exercise normal precautions) to 4 (do not travel). The advisory page itself returned 403 to our fetcher, so this is the feed's summary, not the full page.",
+   "asOf": "2026-12-16",
+   "sourceTitle": "U.S. Department of State, Kazakhstan Travel Advisory",
+   "sourceUrl": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.kaz.html"
+  },
+  "health": {
+   "label": "Health and vaccines",
+   "value": "Routine shots, plus Hepatitis A and Hepatitis B; tick-borne encephalitis vaccine for extensive tick exposure",
+   "detail": "Hepatitis A vaccine is recommended for unvaccinated travelers one year old or older, and Hepatitis B vaccine for unvaccinated travelers younger than 60; unvaccinated travelers 60 and older may get it. CDC says tick-borne encephalitis vaccine is recommended for people with extensive exposure to ticks based on their planned outdoor activities and itinerary, and may be considered for others who might do outdoor activities where ticks are likely. It says to consider a typhoid vaccine if you might travel to areas with poor sanitation and unsafe water, including rural areas, or stay a month or more. Yellow fever vaccine is not recommended; Kazakhstan does not require it from travelers arriving directly from the United States, but requires it from travelers from countries with yellow fever risk, including airport transits or layovers there. CDC says dogs infected with rabies are commonly found in Kazakhstan and that rabies vaccines are typically available throughout most of the country. Its non-vaccine-preventable list includes leptospirosis, Crimean-Congo hemorrhagic fever (tick bite) and leishmaniasis. Travel health notice on the page: Global Measles (Level 1, May 28, 2025). This is a short summary of CDC's traveler page, last reviewed August 25, 2026, not medical advice; CDC advises seeing a doctor at least a month before the trip.",
+   "asOf": "2026-12-16",
+   "sourceTitle": "CDC Travelers' Health, Kazakhstan",
+   "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/kazakhstan"
+  },
+  "emergency": {
+   "label": "Emergency numbers",
+   "value": "Ambulance 103 · Fire 101 · Police 102 · Emergency and rescue 112",
+   "detail": "The UK Foreign, Commonwealth & Development Office's travel advice for Kazakhstan, under Emergency services, lists 103 for an ambulance, 101 for the fire service, 102 for the police, and 112 for the emergency and rescue service.",
+   "asOf": "2026-12-16",
+   "sourceTitle": "GOV.UK FCDO travel advice, Kazakhstan: Getting help",
+   "sourceUrl": "https://www.gov.uk/foreign-travel-advice/kazakhstan/getting-help"
+  }
  }
 }

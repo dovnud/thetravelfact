@@ -707,3 +707,25 @@ Why: a regional best-time story in the same series as South America, Africa, Eur
 Rejected: best time to visit scandinavia (720) — still no Denmark sheet; best time to visit the canary islands (590, KD 2) — still no Canary Islands table; best time to visit central america (210) — Honduras and Nicaragua have no sheet; when is monsoon season in india (880, KD 33) — one Indian station, higher KD; warmest places in europe in october (170) — smaller.
 
 Site unit: **countries that drive on the right** — 9,900, KD 9, informational. New list page /countries-that-drive-on-the-right/ built from the sheets' sourced driving lines (51 places), the companion to the drive-on-the-left list; linked from the left list, every sheet's driving line, the home page and the plug-types list.
+
+## 16 December 2026
+
+DataForSEO keyword_overview (US, English), two calls: 30 keywords $0.01548 and 22 keywords $0.01452, $0.03 in all (logged in api_spend_log.csv). Balance after the 15 December run was $26.906708, so about $26.876708 now (not re-read from the API).
+
+### Country candidates (volume, KD, intent)
+
+trinidad and tobago currency 3,600 (KD 0), trinidad and tobago time zone 880, best time to visit trinidad and tobago 210; kazakhstan currency 2,400 (KD 0), best time to visit kazakhstan 320; estonia currency 2,400 (KD 0), best time to visit estonia 170; latvia currency 2,400 (KD 2), best time to visit latvia 140; lithuania currency 2,400 (KD 9); cape verde currency 1,600 (KD 1), best time to visit cape verde 390.
+
+**Picks: Trinidad and Tobago and Kazakhstan.** Trinidad and Tobago has the largest unbuilt demand; Piarco (WMO 78970) has complete max, min, precipitation, rain-day and sunshine rows. Kazakhstan is the next group (2,400, best time 320, the largest best-time of the 2,400 group); Almaty OGMS (WMO 36870) is complete. Estonia and Latvia stay candidates (Tallinn-Harku and Riga were not opened this run).
+
+### Story pick, 16 December 2026
+
+21. **best time to visit the azores** — 2,900, KD 0, informational. URL: /journal/best-time-to-visit-the-azores/.
+
+Cluster (informational, all KD 0 unless noted): azores weather 4,400; best time to visit azores 2,900; best time to go to azores 2,900; azores weather by month 1,300; azores weather in april 1,000; azores climate 480; azores in march 480; azores in october 390; when to visit the azores 320; azores in september 260; azores in june 210; best month to visit azores 170; azores vs madeira 880 (KD 8).
+
+Why: the largest clean best-time keyword we have not covered, with no sheet, list or story on the Azores (only the Portugal and Lisbon sheets mention the word). Built from four official IPMA 1991–2020 fiches (Ponta Delgada 513, Angra do Heroísmo 511, Horta 506, Flores 501), temperature and precipitation rows only; IPMA marks each series hybrid (observed plus WRF-modelled), and the story says so. Same month-list rule as the other regional stories.
+
+Rejected: best time to visit portugal (12,100, KD 0) — larger, but would cannibalize the Portugal and Lisbon sheets and the Europe story; best time to visit iceland northern lights (4,400, KD 3) — we have no aurora data; countries that use euro (3,600, KD 29) — already a story; best time to visit madeira (1,600) — good next story (IPMA Funchal and Porto Santo fiches exist); best time to visit the canary islands (590) — NOAA has Tenerife, Gran Canaria, Lanzarote, Fuerteventura and La Palma files, so this is now possible; scandinavia (720) — still no Denmark.
+
+Site unit: driving-side lines for the Philippines (Republic Act No. 4136, section 37, via Lawphil), the Maldives and Nepal (CDC's sentence only); the Southeast Asia story's Philippines driving sentence updated to match.

@@ -4,7 +4,7 @@ slug: best-time-to-visit-southeast-asia
 kicker: "Southeast Asia"
 dek: "Eight weather stations on our sheets, from Vientiane to Denpasar. It is hot in every one of them almost all year, so the month that matters is the dry one. Four of the eight are under 100 mm from January to April. No month does better, and two stations, Singapore and the Kuala Lumpur area, never drop below 100 mm at all."
 published: "2026-12-15"
-updated: "2026-12-15"
+updated: "2026-12-16"
 photo: thailand
 related:
   - /thailand/
@@ -62,6 +62,9 @@ sources:
   - title: "U.S. Department of State, travel advisories feed (TAsTWs.xml)"
     url: "https://travel.state.gov/_res/rss/TAsTWs.xml"
     asOf: "2026-12-15"
+  - title: "Lawphil (Arellano Law Foundation), Republic Act No. 4136, Land Transportation and Traffic Code, section 37"
+    url: "https://lawphil.net/statutes/repacts/ra1964/ra_4136_1964.html"
+    asOf: "2026-12-16"
   - title: "TheTravelFact month lists (rule and per-month tables)"
     url: "https://thetravelfact.com/best-places-to-visit-in-january/"
     asOf: "2026-12-15"
@@ -151,7 +154,7 @@ Subang, outside Kuala Lumpur, is the wettest table in the story over a year: its
 
 ## Before you go
 
-The practical lines on these sheets differ more than the weather does. On the driving side, Thailand, Malaysia, Singapore and Indonesia [keep left](/countries-that-drive-on-the-left/), while Laos and Vietnam [keep right](/countries-that-drive-on-the-right/); the Philippines sheet has no driving line yet, because we have not opened an official text. Plugs vary from one sheet to the next: Singapore lists types C, G and M, Thailand five types and Laos five, so check [plug types by country](/plug-types-by-country/) before you pack an adapter. Currencies are all different: baht, kip, peso, dong, ringgit, Singapore dollar and rupiah.
+The practical lines on these sheets differ more than the weather does. On the driving side, Thailand, Malaysia, Singapore and Indonesia [keep left](/countries-that-drive-on-the-left/), while Laos and Vietnam [keep right](/countries-that-drive-on-the-right/); the Philippines [keeps right](/countries-that-drive-on-the-right/), on section 37 of Republic Act No. 4136. Plugs vary from one sheet to the next: Singapore lists types C, G and M, Thailand five types and Laos five, so check [plug types by country](/plug-types-by-country/) before you pack an adapter. Currencies are all different: baht, kip, peso, dong, ringgit, Singapore dollar and rupiah.
 
 None of these sheets has an official tipping line, and only the Laos sheet has an official tap-water line, the tourism ministry's advice to drink bottled water. On the others, CDC's traveler pages give no yes or no on tap water, and we say so instead of guessing.
 

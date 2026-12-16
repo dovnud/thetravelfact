@@ -8,7 +8,7 @@
   "path": "/philippines/",
   "dek": "Science Garden, Quezon City, WMO 98430. Metro Manila, not a national average.",
   "paragraphs": [
-    "The reference station is Science Garden, Quezon City, Metro Manila, WMO 98430, height 42 m, the PAGASA climate station in the capital region. Port Area Manila has its own file and was not averaged in; Cebu, Davao, and the islands are not this table. No official driving-side or tipping page was opened on this pass, so those lines are missing.",
+    "The reference station is Science Garden, Quezon City, Metro Manila, WMO 98430, height 42 m, the PAGASA climate station in the capital region. Port Area Manila has its own file and was not averaged in; Cebu, Davao, and the islands are not this table. No official tipping page was opened on this pass, so that line is missing.",
     "The highest average high in the table is 34.6 °C, in April. The lowest average low is 21.4 °C, in January. The wettest month by the precipitation column is August, at 568.5 mm, and the driest is February, at 24.4 mm."
   ],
   "climate": {
@@ -120,7 +120,14 @@
     "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
     "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs"
   },
-  "driving": null,
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "Section 37 of Republic Act No. 4136, the Land Transportation and Traffic Code (1964), headed \"Driving on right side of highway\", says that unless a different course is required for safety or because of unreasonable difficulty of operation, every person operating a motor vehicle on a highway \"shall pass to the right when meeting persons or vehicles coming toward him, and to the left when overtaking persons or vehicles going the same direction\". The text read is the copy on Lawphil, the Arellano Law Foundation's legal database, not a government site: the Official Gazette and Land Transportation Office pages returned 403 to our fetcher on 16 December 2026, and later amendments to the Code were not checked.",
+    "asOf": "2026-12-16",
+    "sourceTitle": "Lawphil (Arellano Law Foundation), Republic Act No. 4136, Land Transportation and Traffic Code, section 37",
+    "sourceUrl": "https://lawphil.net/statutes/repacts/ra1964/ra_4136_1964.html"
+  },
   "tipping": null,
   "water": {
     "label": "Tap water",
