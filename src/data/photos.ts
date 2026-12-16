@@ -1200,4 +1200,28 @@ export const photos: Record<string, PhotoCredit> = {
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
     page: "https://commons.wikimedia.org/wiki/File:Ahsan_Manzil,_Dhaka,_Bangladesh_2.jpg",
   },
+  "trinidad-and-tobago": {
+    src: "/photos/trinidad-and-tobago.jpg",
+    alt: "Swimmers and vendors on the sand at Maracas Bay, Trinidad, with palm trees on the left and a green forested headland behind the surf",
+    artist: "Kalamazadkhan",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    page: "https://commons.wikimedia.org/wiki/File:Maracas_Bay_-_Trinidad,_West_Indies.jpg",
+  },
+  "kazakhstan": {
+    src: "/photos/kazakhstan.jpg",
+    alt: "The golden onion domes and tiled, patterned roofs of Zenkov Cathedral in Almaty against a cloudy blue sky",
+    artist: "Bgag",
+    license: "CC0 1.0",
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+    page: "https://commons.wikimedia.org/wiki/File:Zenkov_Cathedral,_Almaty.jpg",
+  },
+  "azores": {
+    src: "/photos/azores.jpg",
+    alt: "The three lit stone arches of the Portas da Cidade in Ponta Delgada, São Miguel, at dusk, with the harbour visible through the central arch",
+    artist: "Diego Delso",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    page: "https://commons.wikimedia.org/wiki/File:Portas_da_Cidade,_Ponta_Delgada,_isla_de_San_Miguel,_Azores,_Portugal,_2020-07-29,_DD_123-125_HDR.jpg",
+  },
 };

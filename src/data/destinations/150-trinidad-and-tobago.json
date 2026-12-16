@@ -1,0 +1,254 @@
+{
+  "order": 150,
+  "id": "trinidad-and-tobago",
+  "kind": "country",
+  "name": "Trinidad and Tobago",
+  "countrySlug": "trinidad-and-tobago",
+  "countryName": "Trinidad and Tobago",
+  "path": "/trinidad-and-tobago/",
+  "dek": "Piarco, WMO 78970, at 5 m. September highs of 33.0 °C, January lows of 22.1 °C, 255.3 mm of rain in August against 40.6 mm in March, left-hand traffic, and the Trinidad and Tobago dollar.",
+  "paragraphs": [
+    "The reference station is Piarco, WMO 78970, height 5 m, at 10|35|20 N, 061|20|41 W, as the file prints it. NOAA NCEI's 1991–2020 collection has one Trinidad and Tobago file, and it is this one; there is no Tobago file, so this table is Trinidad's Piarco, not Tobago. Every month of temperature, precipitation, rain days and sunshine in the file is built from 30 years.",
+    "The highest average high is 33.0 °C, in September, and the lowest is 31.0 °C, in January; the whole year sits within 2.0 °C. The lowest average low is 22.1 °C, in January, and the highest is 24.3 °C, shared by May and June. The wettest month is August, at 255.3 mm, and the driest is March, at 40.6 mm; the annual total is 1,801.2 mm, and June to November each have more than 140 mm. July has the most days of 1 mm or more, 19.4, and March and April the fewest, 6.1 each. Sunshine runs from 197.4 hours in November to 261.5 in March, 2,765.4 a year. Under our month-list rule no month passes, because every average high is above 30 °C; January to April are the only months under 100 mm. No official Trinidad and Tobago tipping page was found on this pass, so there is no tipping line."
+  ],
+  "season": [],
+  "climate": {
+    "caption": "Reference station: Piarco, WMO 78970, at 5 m. It is the only Trinidad and Tobago file in the NOAA NCEI 1991–2020 collection; Tobago has no file of its own.",
+    "stationName": "Piarco",
+    "stationId": "WMO 78970",
+    "period": "1991-2020",
+    "elevation": "5 m",
+    "latitude": "10|35|20|N",
+    "longitude": "061|20|41|W",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "31.0",
+        "low": "22.1",
+        "rain": "79.6",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "31.3",
+        "low": "22.2",
+        "rain": "48.6",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "32.1",
+        "low": "22.5",
+        "rain": "40.6",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "32.8",
+        "low": "23.6",
+        "rain": "51.6",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "32.7",
+        "low": "24.3",
+        "rain": "109.4",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "31.7",
+        "low": "24.3",
+        "rain": "243.4",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "32.0",
+        "low": "24.0",
+        "rain": "228.8",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "32.6",
+        "low": "23.9",
+        "rain": "255.3",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "33.0",
+        "low": "24.0",
+        "rain": "179.1",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "32.6",
+        "low": "23.9",
+        "rain": "192.9",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "31.9",
+        "low": "23.6",
+        "rain": "222.9",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "31.2",
+        "low": "22.8",
+        "rain": "149.0",
+        "precip": null
+      }
+    ],
+    "note": "World Meteorological Organization 1991–2020 climatological standard normals, distributed by NOAA NCEI. Monthly values are copied as printed, with leading spaces removed; a value printed with no leading zero, such as -.3, is shown as -0.3. Whole-number values such as 15 are shown as 15.0.",
+    "sourceTitle": "WMO climate normals 1991-2020, Piarco (78970)",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-4-WMO-Normals-9120/TrinidadAndTobago/CSV/Piarco_78970.csv",
+    "asOf": "2026-12-16"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Type A and B, 115 V, 60 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026, shows Trinidad and Tobago at 115 V and 60 Hz with plug types A and B.",
+    "asOf": "2026-12-16",
+    "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+    "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs"
+  },
+  "driving": {
+    "label": "Driving side",
+    "value": "Left",
+    "detail": "The Motor Vehicles and Road Traffic Regulations, subsidiary legislation to the Motor Vehicles and Road Traffic Act (Chap. 48:50), say in regulation 38, Rule 5(1), that a driver \"shall keep the motor vehicle on the left of the road unless prevented by some sufficient cause\", save on a wide road marked off with a centre line; Rule 5(3) has a driver overtaking other vehicles keep \"to the right or off side\" of them. The text read is the Laws of Trinidad and Tobago site's copy, which prints \"updated to December 31st 2009\" and is marked unofficial, so later amendments were not checked. CDC's traveler page for Trinidad and Tobago says traffic flows on the left side of the road.",
+    "asOf": "2026-12-16",
+    "sources": [
+      {
+        "sourceTitle": "Laws of Trinidad and Tobago (Ministry of Legal Affairs), Motor Vehicles and Road Traffic Act, Chap. 48:50, with its Regulations (copy updated to 31 December 2009)",
+        "sourceUrl": "https://laws.gov.tt/ttdll-web2/revision/download/51028?type=act",
+        "asOf": "2026-12-16"
+      },
+      {
+        "sourceTitle": "CDC Travelers' Health, Trinidad and Tobago",
+        "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/trinidad-and-tobago",
+        "asOf": "2026-12-16"
+      }
+    ]
+  },
+  "tipping": null,
+  "water": {
+    "label": "Tap water",
+    "value": "CDC does not say",
+    "detail": "CDC's traveler page for Trinidad and Tobago, last reviewed August 25, 2026, does not say whether tap water is safe or unsafe. It says food and water standards around the world vary based on the destination, that standards may also differ within a country, and that risk may change depending on the activity. CDC says to consider a typhoid vaccine if you might travel to areas with poor sanitation and unsafe water, including rural areas. No Trinidad and Tobago government page on drinking tap water was opened on this pass.",
+    "asOf": "2026-12-16",
+    "sources": [
+      {
+        "sourceTitle": "CDC Travelers' Health, Trinidad and Tobago",
+        "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/trinidad-and-tobago",
+        "asOf": "2026-12-16"
+      }
+    ]
+  },
+  "currency": {
+    "label": "Currency",
+    "value": "Trinidad and Tobago Dollar (TTD)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives Trinidad and Tobago the currency name Trinidad and Tobago Dollar and the code TTD, with 2 decimal places as printed in the list.",
+    "asOf": "2026-12-16",
+    "sources": [
+      {
+        "sourceTitle": "ISO 4217 currency list (SIX)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2026-12-16"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "America/Port_of_Spain",
+    "detail": "IANA's zone.tab gives Trinidad and Tobago one row, America/Port_of_Spain. zone1970.tab puts Trinidad and Tobago on the America/Puerto_Rico row it shares with Puerto Rico and other Caribbean places, commented AST (QC Lower North Shore). The sheet prints the zone.tab name.",
+    "asOf": "2026-12-16",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-16"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-16"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Ministry of Foreign and CARICOM Affairs, Visas (Immigration Division, Ministry of Homeland Security)",
+    "url": "https://foreign.gov.tt/services/visas/",
+    "note": "The ministry's visa page, which says visa applications and entry requirements are administered by the Immigration Division of the Ministry of Homeland Security and points to the official e-Visa portal for requirements and applications. Read on 16 December 2026. We do not restate a visa rule or fee; check the portal and the Trinidad and Tobago mission that serves you before travel.",
+    "asOf": "2026-12-16"
+  },
+  "bestTime": {
+    "intro": "Month by month for Piarco, from the table above (1991–2020, 5 m). No Trinidad and Tobago tourism page was read for season notes on this pass, so the notes are the station file and our month-list rule only. The rule line is our month-list test, not a recommendation: it rewards an average high of 20–30 °C and under 100 mm, and no Piarco month clears both, because every average high is 31.0 °C or more. January to April are the months under 100 mm. Tobago and the north coast are not this table.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 31.0 °C, low 22.1 °C, 79.6 mm. The lowest average high in the table and the lowest average low. 11.2 days of 1 mm or more and 254.6 hours of sunshine. Fails our month-list rule on heat (above 30 °C)."
+      },
+      {
+        "month": "February",
+        "note": "Average high 31.3 °C, low 22.2 °C, 48.6 mm. 8.3 days of 1 mm or more and 241.9 hours of sunshine. Fails our month-list rule on heat (above 30 °C)."
+      },
+      {
+        "month": "March",
+        "note": "Average high 32.1 °C, low 22.5 °C, 40.6 mm. The driest month and the sunniest month in the file. 6.1 days of 1 mm or more and 261.5 hours of sunshine. Fails our month-list rule on heat (above 30 °C)."
+      },
+      {
+        "month": "April",
+        "note": "Average high 32.8 °C, low 23.6 °C, 51.6 mm. 6.1 days of 1 mm or more and 256.6 hours of sunshine. Fails our month-list rule on heat (above 30 °C)."
+      },
+      {
+        "month": "May",
+        "note": "Average high 32.7 °C, low 24.3 °C, 109.4 mm. The highest average low. 10.9 days of 1 mm or more and 251.8 hours of sunshine. Fails our month-list rule on heat (above 30 °C) and precipitation (100 mm or more)."
+      },
+      {
+        "month": "June",
+        "note": "Average high 31.7 °C, low 24.3 °C, 243.4 mm. The highest average low. 19.0 days of 1 mm or more and 199.9 hours of sunshine. Fails our month-list rule on heat (above 30 °C) and precipitation (100 mm or more)."
+      },
+      {
+        "month": "July",
+        "note": "Average high 32.0 °C, low 24.0 °C, 228.8 mm. 19.4 days of 1 mm or more and 227.1 hours of sunshine. Fails our month-list rule on heat (above 30 °C) and precipitation (100 mm or more)."
+      },
+      {
+        "month": "August",
+        "note": "Average high 32.6 °C, low 23.9 °C, 255.3 mm. The wettest month. 18.4 days of 1 mm or more and 224.0 hours of sunshine. Fails our month-list rule on heat (above 30 °C) and precipitation (100 mm or more)."
+      },
+      {
+        "month": "September",
+        "note": "Average high 33.0 °C, low 24.0 °C, 179.1 mm. The highest average high in the table. 14.5 days of 1 mm or more and 212.0 hours of sunshine. Fails our month-list rule on heat (above 30 °C) and precipitation (100 mm or more)."
+      },
+      {
+        "month": "October",
+        "note": "Average high 32.6 °C, low 23.9 °C, 192.9 mm. 15.3 days of 1 mm or more and 212.7 hours of sunshine. Fails our month-list rule on heat (above 30 °C) and precipitation (100 mm or more)."
+      },
+      {
+        "month": "November",
+        "note": "Average high 31.9 °C, low 23.6 °C, 222.9 mm. The least sunny month in the file. 16.9 days of 1 mm or more and 197.4 hours of sunshine. Fails our month-list rule on heat (above 30 °C) and precipitation (100 mm or more)."
+      },
+      {
+        "month": "December",
+        "note": "Average high 31.2 °C, low 22.8 °C, 149.0 mm. 15.0 days of 1 mm or more and 225.9 hours of sunshine. Fails our month-list rule on heat (above 30 °C) and precipitation (100 mm or more)."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Piarco (78970)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-4-WMO-Normals-9120/TrinidadAndTobago/CSV/Piarco_78970.csv",
+        "asOf": "2026-12-16"
+      }
+    ],
+    "asOf": "2026-12-16"
+  }
+}

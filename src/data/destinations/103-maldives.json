@@ -8,7 +8,7 @@
   "path": "/maldives/",
   "dek": "Hulhulé, WMO 43555. The airport island next to Malé.",
   "paragraphs": [
-    "The only Malé-area station in the Maldives submission is Hulhulé, WMO 43555, height 1.73 m, on the airport island next to the capital. Gan, in the far south, has its own file and was not averaged in. The IEC world-plugs list has no Maldives row, and no official plug, driving-side, or tipping page was opened on this pass, so those lines are missing.",
+    "The only Malé-area station in the Maldives submission is Hulhulé, WMO 43555, height 1.73 m, on the airport island next to the capital. Gan, in the far south, has its own file and was not averaged in. The IEC world-plugs list has no Maldives row, and no official plug or tipping page was opened on this pass, so those lines are missing.",
     "The highest average high in the table is 31.9 °C, in April. The lowest average low is 25.5 °C, in November. The wettest month by the precipitation column is October, at 245.4 mm, and the driest is February, at 37.9 mm."
   ],
   "climate": {
@@ -120,7 +120,19 @@
     "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
     "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs"
   },
-  "driving": null,
+  "driving": {
+    "label": "Driving side",
+    "value": "Left",
+    "detail": "CDC's traveler page for the Maldives, last reviewed August 25, 2026, says traffic flows on the left side of the road in the Maldives. No Maldives traffic statute or government page was opened on this pass, so this line rests on CDC alone.",
+    "asOf": "2026-12-16",
+    "sources": [
+      {
+        "sourceTitle": "CDC Travelers' Health, the Maldives",
+        "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/maldives",
+        "asOf": "2026-12-16"
+      }
+    ]
+  },
   "tipping": null,
   "water": {
     "label": "Tap water",

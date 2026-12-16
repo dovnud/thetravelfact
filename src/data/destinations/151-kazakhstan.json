@@ -1,0 +1,244 @@
+{
+  "order": 151,
+  "id": "kazakhstan",
+  "kind": "country",
+  "name": "Kazakhstan",
+  "countrySlug": "kazakhstan",
+  "countryName": "Kazakhstan",
+  "path": "/kazakhstan/",
+  "dek": "Almaty, WMO 36870, at 846.87 m. July highs of 30.5 °C, January lows of −8.1 °C, 112.4 mm of rain in April against 27.8 mm in September, right-hand traffic, and the tenge.",
+  "paragraphs": [
+    "The reference station is Almaty OGMS, WMO 36870, height 846.87 m, at 43|14|22 N, 76|55|58 E, as the file prints it. NOAA NCEI's 1991–2020 collection has 229 Kazakhstan files, including Nur-Sultan, Shymkent, Aktau, Aktobe and Karaganda; none was averaged with Almaty. So this table is Almaty, not Nur-Sultan or the Caspian coast. Every month of temperature, precipitation, rain days and sunshine in the file is built from 30 years.",
+    "The highest average high is 30.5 °C, in July, and the lowest is 0.5 °C, in January. The average low is below freezing in January (−8.1 °C), February (−6.2 °C), November (−0.9 °C) and December (−6.0 °C), and March is printed as −0.0 °C. The wettest month is April, at 112.4 mm, and the driest is September, at 27.8 mm; the annual total is 673.4 mm. April has 10.3 days of 1 mm or more, the most, and September 3.4, the fewest. Sunshine runs from 94.0 hours in December to 280.3 in July, 2,278.2 a year. Under our month-list rule four months pass: May, June, August and September. July fails on heat, by half a degree. April fails on both temperature and precipitation, October on temperature, and November to March are too cool. No official Kazakh tipping page was found on this pass, so there is no tipping line."
+  ],
+  "season": [],
+  "climate": {
+    "caption": "Reference station: Almaty OGMS, WMO 36870, at 846.87 m. Nur-Sultan, Shymkent, Aktau and 225 other Kazakhstan files in the NOAA NCEI 1991–2020 collection were not averaged with it.",
+    "stationName": "Almaty OGMS",
+    "stationId": "WMO 36870",
+    "period": "1991-2020",
+    "elevation": "846.87 m",
+    "latitude": "43|14|22|N",
+    "longitude": "76|55|58|E",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "0.5",
+        "low": "-8.1",
+        "rain": "34.7",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "2.8",
+        "low": "-6.2",
+        "rain": "42.6",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "10.1",
+        "low": "-0.0",
+        "rain": "72.4",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "17.9",
+        "low": "6.8",
+        "rain": "112.4",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "22.9",
+        "low": "11.5",
+        "rain": "98.7",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "27.9",
+        "low": "16.4",
+        "rain": "59.0",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "30.5",
+        "low": "18.6",
+        "rain": "42.9",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "29.7",
+        "low": "17.4",
+        "rain": "33.5",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "24.5",
+        "low": "12.0",
+        "rain": "27.8",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "16.9",
+        "low": "5.4",
+        "rain": "49.8",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "8.2",
+        "low": "-0.9",
+        "rain": "55.3",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "2.1",
+        "low": "-6.0",
+        "rain": "44.3",
+        "precip": null
+      }
+    ],
+    "note": "World Meteorological Organization 1991–2020 climatological standard normals, distributed by NOAA NCEI. Monthly values are copied as printed, with leading spaces removed; a value printed with no leading zero, such as -.3, is shown as -0.3. Whole-number values such as 15 are shown as 15.0.",
+    "sourceTitle": "WMO climate normals 1991-2020, ALMATY OGMS (36870)",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-2-WMO-Normals-9120/Kazakhstan/CSV/ALMATYOGMS_36870.csv",
+    "asOf": "2026-12-16"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Type C and F, 220 V, 50 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026, shows Kazakhstan at 220 V and 50 Hz with plug types C and F.",
+    "asOf": "2026-12-16",
+    "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+    "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs"
+  },
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "Item 3 of Kazakhstan's Road Traffic Rules, approved by Order No. 534 of the Minister of Internal Affairs of 30 June 2023 (registered with the Ministry of Justice on 1 July 2023 as No. 33003), says right-hand traffic of vehicles is established on the territory of the Republic of Kazakhstan (\"установлено правостороннее движение транспортных средств\"). The order has been amended since, most recently, per its footnote, by Order No. 305 of 27 April 2026. The text is the Russian version on Adilet, the national legal information system; CDC's traveler page for Kazakhstan has no sentence on the side of the road.",
+    "asOf": "2026-12-16",
+    "sourceTitle": "Adilet, Order of the Minister of Internal Affairs of Kazakhstan No. 534 of 30 June 2023, Road Traffic Rules",
+    "sourceUrl": "https://adilet.zan.kz/rus/docs/V2300033003"
+  },
+  "tipping": null,
+  "water": {
+    "label": "Tap water",
+    "value": "CDC does not say",
+    "detail": "CDC's traveler page for Kazakhstan, last reviewed August 25, 2026, does not say whether tap water is safe or unsafe. It says food and water standards around the world vary based on the destination, that standards may also differ within a country, and that risk may change depending on the activity. CDC says to consider a typhoid vaccine if you might travel to areas with poor sanitation and unsafe water, including rural areas. No Kazakh government page on drinking tap water was opened on this pass.",
+    "asOf": "2026-12-16",
+    "sources": [
+      {
+        "sourceTitle": "CDC Travelers' Health, Kazakhstan",
+        "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/kazakhstan",
+        "asOf": "2026-12-16"
+      }
+    ]
+  },
+  "currency": {
+    "label": "Currency",
+    "value": "Tenge (KZT)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives Kazakhstan the currency name Tenge and the code KZT, with 2 decimal places as printed in the list.",
+    "asOf": "2026-12-16",
+    "sources": [
+      {
+        "sourceTitle": "ISO 4217 currency list (SIX)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2026-12-16"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "Asia/Almaty for most of Kazakhstan; 7 zones in all",
+    "detail": "IANA's zone.tab and zone1970.tab each give Kazakhstan seven rows: Asia/Almaty, commented \"most of Kazakhstan\", Asia/Qyzylorda, Asia/Qostanay, Asia/Aqtobe, Asia/Aqtau, Asia/Atyrau and Asia/Oral, the last commented \"West Kazakhstan\". The Almaty sheet uses Asia/Almaty; the other six are not collapsed into it.",
+    "asOf": "2026-12-16",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-16"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-16"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Ministry of Foreign Affairs of Kazakhstan, Visa regime of the Republic of Kazakhstan for foreign citizens",
+    "url": "https://www.gov.kz/org/mfa/activities/34747?lang=en",
+    "note": "The ministry's table of the visa regime by country and passport type (diplomatic, service, ordinary). Read on 16 December 2026. We do not restate a visa rule or length of stay; the table is by passport, so look up your own country and check the Kazakh mission that serves you, and any pre-travel authorisation, before travel.",
+    "asOf": "2026-12-16"
+  },
+  "bestTime": {
+    "intro": "Month by month for Almaty, from the table above (1991–2020, 846.87 m). No Kazakhstan tourism page was read for season notes on this pass, so the notes are the station file and our month-list rule only. The rule line is our month-list test, not a recommendation: it rewards an average high of 20–30 °C and under 100 mm, and in Almaty May, June, August and September clear both. July is above 30 °C; October to April are too cool, and April is also above 100 mm. Nur-Sultan, Shymkent, Aktau and the other Kazakhstan files are not this table.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 0.5 °C, low −8.1 °C, 34.7 mm. The lowest average high in the table and the lowest average low. 6.2 days of 1 mm or more and 112.0 hours of sunshine. The average low is below freezing. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "February",
+        "note": "Average high 2.8 °C, low −6.2 °C, 42.6 mm. 6.7 days of 1 mm or more and 119.0 hours of sunshine. The average low is below freezing. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "March",
+        "note": "Average high 10.1 °C, low −0.0 °C, 72.4 mm. 9.2 days of 1 mm or more and 163.0 hours of sunshine. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "April",
+        "note": "Average high 17.9 °C, low 6.8 °C, 112.4 mm. The wettest month. 10.3 days of 1 mm or more and 187.8 hours of sunshine. Fails our month-list rule on temperature (average high below 20 °C) and precipitation (100 mm or more)."
+      },
+      {
+        "month": "May",
+        "note": "Average high 22.9 °C, low 11.5 °C, 98.7 mm. 9.3 days of 1 mm or more and 235.3 hours of sunshine. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "June",
+        "note": "Average high 27.9 °C, low 16.4 °C, 59.0 mm. 7.4 days of 1 mm or more and 260.0 hours of sunshine. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "July",
+        "note": "Average high 30.5 °C, low 18.6 °C, 42.9 mm. The highest average high in the table, the highest average low, and the sunniest month in the file. 7.0 days of 1 mm or more and 280.3 hours of sunshine. Fails our month-list rule on heat (above 30 °C)."
+      },
+      {
+        "month": "August",
+        "note": "Average high 29.7 °C, low 17.4 °C, 33.5 mm. 4.5 days of 1 mm or more and 277.7 hours of sunshine. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "September",
+        "note": "Average high 24.5 °C, low 12.0 °C, 27.8 mm. The driest month. 3.4 days of 1 mm or more and 243.6 hours of sunshine. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "October",
+        "note": "Average high 16.9 °C, low 5.4 °C, 49.8 mm. 5.7 days of 1 mm or more and 188.9 hours of sunshine. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "November",
+        "note": "Average high 8.2 °C, low −0.9 °C, 55.3 mm. 6.7 days of 1 mm or more and 116.6 hours of sunshine. The average low is below freezing. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "December",
+        "note": "Average high 2.1 °C, low −6.0 °C, 44.3 mm. The least sunny month in the file. 6.7 days of 1 mm or more and 94.0 hours of sunshine. The average low is below freezing. Fails our month-list rule on temperature (average high below 20 °C)."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, ALMATY OGMS (36870)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-2-WMO-Normals-9120/Kazakhstan/CSV/ALMATYOGMS_36870.csv",
+        "asOf": "2026-12-16"
+      }
+    ],
+    "asOf": "2026-12-16"
+  }
+}
