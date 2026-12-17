@@ -1,0 +1,276 @@
+{
+  "order": 152,
+  "id": "estonia",
+  "kind": "country",
+  "name": "Estonia",
+  "countrySlug": "estonia",
+  "countryName": "Estonia",
+  "path": "/estonia/",
+  "dek": "Tallinn-Harku, WMO 26038, at 33 m. July highs of 22.2 °C, January lows of −5.5 °C, 84.9 mm of rain in August against 35.1 mm in April, right-hand traffic, and the euro.",
+  "paragraphs": [
+    "The reference station is Tallinn-Harku, WMO 26038, height 33 m, at 59|23|53 N, 024|36|10 E, as the file prints it. NOAA NCEI's 1991–2020 collection has 20 Estonia files, including Tartu-Tõravere, Pärnu, Jõgeva, Kunda, Ristna and Vilsandi; none was averaged with Tallinn-Harku. So this table is the Tallinn area, not Tartu or the islands. Every month of temperature, precipitation, rain days and sunshine is built from 30 years, as the file's number-of-years rows print.",
+    "The highest average high is 22.2 °C, in July, and the lowest is −1.0 °C, in February. The average low is below freezing from November to March, from −0.2 °C in November to −6.2 °C in February. The wettest month is August, at 84.9 mm, and the driest is April, at 35.1 mm; the annual total is 700.0 mm, over 124.4 days of 1 mm or more. Sunshine runs from 20.7 hours in December to 312.1 in July, 1,922.6 a year. Under our month-list rule only two months pass, July and August. June is 0.8 of a degree short, at 19.2 °C, and May, at 15.4 °C, and September, at 16.1 °C, are cooler still. Estonia is a long, cool shoulder, not a hot-weather country. Visit Estonia says tipping is optional, and that tap water is safe to drink all across the country; those lines are on the sheet below."
+  ],
+  "season": [],
+  "climate": {
+    "caption": "Reference station: Tallinn-Harku, WMO 26038, at 33 m. Tartu-Tõravere, Pärnu and 17 other Estonia files in the NOAA NCEI 1991–2020 collection were not averaged with it.",
+    "stationName": "Tallinn-Harku",
+    "stationId": "WMO 26038",
+    "period": "1991-2020",
+    "elevation": "33 m",
+    "latitude": "59|23|53|N",
+    "longitude": "024|36|10|E",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "-0.7",
+        "low": "-5.5",
+        "rain": "56.1",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "-1.0",
+        "low": "-6.2",
+        "rain": "40.1",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "2.8",
+        "low": "-3.7",
+        "rain": "36.8",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "9.5",
+        "low": "0.7",
+        "rain": "35.1",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "15.4",
+        "low": "5.2",
+        "rain": "36.8",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "19.2",
+        "low": "9.8",
+        "rain": "68.1",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "22.2",
+        "low": "13.1",
+        "rain": "82.0",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "21.0",
+        "low": "12.3",
+        "rain": "84.9",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "16.1",
+        "low": "8.4",
+        "rain": "58.2",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "9.5",
+        "low": "3.7",
+        "rain": "77.8",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "4.1",
+        "low": "-0.2",
+        "rain": "65.5",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "1.2",
+        "low": "-3.1",
+        "rain": "58.6",
+        "precip": null
+      }
+    ],
+    "note": "World Meteorological Organization 1991–2020 climatological standard normals, distributed by NOAA NCEI. Monthly values are copied as printed, with leading spaces removed; a value printed with no leading zero, such as -.3, is shown as -0.3. Whole-number values such as 15 are shown as 15.0.",
+    "sourceTitle": "WMO climate normals 1991-2020, TALLINN-HARKU (26038)",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-6-WMO-Normals-9120/Estonia/CSV/Tallinn-Harku_26038.csv",
+    "asOf": "2026-12-17"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Type C and F, 230 V, 50 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026, shows Estonia at 230 V and 50 Hz with plug types C and F. Visit Estonia's planning page, read on 17 December 2026, says the plug socket is Type F, with a voltage of 230 V and a frequency of 50 Hz.",
+    "asOf": "2026-12-17",
+    "sources": [
+      {
+        "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+        "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs",
+        "asOf": "2026-12-17"
+      },
+      {
+        "sourceTitle": "Visit Estonia, Tips for planning your trip to Estonia",
+        "sourceUrl": "https://visitestonia.com/en/planning",
+        "asOf": "2026-12-17"
+      }
+    ]
+  },
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "Section 14(1) of Estonia's Road Traffic Act, in the English translation on Riigi Teataja (the State Gazette) that we read on 17 December 2026, says the right-hand rule of the road applies to vehicular traffic. The text is Riigi Teataja's English translation of a consolidated version of the Act, not a certified original; CDC's traveler page for Estonia has no sentence on the side of the road.",
+    "asOf": "2026-12-17",
+    "sourceTitle": "Riigi Teataja, Road Traffic Act (English translation), section 14",
+    "sourceUrl": "https://www.riigiteataja.ee/en/eli/ee/512062025001/consolide"
+  },
+  "tipping": {
+    "label": "Tipping",
+    "value": "Optional; about 5–10% or rounding up, and about 10% for exceptional service",
+    "detail": "Visit Estonia, the national tourism site, says in its Tallinn restaurants FAQ (page last updated 27 May 2026) that tipping is optional in Estonia but appreciated, and that most diners leave 5–10% or round up, with higher tips common in fine dining. Its planning page says 10% is the typical gratuity for exceptional service. We print both lines and do not average them.",
+    "asOf": "2026-12-17",
+    "sources": [
+      {
+        "sourceTitle": "Visit Estonia, The best restaurants in Tallinn (FAQ)",
+        "sourceUrl": "https://visitestonia.com/en/what-to-do/tallinns-best-restaurants",
+        "asOf": "2026-12-17"
+      },
+      {
+        "sourceTitle": "Visit Estonia, Tips for planning your trip to Estonia",
+        "sourceUrl": "https://visitestonia.com/en/planning",
+        "asOf": "2026-12-17"
+      }
+    ]
+  },
+  "water": {
+    "label": "Tap water",
+    "value": "Visit Estonia: safe to drink all across the country",
+    "detail": "Visit Estonia's planning page, under Safety, says tap water is safe to drink all across the country. CDC's traveler page for Estonia, last reviewed August 25, 2026, does not say whether tap water is safe or unsafe; it says food and water standards around the world vary based on the destination, that standards may also differ within a country, and that risk may change depending on activity type. The two are quoted separately and not merged.",
+    "asOf": "2026-12-17",
+    "sources": [
+      {
+        "sourceTitle": "Visit Estonia, Tips for planning your trip to Estonia",
+        "sourceUrl": "https://visitestonia.com/en/planning",
+        "asOf": "2026-12-17"
+      },
+      {
+        "sourceTitle": "CDC Travelers' Health, Estonia",
+        "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/estonia",
+        "asOf": "2026-12-17"
+      }
+    ]
+  },
+  "currency": {
+    "label": "Currency",
+    "value": "Euro (EUR)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives Estonia the currency name Euro and the code EUR, with 2 decimal places as printed in the list.",
+    "asOf": "2026-12-17",
+    "sources": [
+      {
+        "sourceTitle": "ISO 4217 currency list (SIX)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2026-12-17"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "Europe/Tallinn",
+    "detail": "IANA's zone.tab and zone1970.tab each give Estonia one row, Europe/Tallinn, with no comment on it, as read on 17 December 2026. This is the zone name; the sheet does not print a UTC offset.",
+    "asOf": "2026-12-17",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-17"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-17"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Estonian Ministry of Foreign Affairs, Application for a Schengen visa",
+    "url": "https://vm.ee/en/consular-visa-and-travel-information/visa-information/application-schengen-visa",
+    "note": "The ministry's page on Schengen short-stay visas, which describes a short stay as no more than 90 days within any 180-day period and lists the Schengen states. Read on 17 December 2026. We do not restate a visa rule or length of stay, which depend on your passport; check the page and the Estonian mission that serves you before travel.",
+    "asOf": "2026-12-17"
+  },
+  "bestTime": {
+    "intro": "Month by month for Tallinn-Harku, from the table above (1991–2020, 33 m). No Estonian tourism page was used for season notes, so each month is the station file and our month-list rule only. The rule line is our month-list test, not a recommendation: it rewards an average high of 20–30 °C and under 100 mm, and in Tallinn only July (22.2 °C) and August (21.0 °C) clear both. June is 0.8 of a degree short and every other month is cooler. Tartu, Pärnu and the islands are different stations and are not this table.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high −0.7 °C, low −5.5 °C, 56.1 mm. 12.7 days of 1 mm or more and 29.7 hours of sunshine. The average low is below freezing. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "February",
+        "note": "Average high −1.0 °C, low −6.2 °C, 40.1 mm. The lowest average high in the table. 10.6 days of 1 mm or more and 58.8 hours of sunshine. The average low is below freezing. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "March",
+        "note": "Average high 2.8 °C, low −3.7 °C, 36.8 mm. 9.0 days of 1 mm or more and 148.4 hours of sunshine. The average low is below freezing. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "April",
+        "note": "Average high 9.5 °C, low 0.7 °C, 35.1 mm. The driest month. 7.5 days of 1 mm or more and 217.3 hours of sunshine. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "May",
+        "note": "Average high 15.4 °C, low 5.2 °C, 36.8 mm. 7.3 days of 1 mm or more and 306.0 hours of sunshine. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "June",
+        "note": "Average high 19.2 °C, low 9.8 °C, 68.1 mm. 9.5 days of 1 mm or more and 294.3 hours of sunshine. 0.8 of a degree below our 20 °C floor. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "July",
+        "note": "Average high 22.2 °C, low 13.1 °C, 82.0 mm. The warmest month on average highs. 9.1 days of 1 mm or more and 312.1 hours of sunshine. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "August",
+        "note": "Average high 21.0 °C, low 12.3 °C, 84.9 mm. The wettest month. 10.3 days of 1 mm or more and 255.6 hours of sunshine. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "September",
+        "note": "Average high 16.1 °C, low 8.4 °C, 58.2 mm. 10.1 days of 1 mm or more and 162.3 hours of sunshine. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "October",
+        "note": "Average high 9.5 °C, low 3.7 °C, 77.8 mm. 12.9 days of 1 mm or more and 88.3 hours of sunshine. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "November",
+        "note": "Average high 4.1 °C, low −0.2 °C, 65.5 mm. 12.3 days of 1 mm or more and 29.1 hours of sunshine. The average low is below freezing. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "December",
+        "note": "Average high 1.2 °C, low −3.1 °C, 58.6 mm. 13.1 days of 1 mm or more and 20.7 hours of sunshine. The average low is below freezing. Fails our month-list rule on temperature (average high below 20 °C)."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, TALLINN-HARKU (26038)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-6-WMO-Normals-9120/Estonia/CSV/Tallinn-Harku_26038.csv",
+        "asOf": "2026-12-17"
+      }
+    ],
+    "asOf": "2026-12-17"
+  }
+}

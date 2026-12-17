@@ -729,3 +729,24 @@ Why: the largest clean best-time keyword we have not covered, with no sheet, lis
 Rejected: best time to visit portugal (12,100, KD 0) — larger, but would cannibalize the Portugal and Lisbon sheets and the Europe story; best time to visit iceland northern lights (4,400, KD 3) — we have no aurora data; countries that use euro (3,600, KD 29) — already a story; best time to visit madeira (1,600) — good next story (IPMA Funchal and Porto Santo fiches exist); best time to visit the canary islands (590) — NOAA has Tenerife, Gran Canaria, Lanzarote, Fuerteventura and La Palma files, so this is now possible; scandinavia (720) — still no Denmark.
 
 Site unit: driving-side lines for the Philippines (Republic Act No. 4136, section 37, via Lawphil), the Maldives and Nepal (CDC's sentence only); the Southeast Asia story's Philippines driving sentence updated to match.
+
+### Country candidates and Madeira cluster, 17 December 2026 (DataForSEO keyword_overview, US/en, 21 keywords, about $0.015)
+
+Country: estonia currency 2,400 (KD 0), latvia currency 2,400 (KD 2), lithuania currency 2,400 (KD 9), cape verde currency 1,600 (KD 1); best time to visit cape verde 390 (KD 0), estonia 170 (KD 0), latvia 140 (KD 0), lithuania 90 (KD 0), baltic countries 110 (KD 0); estonia plug type 30, latvia plug type 20.
+
+**Picks: Estonia and Latvia**, the two largest unbuilt demands with complete 1991–2020 max/min normals (Tallinn-Harku 26038; Riga LU 26422), plus a Baltic pair of "best time" queries. Lithuania (2,400, KD 9) and Cape Verde (1,600; best time 390) are next.
+
+### Story pick, 17 December 2026
+
+21. **best time to visit madeira** — 1,600, KD 0, informational (same volume and KD for "best time to go to madeira"). URL: /journal/best-time-to-visit-madeira/.
+
+Cluster (informational): madeira weather 6,600 (KD 0), madeira weather in january 720 (KD 0), madeira weather by month 590 (KD 0), madeira in winter 110 (KD 0), best time to visit funchal 20, best time to visit porto santo 10. Related, not targeted: madeira vs azores 1,000 (KD 0), best time to visit the canary islands 590 (KD 2). No existing sheet, list or story targets Madeira, so there is no cannibalization; the Azores story only gets a link.
+
+Data: IPMA Funchal (522) and Porto Santo (524) 1991–2020 normals, downloaded 17 December 2026. Result: Funchal passes 11 months (February misses by 0.1 °C), Porto Santo 7 (May to November).
+
+### Site unit, 17 December 2026
+
+New list page /currency-by-country/, built from every sheet's ISO 4217 line, linked from the home page, the plug list, every sheet's money block and the euro story. Demand behind it: country-currency queries such as estonia currency 2,400, latvia currency 2,400, pakistan currency 5,400.
+
+**Next story candidates:** madeira vs azores (1,000, KD 0; now both exist), best time to visit the canary islands (590), best time to visit the baltic countries (110, with Tallinn and Riga now built), warmest places in europe in october (170).
+
