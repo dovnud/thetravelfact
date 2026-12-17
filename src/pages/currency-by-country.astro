@@ -1,0 +1,94 @@
+---
+import Base from "../layouts/Base.astro";
+import { destinations, citiesIn } from "../lib/destinations";
+import { factSources } from "../lib/types";
+
+const places = destinations.filter((d) => d.kind === "country" || !destinations.some((c) => c.kind === "country" && c.countrySlug === d.countrySlug));
+
+// Currency lines are printed as "Tenge (KZT)". Split the currency name from the ISO 4217 code.
+function parse(value: string) {
+  const m = value.match(/^([^()]+?)\s*\(([A-Z]{3})\)$/);
+  return m ? { name: m[1], code: m[2] } : { name: value, code: null as string | null };
+}
+const rows = places
+  .map((d) => ({ d, ...parse(d.currency.value), src: factSources(d.currency)[0] }))
+  .sort((a, b) => a.d.name.localeCompare(b.d.name));
+const byCode = Array.from(new Set(rows.filter((r) => r.code).map((r) => r.code as string)))
+  .map((code) => ({ code, name: rows.find((r) => r.code === code)!.name, places: rows.filter((r) => r.code === code) }))
+  .sort((a, b) => b.places.length - a.places.length || a.code.localeCompare(b.code));
+const shared = byCode.filter((g) => g.places.length > 1);
+const single = byCode.filter((g) => g.places.length === 1);
+const unparsed = rows.filter((r) => !r.code);
+const euro = byCode.find((g) => g.code === "EUR");
+const title = "Currency by country";
+const site = "https://thetravelfact.com";
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    { "@type": "ItemList", name: title, itemListElement: rows.map((r, i) => ({ "@type": "ListItem", position: i + 1, name: `${r.d.name}: ${r.d.currency.value}`, url: new URL(`${r.d.path}#money`, site).href })) },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: `${site}/` },
+        { "@type": "ListItem", position: 2, name: title, item: `${site}/currency-by-country/` },
+      ],
+    },
+  ],
+};
+const links = (rs: typeof rows) => rs.map((r, i) => {
+  const cs = r.d.kind === "country" ? citiesIn(r.d.countrySlug) : [];
+  return { r, i, cs };
+});
+---
+
+<Base title={`${title}: names and ISO 4217 codes`} description={`The currency name and ISO 4217 code for the ${rows.length} places on TheTravelFact, grouped by code, each linked to its sheet. No exchange rates.`} jsonLd={jsonLd}>
+  <article class="shell page prose hub" data-pagefind-body data-pagefind-meta="country:List">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true"> / </span><span>Currency by country</span></nav>
+    <p class="eyebrow">List</p>
+    <h1 data-pagefind-meta="title" data-pagefind-weight="10">{title}</h1>
+    <p class="dek">The official currency name and ISO 4217 code for {rows.length} places on this site, grouped by code, each row linked to its sheet and source. {euro && <>{euro.places.length} of them use the {euro.name.toLowerCase()}.</>}</p>
+    <p>Every line here is the currency line printed on a sheet. Those lines are ISO 4217, the international currency-code standard, as maintained by SIX and read from the list it published on 17 September 2026. This page names currencies. It has no exchange rates, no converter and no price advice, and it covers only the places we have a sheet for, not every country in the world. City sheets share their country's line; places with no country sheet (the US cities, Dubai) are listed under their own name.</p>
+    <p>Jump to: <a href="#all">every place, A to Z</a> · {shared.length > 0 && <><a href="#shared">codes used by more than one place</a> · </>}<a href="#single">codes used by one place</a>.</p>
+
+    <h2 id="all">Every place, A to Z</h2>
+    <div class="table-wrap">
+      <table class="board">
+        <caption>Currency name and ISO 4217 code by place, from each sheet's currency line.</caption>
+        <thead><tr><th scope="col">Place</th><th scope="col">Currency</th><th scope="col">Code</th><th scope="col">Source</th><th scope="col">Checked</th></tr></thead>
+        <tbody>
+          {rows.map((r) => (
+            <tr>
+              <th scope="row"><a href={`${r.d.path}#money`}>{r.d.name}</a></th>
+              <td>{r.code ? r.name : r.d.currency.value}</td>
+              <td>{r.code ?? "–"}</td>
+              <td>{r.src ? <a href={r.src.sourceUrl}>ISO 4217 list (SIX)</a> : "–"}</td>
+              <td>{r.src?.asOf ?? r.d.currency.asOf ?? "–"}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    {shared.length > 0 && (
+      <>
+        <h2 id="shared">Codes used by more than one place</h2>
+        <p>A place is listed under the code its sheet prints. Sharing a code means the same ISO 4217 currency; it says nothing about prices or exchange rates.</p>
+        {shared.map((g) => (
+          <>
+            <h3 id={`code-${g.code.toLowerCase()}`}>{g.name} ({g.code}): {g.places.length} places</h3>
+            <p>{links(g.places).map(({ r, i, cs }) => <>{i > 0 && "; "}<a href={`${r.d.path}#money`}>{r.d.name}</a>{cs.length > 0 && <> (also {cs.map((c, j) => <>{j > 0 && ", "}<a href={c.path}>{c.name}</a></>)})</>}</>)}.</p>
+          </>
+        ))}
+      </>
+    )}
+
+    <h2 id="single">Codes used by one place</h2>
+    <p>{single.map((g, i) => <>{i > 0 && "; "}<a href={`${g.places[0].d.path}#money`}>{g.places[0].d.name}</a>: {g.name} ({g.code})</>)}.</p>
+
+    {unparsed.length > 0 && <><h2>Lines we could not split</h2><p>These sheets print more than one currency, or a note, so they are not placed under a single code: {unparsed.map((r, i) => <>{i > 0 && "; "}<a href={`${r.d.path}#money`}>{r.d.name}</a>: {r.d.currency.value}</>)}.</p></>}
+
+    <h2>What this list does not say</h2>
+    <p>ISO 4217 gives a currency name, a code and the number of decimal places. It does not say what a currency is worth, whether cards are widely accepted, or whether a second currency is taken in shops. Where a sheet's line lists more than one currency, we print what the standard lists and do not pick one. For the euro in particular, see <a href="/journal/countries-that-use-the-euro/">countries that use the euro</a>.</p>
+    <p>Related lists: <a href="/plug-types-by-country/">plug types by country</a> · <a href="/countries-that-drive-on-the-left/">countries that drive on the left</a> · <a href="/countries-that-drive-on-the-right/">countries that drive on the right</a> · <a href="/journal/tipping-in-europe/">tipping in Europe</a> · <a href="/best-places-to-visit-in-june/">where to go by month</a>.</p>
+  </article>
+</Base>

@@ -1224,4 +1224,28 @@ export const photos: Record<string, PhotoCredit> = {
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
     page: "https://commons.wikimedia.org/wiki/File:Portas_da_Cidade,_Ponta_Delgada,_isla_de_San_Miguel,_Azores,_Portugal,_2020-07-29,_DD_123-125_HDR.jpg",
   },
+  "estonia": {
+    src: "/photos/estonia.jpg",
+    alt: "Tallinn's Old Town in autumn light: the black onion domes of Alexander Nevsky Cathedral on the left, the round stone tower of Fat Margaret's beyond, and the red-brown spire of St Mary's Cathedral on the right above tiled roofs",
+    artist: "William John Gauthier from Denmark",
+    license: "CC BY-SA 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0",
+    page: "https://commons.wikimedia.org/wiki/File:Tallinn_Old_Town_Skyline_(52432521369).jpg",
+  },
+  "latvia": {
+    src: "/photos/latvia.jpg",
+    alt: "Dome Square in Riga's Old Town under a deep blue sky, with the red-brick Dome Cathedral and its dark tower on the left, cobblestones in front and a terracotta-coloured building on the right",
+    artist: "Steven1991",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    page: "https://commons.wikimedia.org/wiki/File:Dome_Square_in_Riga_Old_Town,_Latvia,_May_2024.jpg",
+  },
+  "madeira": {
+    src: "/photos/madeira.jpg",
+    alt: "Red-brown volcanic sea cliffs on the Ponta de São Lourenço peninsula of Madeira, with a dark blue Atlantic and white surf below and a headland stretching into the distance under an overcast sky",
+    artist: "Luis Miguel Bugallo Sánchez (Lmbuga)",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    page: "https://commons.wikimedia.org/wiki/File:2016_Vista_da_costa_desde_a_Ponta_do_Rosto_ate_a_Ponta_do_Castelo._Ponta_de_S%C3%A3o_Louren%C3%A7o._Madeira._Portugal-4.jpg",
+  },
 };

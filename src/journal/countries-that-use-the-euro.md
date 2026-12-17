@@ -146,3 +146,5 @@ One more trap: sharing a currency does not mean sharing a socket. Among our euro
 ## Where to go next
 
 If you are still choosing when to travel, our [best time to visit Europe](/journal/best-time-to-visit-europe/) story runs the same weather rule across every European station on our sheets. The [month lists](/best-places-to-visit-in-june/) show which sheets pass in each month, worldwide.
+
+Two of the euro countries above now have sheets of their own, with climate, plugs, driving, tap water, time zone and entry links: [Estonia](/estonia/#money) and [Latvia](/latvia/#money). For every sheet's currency line in one table, see [currency by country](/currency-by-country/).

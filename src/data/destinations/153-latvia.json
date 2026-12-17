@@ -1,0 +1,249 @@
+{
+  "order": 153,
+  "id": "latvia",
+  "kind": "country",
+  "name": "Latvia",
+  "countrySlug": "latvia",
+  "countryName": "Latvia",
+  "path": "/latvia/",
+  "dek": "Riga LU, WMO 26422, at 3 m. July highs of 23.8 °C, February lows of −4.6 °C, 79.5 mm of rain in July against 34.1 mm in March, right-hand traffic, and the euro.",
+  "paragraphs": [
+    "The reference station is Riga LU, WMO 26422, height 3 m, at 56|57|17 N, 24|06|17 E, as the file prints it. NOAA NCEI's 1991–2020 collection has 25 Latvia files, including Daugavpils, Liepāja, Ventspils, Jelgava and Rēzekne; none was averaged with Riga LU. So this table is the capital on the Daugava, not Daugavpils or the coast at Liepāja. Not every month is built from 30 years: the file's number-of-years row is 29 for January, October and December precipitation, and 27 to 29 for the daily minimum. The values are printed as the file gives them.",
+    "The highest average high is 23.8 °C, in July, and the lowest is −0.1 °C, in January. The average low is below freezing from December to March, from −1.7 °C in March to −4.6 °C in February. The wettest month is July, at 79.5 mm, and the driest is March, at 34.1 mm; the annual total is 674.8 mm, over 115.0 days of 1 mm or more. Sunshine runs from 24.4 hours in December to 291.2 in July, 1,878.8 a year. Under our month-list rule three months pass: June, July and August. May, at 17.8 °C, and September, at 17.3 °C, are too cool. No official Latvian tipping page was found on this pass, so there is no tipping line, and the plug line is blank for the reason given on the sheet."
+  ],
+  "season": [],
+  "climate": {
+    "caption": "Reference station: Riga LU, WMO 26422, at 3 m. Daugavpils, Liepāja and 22 other Latvia files in the NOAA NCEI 1991–2020 collection were not averaged with it.",
+    "stationName": "Riga LU",
+    "stationId": "WMO 26422",
+    "period": "1991-2020",
+    "elevation": "3 m",
+    "latitude": "56|57|17|N",
+    "longitude": "24|06|17|E",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "-0.1",
+        "low": "-4.5",
+        "rain": "46.5",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "0.3",
+        "low": "-4.6",
+        "rain": "40.1",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "4.8",
+        "low": "-1.7",
+        "rain": "34.1",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "11.9",
+        "low": "2.9",
+        "rain": "35.0",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "17.8",
+        "low": "8.2",
+        "rain": "47.5",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "21.3",
+        "low": "12.4",
+        "rain": "65.0",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "23.8",
+        "low": "14.9",
+        "rain": "79.5",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "22.7",
+        "low": "14.1",
+        "rain": "77.9",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "17.3",
+        "low": "9.8",
+        "rain": "67.1",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "10.5",
+        "low": "4.9",
+        "rain": "75.6",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "4.8",
+        "low": "1.1",
+        "rain": "56.3",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "1.4",
+        "low": "-2.4",
+        "rain": "50.2",
+        "precip": null
+      }
+    ],
+    "note": "World Meteorological Organization 1991–2020 climatological standard normals, distributed by NOAA NCEI. Monthly values are copied as printed, with leading spaces removed; a value printed with no leading zero, such as -.3, is shown as -0.3. Whole-number values such as 15 are shown as 15.0.",
+    "sourceTitle": "WMO climate normals 1991-2020, RIGA LU (26422)",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-6-WMO-Normals-9120/Latvia/CSV/RigaLu_26422.csv",
+    "asOf": "2026-12-17"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Not read from a labeled IEC row",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026, prints a line of 230V 50Hz C / F in the position where Latvia would fall alphabetically, but the text we could read has no Latvia heading above it. Because the row is not labeled, we do not assign it to Latvia. IEC has since retired the live world-plugs page, and no official Latvian page stating voltage, frequency and plug type was opened on this pass, so those figures are not printed.",
+    "asOf": "2026-12-17",
+    "sources": [
+      {
+        "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+        "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs",
+        "asOf": "2026-12-17"
+      }
+    ]
+  },
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "Paragraph 85 of Latvia's Road Traffic Regulations (Cabinet Regulation No. 279 of 2 June 2015), in the English translation on Likumi.lv, says that outside populated areas driving shall be done as close to the right edge of the carriageway as possible, and that where there are two or more lanes in one direction driving in the leftmost lane is allowed only in listed cases. Likumi.lv marks that translation as outdated: its validity ends 30 May 2019, and eight later amendments (the latest 24 March 2026) are not included. CDC's traveler page for Latvia has no sentence on the side of the road. Read on 17 December 2026.",
+    "asOf": "2026-12-17",
+    "sourceTitle": "Likumi.lv, Cabinet Regulation No. 279, Road Traffic Regulations (English translation)",
+    "sourceUrl": "https://likumi.lv/body_print.php?id=274865&lang=en"
+  },
+  "tipping": null,
+  "water": {
+    "label": "Tap water",
+    "value": "CDC does not say",
+    "detail": "CDC's traveler page for Latvia, last reviewed August 25, 2026, does not say whether tap water is safe or unsafe. It says food and water standards around the world vary based on the destination, that standards may also differ within a country, and that risk may change depending on activity type. No Latvian government or tourism-board page on drinking tap water was opened on this pass.",
+    "asOf": "2026-12-17",
+    "sources": [
+      {
+        "sourceTitle": "CDC Travelers' Health, Latvia",
+        "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/latvia",
+        "asOf": "2026-12-17"
+      }
+    ]
+  },
+  "currency": {
+    "label": "Currency",
+    "value": "Euro (EUR)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives Latvia the currency name Euro and the code EUR, with 2 decimal places as printed in the list.",
+    "asOf": "2026-12-17",
+    "sources": [
+      {
+        "sourceTitle": "ISO 4217 currency list (SIX)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2026-12-17"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "Europe/Riga",
+    "detail": "IANA's zone.tab and zone1970.tab each give Latvia one row, Europe/Riga, with no comment on it, as read on 17 December 2026. This is the zone name; the sheet does not print a UTC offset.",
+    "asOf": "2026-12-17",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-17"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-17"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Latvian Ministry of Foreign Affairs, Procedures of Entry into Latvia as from 1 September 2025",
+    "url": "https://www.mfa.gov.lv/en/article/procedures-entry-latvia-1-september-2025",
+    "note": "The ministry's notice, published 29 August 2025, says that from 1 September 2025 third-country nationals without a Latvian visa or residence permit must submit information at eta.gov.lv before entering, at least 48 hours before arrival, and lists who is exempt. Read on 17 December 2026. We do not restate who is exempt or any visa rule, which depend on your passport; read the notice and check the Latvian mission that serves you before travel.",
+    "asOf": "2026-12-17"
+  },
+  "bestTime": {
+    "intro": "Month by month for Riga LU, from the table above (1991–2020, 3 m). No Latvian tourism page was used for season notes, so each month is the station file and our month-list rule only. The rule line is our month-list test, not a recommendation: it rewards an average high of 20–30 °C and under 100 mm, and in Riga June (21.3 °C), July (23.8 °C) and August (22.7 °C) clear both. May and September are too cool, and October to April are cooler still. Daugavpils, Liepāja and the other Latvia files are not this table.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high −0.1 °C, low −4.5 °C, 46.5 mm. The lowest average high in the table. 11.0 days of 1 mm or more and 36.6 hours of sunshine. The average low is below freezing. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "February",
+        "note": "Average high 0.3 °C, low −4.6 °C, 40.1 mm. 9.0 days of 1 mm or more and 64.2 hours of sunshine. The average low is below freezing. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "March",
+        "note": "Average high 4.8 °C, low −1.7 °C, 34.1 mm. The driest month. 8.0 days of 1 mm or more and 141.2 hours of sunshine. The average low is below freezing. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "April",
+        "note": "Average high 11.9 °C, low 2.9 °C, 35.0 mm. 7.0 days of 1 mm or more and 203.6 hours of sunshine. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "May",
+        "note": "Average high 17.8 °C, low 8.2 °C, 47.5 mm. 8.0 days of 1 mm or more and 286.7 hours of sunshine. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "June",
+        "note": "Average high 21.3 °C, low 12.4 °C, 65.0 mm. 10.0 days of 1 mm or more and 282.2 hours of sunshine. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "July",
+        "note": "Average high 23.8 °C, low 14.9 °C, 79.5 mm. The wettest month. The warmest month on average highs. 9.0 days of 1 mm or more and 291.2 hours of sunshine. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "August",
+        "note": "Average high 22.7 °C, low 14.1 °C, 77.9 mm. 10.0 days of 1 mm or more and 250.4 hours of sunshine. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "September",
+        "note": "Average high 17.3 °C, low 9.8 °C, 67.1 mm. 9.0 days of 1 mm or more and 166.7 hours of sunshine. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "October",
+        "note": "Average high 10.5 °C, low 4.9 °C, 75.6 mm. 12.0 days of 1 mm or more and 95.5 hours of sunshine. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "November",
+        "note": "Average high 4.8 °C, low 1.1 °C, 56.3 mm. 11.0 days of 1 mm or more and 36.1 hours of sunshine. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "December",
+        "note": "Average high 1.4 °C, low −2.4 °C, 50.2 mm. 11.0 days of 1 mm or more and 24.4 hours of sunshine. The average low is below freezing. Fails our month-list rule on temperature (average high below 20 °C)."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, RIGA LU (26422)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-6-WMO-Normals-9120/Latvia/CSV/RigaLu_26422.csv",
+        "asOf": "2026-12-17"
+      }
+    ],
+    "asOf": "2026-12-17"
+  }
+}
