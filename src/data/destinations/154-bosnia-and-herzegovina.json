@@ -1,0 +1,264 @@
+{
+  "order": 154,
+  "id": "bosnia-and-herzegovina",
+  "kind": "country",
+  "name": "Bosnia and Herzegovina",
+  "countrySlug": "bosnia-and-herzegovina",
+  "countryName": "Bosnia and Herzegovina",
+  "path": "/bosnia-and-herzegovina/",
+  "dek": "Sarajevo, WMO 14654, at 630 m. August highs of 28.3 °C, January lows of −2.9 °C, 91.4 mm of rain in October against 62.9 mm in August, right-hand traffic, and the convertible mark.",
+  "paragraphs": [
+    "The reference station is Sarajevo, WMO 14654, height 630 m, at 43|52|04|N, 018|25|22|E, as the file prints it. NOAA NCEI's 1991–2020 collection has five files in the Bosnia and Herzegovina folder, including Bugojno, Mostar, Sanski Most and Tuzla, and twelve more in a separate Bosnia and Herzegovina Republic of Srpska folder, including Banjaluka, Bijeljina, Trebinje and Visegrad. None was averaged with Sarajevo. So this table is the capital at 630 m, not Mostar or Banjaluka. Every month of temperature, precipitation, rain days and sunshine is built from 30 years, as the file's number-of-years rows print.",
+    "The highest average high is 28.3 °C, in August, and the lowest is 4.1 °C, in January. The average low is below freezing in December, January and February, from −1.7 °C in December to −2.9 °C in January. The wettest month is October, at 91.4 mm, and the driest is August, at 62.9 mm; the annual total is 949.3 mm, over 113.5 days of 1 mm or more. Sunshine runs from 62.1 hours in December to 255.7 in July, 1,895.4 a year. Under our month-list rule five months pass, May to September. Every month is under 100 mm, so the months turn on temperature. April, at 16.5 °C, and October, at 17.3 °C, are too cool. The IEC plug line and a Sarajevo tourism page disagree on voltage, and both are on the sheet. No official tipping page was found on this pass."
+  ],
+  "season": [],
+  "climate": {
+    "caption": "Reference station: Sarajevo, WMO 14654, at 630 m. Bugojno, Mostar, Sanski Most, Tuzla and the 12 files in the Republic of Srpska folder were not averaged with it.",
+    "stationName": "Sarajevo",
+    "stationId": "WMO 14654",
+    "period": "1991-2020",
+    "elevation": "630 m",
+    "latitude": "43|52|04|N",
+    "longitude": "018|25|22|E",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "4.1",
+        "low": "-2.9",
+        "rain": "68.3",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "6.6",
+        "low": "-1.9",
+        "rain": "67.3",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "11.5",
+        "low": "1.4",
+        "rain": "66.7",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "16.5",
+        "low": "5.1",
+        "rain": "78.1",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "21.4",
+        "low": "9.0",
+        "rain": "88.7",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "25.4",
+        "low": "12.6",
+        "rain": "87.8",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "27.8",
+        "low": "14.2",
+        "rain": "75.1",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "28.3",
+        "low": "14.3",
+        "rain": "62.9",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "22.5",
+        "low": "10.4",
+        "rain": "89.3",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "17.3",
+        "low": "6.5",
+        "rain": "91.4",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "10.6",
+        "low": "2.8",
+        "rain": "84.9",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "4.3",
+        "low": "-1.7",
+        "rain": "89.0",
+        "precip": null
+      }
+    ],
+    "note": "World Meteorological Organization 1991–2020 climatological standard normals, distributed by NOAA NCEI. Monthly values are copied as printed, with leading spaces removed; a value printed with no leading zero, such as -.3, is shown as -0.3. Whole-number values such as 15 are shown as 15.0.",
+    "sourceTitle": "WMO climate normals 1991-2020, SARAJEVO (14654)",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/4.4/data/0-data/Region-6-WMO-Normals-9120/BosniaAndHerzegovina/CSV/SARAJEVO_14654.csv",
+    "asOf": "2026-12-18"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Type C and F, 230 V, 50 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026, shows Bosnia and Herzegovina at 230 V and 50 Hz with plug types C and F. The Tourism Association of Canton Sarajevo's useful-information page, read on 18 December 2026, says the electrical supply is 220 V with a frequency of 50 Hz, and it does not name a plug type. The two are printed separately and not averaged. The Sarajevo page is a city tourism page, not a national standard.",
+    "asOf": "2026-12-18",
+    "sources": [
+      {
+        "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+        "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs",
+        "asOf": "2026-12-18"
+      },
+      {
+        "sourceTitle": "Visit Sarajevo, Useful information",
+        "sourceUrl": "https://www.visitsarajevo.ba/useful-information/",
+        "asOf": "2026-12-18"
+      }
+    ]
+  },
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "Article 39(1) of the Law on the Basics of Road Traffic Safety, in the Croatian-language text on the Parliamentary Assembly of Bosnia and Herzegovina site, says the driver must keep to the right side of the roadway in the direction of travel. The page labels that text an unofficial consolidated version, says it is for internal use and cannot be cited for official use, and its footnote lists the Official Gazette texts it combines, the latest being No. 8/17, so later amendments are not in this copy. CDC's traveler page for Bosnia and Herzegovina has no sentence on the side of the road. Read on 18 December 2026.",
+    "asOf": "2026-12-18",
+    "sourceTitle": "Parliamentary Assembly of Bosnia and Herzegovina, Law on the Basics of Road Traffic Safety (unofficial consolidated text)",
+    "sourceUrl": "https://www.parlament.ba/law/DownloadDocument?langTag=hr&lawDocumentId=6dffad28-c0f8-42c5-bdfa-c55567c67370"
+  },
+  "tipping": null,
+  "water": {
+    "label": "Tap water",
+    "value": "Visit Sarajevo: safe to drink in Sarajevo",
+    "detail": "The Tourism Association of Canton Sarajevo's useful-information page says it is safe to drink tap water in Sarajevo. That sentence is about Sarajevo, not the rest of the country. CDC's traveler page, last reviewed August 25, 2026, does not say whether tap water is safe or unsafe. It says food and water standards around the world vary based on the destination, that standards may also differ within a country, and that risk may change depending on activity type. The two are quoted separately and not merged.",
+    "asOf": "2026-12-18",
+    "sources": [
+      {
+        "sourceTitle": "Visit Sarajevo, Useful information",
+        "sourceUrl": "https://www.visitsarajevo.ba/useful-information/",
+        "asOf": "2026-12-18"
+      },
+      {
+        "sourceTitle": "CDC Travelers' Health, Bosnia and Herzegovina",
+        "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/bosnia-and-herzegovina",
+        "asOf": "2026-12-18"
+      }
+    ]
+  },
+  "currency": {
+    "label": "Currency",
+    "value": "Convertible Mark (BAM)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives Bosnia and Herzegovina the currency name Convertible Mark and the code BAM, with 2 decimal places as printed in the list.",
+    "asOf": "2026-12-18",
+    "sources": [
+      {
+        "sourceTitle": "ISO 4217 currency list (SIX)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2026-12-18"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "Europe/Sarajevo",
+    "detail": "IANA's zone.tab gives Bosnia and Herzegovina one row, Europe/Sarajevo, with no comment on it. zone1970.tab puts Bosnia and Herzegovina on the Europe/Belgrade row it shares with Serbia, Croatia, Montenegro, North Macedonia and Slovenia, and the backward file links Europe/Sarajevo to Europe/Belgrade. The sheet prints the zone.tab name. This is the zone name; the sheet does not print a UTC offset. Read on 18 December 2026.",
+    "asOf": "2026-12-18",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-18"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-18"
+      },
+      {
+        "sourceTitle": "IANA tzdb backward",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/backward",
+        "asOf": "2026-12-18"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Service for Foreigners' Affairs of Bosnia and Herzegovina, Entry of aliens to BiH",
+    "url": "https://sps.gov.ba/en/information-for-foreigners/entry-of-aliens-to-bih/",
+    "note": "The service's page, modified 12 April 2026, says an alien may enter with a valid travel document carrying a visa or residence permit unless the law or an international agreement provides otherwise, and that foreign nationals covered by Article 2 and Article 4 of the Decisions on visas are exempt from the visa requirement. Read on 18 December 2026. We do not restate who is exempt, which depends on your passport; check the page before travel.",
+    "asOf": "2026-12-18"
+  },
+  "bestTime": {
+    "intro": "Month by month for Sarajevo, from the table above (1991–2020, 630 m). No national tourism page was used for season notes, so each month is the station file and our month-list rule only. The rule line is our month-list test, not a recommendation: it rewards an average high of 20–30 °C and under 100 mm, and in Sarajevo May (21.4 °C) through September (22.5 °C) clear both. Every month is under 100 mm, so rain never decides it. April and October are too cool. Mostar, Banjaluka and the other files are not this table.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 4.1 °C, low −2.9 °C, 68.3 mm. The lowest average high in the table. 9.6 days of 1 mm or more and 82.2 hours of sunshine. The average low is below freezing. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "February",
+        "note": "Average high 6.6 °C, low −1.9 °C, 67.3 mm. 9.6 days of 1 mm or more and 101.6 hours of sunshine. The average low is below freezing. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "March",
+        "note": "Average high 11.5 °C, low 1.4 °C, 66.7 mm. 9.4 days of 1 mm or more and 144.8 hours of sunshine. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "April",
+        "note": "Average high 16.5 °C, low 5.1 °C, 78.1 mm. 10.8 days of 1 mm or more and 157.6 hours of sunshine. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "May",
+        "note": "Average high 21.4 °C, low 9.0 °C, 88.7 mm. 11.1 days of 1 mm or more and 193.8 hours of sunshine. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "June",
+        "note": "Average high 25.4 °C, low 12.6 °C, 87.8 mm. 10.3 days of 1 mm or more and 231.4 hours of sunshine. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "July",
+        "note": "Average high 27.8 °C, low 14.2 °C, 75.1 mm. 8.7 days of 1 mm or more and 255.7 hours of sunshine. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "August",
+        "note": "Average high 28.3 °C, low 14.3 °C, 62.9 mm. The driest month. The warmest month on average highs. 7.4 days of 1 mm or more and 239.9 hours of sunshine. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "September",
+        "note": "Average high 22.5 °C, low 10.4 °C, 89.3 mm. 8.8 days of 1 mm or more and 176.6 hours of sunshine. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "October",
+        "note": "Average high 17.3 °C, low 6.5 °C, 91.4 mm. The wettest month. 8.7 days of 1 mm or more and 155.2 hours of sunshine. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "November",
+        "note": "Average high 10.6 °C, low 2.8 °C, 84.9 mm. 8.9 days of 1 mm or more and 94.5 hours of sunshine. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "December",
+        "note": "Average high 4.3 °C, low −1.7 °C, 89.0 mm. 10.2 days of 1 mm or more and 62.1 hours of sunshine. The average low is below freezing. Fails our month-list rule on temperature (average high below 20 °C)."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, SARAJEVO (14654)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/4.4/data/0-data/Region-6-WMO-Normals-9120/BosniaAndHerzegovina/CSV/SARAJEVO_14654.csv",
+        "asOf": "2026-12-18"
+      }
+    ],
+    "asOf": "2026-12-18"
+  }
+}

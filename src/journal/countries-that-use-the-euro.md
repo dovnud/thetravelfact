@@ -4,7 +4,7 @@ slug: countries-that-use-the-euro
 kicker: "Money"
 dek: "The euro is the official currency of 21 of the EU's 27 countries, and Bulgaria is the newest member. Prague, Budapest, Kraków, Zürich, London and Reykjavík are not on the euro."
 published: "2026-11-15"
-updated: "2026-11-22"
+updated: "2026-12-18"
 photo: prague
 related:
   - /austria/
@@ -42,6 +42,9 @@ sources:
   - title: "ISO 4217 currency list, maintained by SIX (currency lines on each linked sheet)"
     url: "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml"
     asOf: "2026-11-15"
+  - title: "European Central Bank, Slovakia (since 1 January 2009)"
+    url: "https://www.ecb.europa.eu/euro/changeover/slovakia/html/index.en.html"
+    asOf: "2026-12-18"
 ---
 
 **Short answer:** the euro is the official currency of **21 of the 27 European Union countries**. Those 21 are Austria, Belgium, Bulgaria, Croatia, Cyprus, Estonia, Finland, France, Germany, Greece, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, the Netherlands, Portugal, Slovakia, Slovenia and Spain. The European Central Bank names six more places outside the EU that also use it: **Andorra, Monaco, San Marino and Vatican City** under a formal arrangement, and **Montenegro and Kosovo** without one.
@@ -61,20 +64,20 @@ The ECB's table gives the year each country adopted the euro. The euro launched 
 | Bulgaria | 2026 | – |
 | Croatia | 2023 | [Croatia](/croatia/#money), [Dubrovnik](/croatia/dubrovnik/) |
 | Cyprus | 2008 | – |
-| Estonia | 2011 | – |
+| Estonia | 2011 | [Estonia](/estonia/#money) |
 | Finland | 1999 (cash 2002) | [Finland](/finland/#money) |
 | France | 1999 (cash 2002) | [France](/france/#money), [Paris](/france/paris/), [Nice](/france/nice/), [Lyon](/france/lyon/) |
 | Germany | 1999 (cash 2002) | [Germany](/germany/#money), [Berlin](/germany/berlin/), [Munich](/germany/munich/), [Frankfurt](/germany/frankfurt/) |
 | Greece | 2001 (cash 2002) | [Greece](/greece/#money), [Athens](/greece/athens/), [Santorini](/greece/santorini/) |
 | Ireland | 1999 (cash 2002) | [Ireland](/ireland/#money), [Dublin](/ireland/dublin/) |
 | Italy | 1999 (cash 2002) | [Italy](/italy/#money), [Rome](/italy/rome/), [Florence](/italy/florence/), [Venice](/italy/venice/), [Milan](/italy/milan/), [Naples](/italy/naples/) |
-| Latvia | 2014 | – |
+| Latvia | 2014 | [Latvia](/latvia/#money) |
 | Lithuania | 2015 | – |
 | Luxembourg | 1999 (cash 2002) | – |
 | Malta | 2008 | – |
 | Netherlands | 1999 (cash 2002) | [Netherlands](/netherlands/#money), [Amsterdam](/netherlands/amsterdam/) |
 | Portugal | 1999 (cash 2002) | [Portugal](/portugal/#money), [Lisbon](/portugal/lisbon/) |
-| Slovakia | 2009 | – |
+| Slovakia | 2009 | [Slovakia](/slovakia/#money) |
 | Slovenia | 2007 | [Slovenia](/slovenia/#money) |
 | Spain | 1999 (cash 2002) | [Spain](/spain/#money), [Madrid](/spain/madrid/), [Barcelona](/spain/barcelona/), [Seville](/spain/seville/), [Mallorca](/spain/mallorca/), [Valencia](/spain/valencia/) |
 
@@ -147,4 +150,4 @@ One more trap: sharing a currency does not mean sharing a socket. Among our euro
 
 If you are still choosing when to travel, our [best time to visit Europe](/journal/best-time-to-visit-europe/) story runs the same weather rule across every European station on our sheets. The [month lists](/best-places-to-visit-in-june/) show which sheets pass in each month, worldwide.
 
-Two of the euro countries above now have sheets of their own, with climate, plugs, driving, tap water, time zone and entry links: [Estonia](/estonia/#money) and [Latvia](/latvia/#money). For every sheet's currency line in one table, see [currency by country](/currency-by-country/).
+Three of the euro countries above now have sheets of their own, with climate, plugs, driving, tap water, time zone and entry links: [Estonia](/estonia/#money), [Latvia](/latvia/#money) and [Slovakia](/slovakia/#money). The European Central Bank's Slovakia changeover page, read on 18 December 2026, says the euro became legal tender in Slovakia on 1 January 2009 and replaced the Slovak koruna. For every sheet's currency line in one table, see [currency by country](/currency-by-country/).

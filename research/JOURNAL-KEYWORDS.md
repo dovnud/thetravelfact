@@ -750,3 +750,29 @@ New list page /currency-by-country/, built from every sheet's ISO 4217 line, lin
 
 **Next story candidates:** madeira vs azores (1,000, KD 0; now both exist), best time to visit the canary islands (590), best time to visit the baltic countries (110, with Tallinn and Riga now built), warmest places in europe in october (170).
 
+## 18 December 2026
+
+DataForSEO keyword_overview (US, English), one call, 44 keywords, $0.0168 (logged in api_spend_log.csv).
+
+### Country candidates (volume, KD)
+
+bosnia currency 2,900 (KD 0), botswana currency 2,900 (KD 4), jordan currency 2,400 (KD 0), lithuania currency 2,400 (KD 9), slovakia currency 2,400 (KD 1), luxembourg currency 1,900 (KD 10), myanmar currency 1,600 (KD 0), azerbaijan currency 1,600 (KD 6), cape verde currency 1,600 (KD 1), senegal currency 1,300 (KD 8), namibia currency 1,000 (KD 8).
+
+Best time to visit: jordan 720, namibia 720, botswana 390, cape verde 390, bosnia 170, senegal 170, myanmar 110, azerbaijan 90, lithuania 90, luxembourg 70, slovakia 40. Also pulled: slovakia plug type 20.
+
+**Skipped, no NCEI 1991–2020 folder** (archive version 6.6, checked 18 December 2026): Botswana and Namibia (not in Region 1), Jordan (not in Region 2 or Region 6), Lithuania (not in Region 6; the version 4.4 path 404s as well).
+
+**Picks: Bosnia and Herzegovina and Slovakia.** Sarajevo (WMO 14654) and Bratislava Airport (WMO 11816) both have complete precipitation, rain-day, maximum, minimum, mean and sunshine rows. Demand plus a verified normal decided it. Jordan and Namibia have larger "best time" volumes and were not built because the folder is missing.
+
+**Next country candidates:** Cape Verde (Praia 08589 and Sal 08594; the CaboVerde folder is in Region 1), Luxembourg (Luxembourg 06590, plus five other files), Armenia (35 files in Region 6, including two Yerevan files; a complete max/min row was not checked on this pass).
+
+### Story pick, 18 December 2026
+
+22. **madeira vs azores** — 1,000, KD 0, informational. URL: /journal/madeira-vs-azores/.
+
+Cluster (informational): azores vs madeira 880 (KD 8), madeira or azores 480 (KD 0), azores or madeira 480 (KD 0), madeira vs azores weather 10. The cluster is about 2,850 a month.
+
+Why: both island stories now exist, so the comparison adds no new station and does not cannibalize either. [The best time to visit Madeira](/journal/best-time-to-visit-madeira/) answers when to go to Madeira. [The best time to visit the Azores](/journal/best-time-to-visit-the-azores/) answers when to go to the Azores. This one answers which of the two, from the same six IPMA fiches (Funchal 522, Porto Santo 524, Ponta Delgada 513, Angra do Heroísmo 511, Horta 506, Flores 501). Funchal passes eleven months. Ponta Delgada passes five.
+
+Rejected for this pass: best time to visit the canary islands (590, KD 2), still no Canary sheet; warmest places in europe in october (170), smaller than this cluster.
+
