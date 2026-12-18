@@ -1,10 +1,10 @@
 ---
-title: "The best time to visit Europe, by the numbers: June first, then May and September"
+title: "The best time to visit Europe, by the numbers: June first, July next"
 slug: best-time-to-visit-europe
 kicker: "Europe"
-dek: "We ran one plain weather rule across 42 European weather stations on our sheets. June wins, May and September are close behind, and the south in high summer is the trap."
+dek: "We ran one plain weather rule across 46 European weather stations on our sheets. June wins, July is next, and the south in high summer is the trap."
 published: "2026-11-15"
-updated: "2026-12-13"
+updated: "2026-12-18"
 photo: seville
 related:
   - /spain/seville/
@@ -44,6 +44,10 @@ related:
   - /cyprus/
   - /bulgaria/
   - /serbia/
+  - /estonia/
+  - /latvia/
+  - /bosnia-and-herzegovina/
+  - /slovakia/
   - /georgia/
 sources:
   - title: "TheTravelFact month lists (rule and per-month tables)"
@@ -64,9 +68,12 @@ sources:
   - title: "WMO climate normals 1991-2020, Sofia (15614) and Beograd (13274) (Bulgaria and Serbia sheets)"
     url: "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-6-WMO-Normals-9120/Serbia/CSV/Beograd_13274.csv"
     asOf: "2026-12-11"
+  - title: "WMO climate normals 1991-2020, Tallinn-Harku (26038), Riga LU (26422), Sarajevo (14654) and Bratislava Airport (11816)"
+    url: "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/4.4/data/0-data/Region-6-WMO-Normals-9120/BosniaAndHerzegovina/CSV/SARAJEVO_14654.csv"
+    asOf: "2026-12-18"
 ---
 
-**Short answer:** if the question is weather, **June** is the best month to visit Europe, with **May and September** close behind. In June, 30 of the 42 European weather stations on our sheets that can be rated pass our warm-and-dry rule. **July and August** still work in the north, but they price the south out on heat: Seville, Madrid, Florence and Athens all average highs above 32 °C. From **December to February**, not one of our European stations passes.
+**Short answer:** if the question is weather, **June** is the best month to visit Europe, and **July** is next. In June, 33 of the 46 European weather stations on our sheets that can be rated pass our warm-and-dry rule. **July and August** still work in the north, but they price the south out on heat: Seville, Madrid, Florence and Athens all average highs above 32 °C. From **December to February**, not one of our European stations passes.
 
 That is an editorial call, and here is exactly how we made it.
 
@@ -74,7 +81,7 @@ That is an editorial call, and here is exactly how we made it.
 
 Most "best time to visit Europe" advice mixes weather with crowds, prices and festivals. We have no sourced data on crowds or prices, so we left them out rather than guess. What we do have is a named weather station on every sheet, with its 1991–2020 monthly averages and a dated source.
 
-So we applied the same rule our [month lists](/best-places-to-visit-in-june/) use: a place passes in a given month when its **average daily high is between 20 °C and 30 °C** and it gets **less than 100 mm** of precipitation. Nothing else counts. Our European sheets cover 44 distinct stations. Two of them cannot be rated: [Santorini](/greece/santorini/) has no table at all, and [Dubrovnik](/croatia/dubrovnik/) prints rain only. That leaves 42. A few have a missing month in their source file, and the count says so.
+So we applied the same rule our [month lists](/best-places-to-visit-in-june/) use: a place passes in a given month when its **average daily high is between 20 °C and 30 °C** and it gets **less than 100 mm** of precipitation. Nothing else counts. Our European sheets cover 48 distinct stations. Two of them cannot be rated: [Santorini](/greece/santorini/) has no table at all, and [Dubrovnik](/croatia/dubrovnik/) prints rain only. That leaves 46. A few have a missing month in their source file, and the count says so.
 
 Most figures are WMO 1991–2020 normals distributed by NOAA NCEI. The UK sheets use Met Office averages. [Athens](/greece/athens/) uses the Hellenic National Meteorological Service's Elliniko table, which covers 1955–2010. Each sheet names its own source.
 
@@ -84,18 +91,18 @@ Stations passing the rule, by month (out of the stations with both figures for t
 
 | Month | Passing | Rated | List |
 |---|---:|---:|---|
-| January | 0 | 42 | [January](/best-places-to-visit-in-january/) |
-| February | 0 | 42 | [February](/best-places-to-visit-in-february/) |
-| March | 1 | 41 | [March](/best-places-to-visit-in-march/) |
-| April | 6 | 42 | [April](/best-places-to-visit-in-april/) |
-| May | 24 | 41 | [May](/best-places-to-visit-in-may/) |
-| June | 30 | 42 | [June](/best-places-to-visit-in-june/) |
-| July | 26 | 41 | [July](/best-places-to-visit-in-july/) |
-| August | 23 | 42 | [August](/best-places-to-visit-in-august/) |
-| September | 22 | 42 | [September](/best-places-to-visit-in-september/) |
-| October | 9 | 42 | [October](/best-places-to-visit-in-october/) |
-| November | 4 | 42 | [November](/best-places-to-visit-in-november/) |
-| December | 0 | 42 | [December](/best-places-to-visit-in-december/) |
+| January | 0 | 46 | [January](/best-places-to-visit-in-january/) |
+| February | 0 | 46 | [February](/best-places-to-visit-in-february/) |
+| March | 1 | 45 | [March](/best-places-to-visit-in-march/) |
+| April | 6 | 46 | [April](/best-places-to-visit-in-april/) |
+| May | 26 | 45 | [May](/best-places-to-visit-in-may/) |
+| June | 33 | 46 | [June](/best-places-to-visit-in-june/) |
+| July | 30 | 45 | [July](/best-places-to-visit-in-july/) |
+| August | 27 | 46 | [August](/best-places-to-visit-in-august/) |
+| September | 24 | 46 | [September](/best-places-to-visit-in-september/) |
+| October | 9 | 46 | [October](/best-places-to-visit-in-october/) |
+| November | 4 | 46 | [November](/best-places-to-visit-in-november/) |
+| December | 0 | 46 | [December](/best-places-to-visit-in-december/) |
 
 The curve is lopsided. Europe's good-weather season, by this rule, is a five-month block from May to September, peaking in June.
 
@@ -104,6 +111,8 @@ The curve is lopsided. Europe's good-weather season, by this rule, is a five-mon
 *Updated 25 November 2026.* Two more stations are in the counts: [Bucharest](/romania/) (Bucuresti Baneasa) and [Larnaka](/cyprus/) on the south coast of Cyprus. Baneasa passes in May, June and September, which takes June from 27 to 28 and September from 19 to 20. Larnaka passes in April, May, October and November, which takes April from 5 to 6, October from 8 to 9 and November from 3 to 4. Together they take May from 20 to 22. Neither passes in July or August, both on heat.
 
 *Updated 11 December 2026.* Two more stations are in the counts: [Sofia](/bulgaria/) (WMO 15614, 586 m) and [Belgrade](/serbia/) (Beograd, WMO 13274, 132 m). Both pass in exactly the same five months, May to September, so each of those months gains two: May goes from 22 to 24, June from 28 to 30, July from 24 to 26, August from 21 to 23 and September from 20 to 22. Neither passes from October to April, so those counts do not change; only the number of rated stations goes up by two. The ranking of months is the same: June first, then July, May, August and September.
+
+*Updated 18 December 2026.* Four more stations are in the counts: [Tallinn](/estonia/) (Tallinn-Harku, WMO 26038, 33 m), [Riga](/latvia/) (Riga LU, WMO 26422, 3 m), [Sarajevo](/bosnia-and-herzegovina/) (WMO 14654, 630 m) and [Bratislava](/slovakia/) (Bratislava Airport, WMO 11816, 133 m). Sarajevo and Bratislava pass in May to September. Riga passes in June, July and August. Tallinn passes in July and August only. June goes from 30 to 33, July from 26 to 30, August from 23 to 27, May from 24 to 26 and September from 22 to 24. October to April do not gain a pass. Rated stations go from 42 to 46. March, May and July stay one station short, because Venice still has no March high and Naples still has no May or July temperature. The order of the warm months changes: August (27) moves ahead of May (26). June is still first, then July, August, May and September.
 
 ## Why June wins
 
@@ -164,7 +173,19 @@ The two Balkan capitals added on 10 and 11 December 2026 are the most forgiving 
 
 Put next to [Bucharest](/romania/), which misses July and August on heat, and [Podgorica](/montenegro/), which is too hot from June to August, Sofia and Belgrade stay under the 30 °C ceiling all summer. Neither passes in April or October: Sofia's April is 16.7 °C and Belgrade's 18.8 °C.
 
-*Updated 13 December 2026.* The [Georgia](/georgia/) sheet, added on 12 December, uses Tbilisi (WMO 37445, 432 m). Georgia is in the Caucasus, on the edge of Europe, so Tbilisi is not added to the 42-station counts above, just as it was left out of our warmest-in-Europe rankings. It is covered on its own below.
+## Tallinn, Riga, Sarajevo and Bratislava
+
+Four stations added on 17 and 18 December 2026 pull in two directions.
+
+[Tallinn](/estonia/) is the cool end. Tallinn-Harku, at 33 m, passes only in July (22.2 °C, 82.0 mm) and August (21.0 °C, 84.9 mm). June is 19.2 °C, 0.8 of a degree under the floor. The February high is −1.0 °C, the lowest average high in that table, and the average low is below freezing from November to March.
+
+[Riga](/latvia/) is a step warmer. Riga LU, at 3 m, passes in June (21.3 °C, 65.0 mm), July (23.8 °C, 79.5 mm) and August (22.7 °C, 77.9 mm). May is 17.8 °C and September is 17.3 °C, so the window is the same three months as Stockholm, not the five months of the inland Balkans. The January high is −0.1 °C.
+
+[Sarajevo](/bosnia-and-herzegovina/) and [Bratislava](/slovakia/) pass in the same five months as Sofia and Belgrade, May to September, and neither month fails on rain. Sarajevo, at 630 m, peaks at 28.3 °C in August, which is also its driest month, at 62.9 mm. Its wettest month is October, at 91.4 mm, but the October high is only 17.3 °C. Bratislava Airport, at 133 m, peaks at 28.0 °C in July, and July is also its wettest month, at 61.8 mm, still under the 100 mm line. Its driest month is February, at 32.9 mm. April is 17.5 °C, too cool to pass. Both January highs are just above freezing: 4.1 °C in Sarajevo and 3.1 °C at Bratislava Airport, and both have average lows below freezing in December, January and February.
+
+Put next to Tallinn, the inland pair is a different trip. Tallinn has two passing months. Sarajevo and Bratislava have five, and both stay under 30 °C in July and August, unlike Bucharest and Podgorica.
+
+*Updated 13 December 2026.* The [Georgia](/georgia/) sheet, added on 12 December, uses Tbilisi (WMO 37445, 432 m). Georgia is in the Caucasus, on the edge of Europe, so Tbilisi is not added to the 46-station counts above, just as it was left out of our warmest-in-Europe rankings. It is covered on its own below.
 
 ## Just outside the count: Tbilisi
 
@@ -201,7 +222,7 @@ The one early-spring exception is Seville, the only European station that passes
 
 ## Before you go
 
-Most of the countries in this story use the euro, but not all of them. Czechia, Hungary, Poland, Switzerland, Iceland, Norway, Sweden and the United Kingdom keep their own currencies; Finland, Belgium, Slovenia, Montenegro, Cyprus and Bulgaria (since 1 January 2026) use the euro, Romania uses the leu (RON), and Serbia the dinar (RSD). Our story [on which countries use the euro](/journal/countries-that-use-the-euro/) lists them. Plugs differ too. The [UK](/united-kingdom/#plugs), [Ireland](/ireland/#plugs) and [Cyprus](/cyprus/#plugs) use Type G (Cyprus at 240 V), [Switzerland](/switzerland/#plugs) lists Type C and J, and [Italy](/italy/#plugs) lists C, F and L.
+Most of the countries in this story use the euro, but not all of them. Czechia, Hungary, Poland, Switzerland, Iceland, Norway, Sweden and the United Kingdom keep their own currencies; Finland, Belgium, Slovenia, Montenegro, Cyprus and Bulgaria (since 1 January 2026) use the euro, Romania uses the leu (RON), and Serbia the dinar (RSD). [Estonia](/estonia/), [Latvia](/latvia/) and [Slovakia](/slovakia/) use the euro too. [Bosnia and Herzegovina](/bosnia-and-herzegovina/) uses the convertible mark (BAM). Our story [on which countries use the euro](/journal/countries-that-use-the-euro/) lists them. Plugs differ too. The [UK](/united-kingdom/#plugs), [Ireland](/ireland/#plugs) and [Cyprus](/cyprus/#plugs) use Type G (Cyprus at 240 V), [Switzerland](/switzerland/#plugs) lists Type C and J, and [Italy](/italy/#plugs) lists C, F and L.
 
 ## What this does not cover
 

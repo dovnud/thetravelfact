@@ -1248,4 +1248,20 @@ export const photos: Record<string, PhotoCredit> = {
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
     page: "https://commons.wikimedia.org/wiki/File:2016_Vista_da_costa_desde_a_Ponta_do_Rosto_ate_a_Ponta_do_Castelo._Ponta_de_S%C3%A3o_Louren%C3%A7o._Madeira._Portugal-4.jpg",
   },
+  "bosnia-and-herzegovina": {
+    src: "/photos/bosnia-and-herzegovina.jpg",
+    alt: "Sarajevo City Hall at night, its striped stone facade and rows of arched windows lit against a black sky, with a yellow tram in front and the dark river below a stone embankment",
+    artist: "Fil.Al",
+    license: "CC BY 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/4.0",
+    page: "https://commons.wikimedia.org/wiki/File:Sarajevo_City_Hall_(55665725197).jpg",
+  },
+  "slovakia": {
+    src: "/photos/slovakia.jpg",
+    alt: "Bratislava's old town under a cloudy sky, with ornate pale facades and red-tiled roofs in front, a green church spire beyond them, and the castle's red roofs on the hill to the right",
+    artist: "David Watterson",
+    license: "CC BY 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0",
+    page: "https://commons.wikimedia.org/wiki/File:Bratislava_old_town.jpg",
+  },
 };

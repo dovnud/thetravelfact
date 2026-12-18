@@ -20,6 +20,7 @@ related:
   - /countries-that-drive-on-the-right/
   - /plug-types-by-country/
   - /journal/best-time-to-visit-the-azores/
+  - /journal/madeira-vs-azores/
   - /journal/best-time-to-visit-europe/
 sources:
   - title: "IPMA, Normal climatológica 1991-2020, Funchal (station 522)"
@@ -101,7 +102,7 @@ There is a catch in the rain figures. Porto Santo has *more* days with 1 mm or m
 
 ## Madeira against the Azores
 
-Many people weigh Madeira against the Azores, and the two sets of official numbers differ in a plain way. In [our Azores story](/journal/best-time-to-visit-the-azores/), Ponta Delgada passes five months, May to September; Funchal passes eleven. In July, Ponta Delgada has an average high of 24.7 °C and 26.0 mm, against Funchal's 25.4 °C and 1.7 mm. In January the gap is wider: Ponta Delgada has 17.5 °C and 102.1 mm, Funchal 20.0 °C and 67.1 mm. Ponta Delgada's annual rain is 987.5 mm, against Funchal's 574.3 mm. On these tables Madeira is warmer in winter and drier all year. Our numbers do not rank the islands on scenery, walking, whales or cost.
+Many people weigh Madeira against the Azores, and the two sets of official numbers differ in a plain way. In [our Azores story](/journal/best-time-to-visit-the-azores/), Ponta Delgada passes five months, May to September; Funchal passes eleven. In July, Ponta Delgada has an average high of 24.7 °C and 26.0 mm, against Funchal's 25.4 °C and 1.7 mm. In January the gap is wider: Ponta Delgada has 17.5 °C and 102.1 mm, Funchal 20.0 °C and 67.1 mm. Ponta Delgada's annual rain is 987.5 mm, against Funchal's 574.3 mm. On these tables Madeira is warmer in winter and drier all year. The month-by-month comparison of all six stations is [Madeira or the Azores](/journal/madeira-vs-azores/). Our numbers do not rank the islands on scenery, walking, whales or cost.
 
 ## Before you go
 

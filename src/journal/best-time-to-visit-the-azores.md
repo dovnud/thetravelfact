@@ -19,6 +19,7 @@ related:
   - /countries-that-drive-on-the-right/
   - /plug-types-by-country/
   - /journal/best-time-to-visit-europe/
+  - /journal/madeira-vs-azores/
   - /journal/best-time-to-visit-the-mediterranean/
 sources:
   - title: "IPMA, Normal climatológica 1991-2020, Ponta Delgada / Observatório Afonso Chaves (station 513)"
@@ -113,4 +114,4 @@ One thing is not Lisbon's: the clock. IANA's zone.tab, read on 16 December 2026,
 
 ## What this does not cover
 
-Four stations are not nine islands. We have no table for Santa Maria, Graciosa, São Jorge, Pico or Corvo, and a station at 28 to 90 m is a coastal reading: the high ground of the larger islands is not in it. We do not rank months on whale watching, hiking, flowers, sea temperature, ferry timetables, prices or crowds, because we have no sourced data on them, and those are often what decides the month. A monthly normal does not predict a storm, a fog day or a delayed flight. For a Mediterranean comparison see [the best time to visit the Mediterranean](/journal/best-time-to-visit-the-mediterranean/), and for the continent as a whole [the best time to visit Europe](/journal/best-time-to-visit-europe/). Every figure above comes from the four IPMA fiches linked in the sources, and the Lisbon figures from the Lisbon sheet.
+Four stations are not nine islands. We have no table for Santa Maria, Graciosa, São Jorge, Pico or Corvo, and a station at 28 to 90 m is a coastal reading: the high ground of the larger islands is not in it. We do not rank months on whale watching, hiking, flowers, sea temperature, ferry timetables, prices or crowds, because we have no sourced data on them, and those are often what decides the month. A monthly normal does not predict a storm, a fog day or a delayed flight. For a Mediterranean comparison see [the best time to visit the Mediterranean](/journal/best-time-to-visit-the-mediterranean/), for the continent as a whole [the best time to visit Europe](/journal/best-time-to-visit-europe/), and for Madeira set beside these four stations [Madeira or the Azores](/journal/madeira-vs-azores/). Every figure above comes from the four IPMA fiches linked in the sources, and the Lisbon figures from the Lisbon sheet.

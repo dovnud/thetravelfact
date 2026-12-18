@@ -1,0 +1,286 @@
+{
+  "order": 155,
+  "id": "slovakia",
+  "kind": "country",
+  "name": "Slovakia",
+  "countrySlug": "slovakia",
+  "countryName": "Slovakia",
+  "path": "/slovakia/",
+  "dek": "Bratislava Airport, WMO 11816, at 133 m. July highs of 28.0 °C, January lows of −2.8 °C, 61.8 mm of rain in July against 32.9 mm in February, right-hand traffic, and the euro.",
+  "paragraphs": [
+    "The reference station is Bratislava Airport, WMO 11816, height 133 m, at 48|10|13|N, 17|12|27|E, as the file prints it. NOAA NCEI's 1991–2020 collection has 23 Slovakia files, including Bratislava-Koliba, Kosice Airport, Poprad, Hurbanovo, Chopok and Lomnický štít. None was averaged with Bratislava Airport. So this table is the airport beside the capital, not Chopok or Kosice. The file prints no number-of-years row. The values are printed as the file gives them.",
+    "The highest average high is 28.0 °C, in July, and the lowest is 3.1 °C, in January. The average low is below freezing in December, January and February, from −1.5 °C in December to −2.8 °C in January. The wettest month is July, at 61.8 mm, and the driest is February, at 32.9 mm; the annual total is 574.3 mm, over 85.9 days of 1 mm or more. Sunshine runs from 51.9 hours in December to 286.5 in July, 2,074.9 a year. Under our month-list rule five months pass, May to September. Every month is under 100 mm, so the months turn on temperature. April, at 17.5 °C, and October, at 15.6 °C, are too cool. Slovakia.travel's tipping and tap-water lines are on the sheet below."
+  ],
+  "season": [],
+  "climate": {
+    "caption": "Reference station: Bratislava Airport, WMO 11816, at 133 m. Bratislava-Koliba, Kosice Airport and 20 other Slovakia files in the NOAA NCEI 1991–2020 collection were not averaged with it.",
+    "stationName": "Bratislava Airport",
+    "stationId": "WMO 11816",
+    "period": "1991-2020",
+    "elevation": "133 m",
+    "latitude": "48|10|13|N",
+    "longitude": "17|12|27|E",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "3.1",
+        "low": "-2.8",
+        "rain": "37.4",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "5.8",
+        "low": "-1.7",
+        "rain": "32.9",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "11.1",
+        "low": "1.7",
+        "rain": "36.8",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "17.5",
+        "low": "5.7",
+        "rain": "35.9",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "21.7",
+        "low": "10.6",
+        "rain": "58.6",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "25.6",
+        "low": "14.2",
+        "rain": "59.2",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "28.0",
+        "low": "16.2",
+        "rain": "61.8",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "27.9",
+        "low": "15.9",
+        "rain": "60.5",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "21.9",
+        "low": "11.2",
+        "rain": "58.6",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "15.6",
+        "low": "6.3",
+        "rain": "43.6",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "9.3",
+        "low": "2.6",
+        "rain": "46.2",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "3.7",
+        "low": "-1.5",
+        "rain": "42.7",
+        "precip": null
+      }
+    ],
+    "note": "World Meteorological Organization 1991–2020 climatological standard normals, distributed by NOAA NCEI. Monthly values are copied as printed, with leading spaces removed; a value printed with no leading zero, such as -.3, is shown as -0.3. Whole-number values such as 15 are shown as 15.0. This file prints no number-of-years row.",
+    "sourceTitle": "WMO climate normals 1991-2020, BRATISLAVA_AIRPORT (11816)",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/4.4/data/0-data/Region-6-WMO-Normals-9120/Slovakia/CSV/BRATISLAVA_AIRPORT_11816.csv",
+    "asOf": "2026-12-18"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Type C and E, 230 V, 50 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026, shows Slovakia at 230 V and 50 Hz with plug types C and E. Slovakia.travel's practical-information page, read on 18 December 2026, says 230 V/50 Hz, standard European sockets with a safety pin. It does not name a plug letter. The two agree on voltage and frequency. We do not read the safety pin as a type letter.",
+    "asOf": "2026-12-18",
+    "sources": [
+      {
+        "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+        "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs",
+        "asOf": "2026-12-18"
+      },
+      {
+        "sourceTitle": "Slovakia.travel, Practical information",
+        "sourceUrl": "https://slovakia.travel/en/about-slovakia/practical-information",
+        "asOf": "2026-12-18"
+      }
+    ]
+  },
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "Section 9(1) of Act No. 8/2009 on road traffic, in the Slov-Lex time version effective from 1 December 2026 to 31 December 2026, says the driver must drive on the right, at the right edge of the roadway or the lane, except when passing or overtaking. Slov-Lex says the text on that page is informative and that the legally binding text is the PDF version of the act. CDC's traveler page for Slovakia has no sentence on the side of the road. Read on 18 December 2026.",
+    "asOf": "2026-12-18",
+    "sourceTitle": "Slov-Lex, Act No. 8/2009 on road traffic, section 9 (version effective 1 December 2026)",
+    "sourceUrl": "https://static.slov-lex.sk/static/SK/ZZ/2009/8/20261201.print.html"
+  },
+  "tipping": {
+    "label": "Tipping",
+    "value": "Not mandatory; usually rounding up, about 5–10%",
+    "detail": "Slovakia.travel, the national tourism site, says on its practical-information page that in restaurants and bars it is customary to tip waiters by rounding up the total, usually around 5–10% of the bill, that this is not mandatory, and that the amount should reflect the guest's satisfaction with the service. Read on 18 December 2026.",
+    "asOf": "2026-12-18",
+    "sources": [
+      {
+        "sourceTitle": "Slovakia.travel, Practical information",
+        "sourceUrl": "https://slovakia.travel/en/about-slovakia/practical-information",
+        "asOf": "2026-12-18"
+      }
+    ]
+  },
+  "water": {
+    "label": "Tap water",
+    "value": "Slovakia.travel: potable, except where a notice warns of contamination",
+    "detail": "Slovakia.travel's practical-information page says tap water is potable except in exceptional cases when a notice warns of possible contamination. CDC's traveler page, last reviewed August 25, 2026, does not say whether tap water is safe or unsafe. It says food and water standards around the world vary based on the destination, that standards may also differ within a country, and that risk may change depending on activity type. The two are quoted separately and not merged.",
+    "asOf": "2026-12-18",
+    "sources": [
+      {
+        "sourceTitle": "Slovakia.travel, Practical information",
+        "sourceUrl": "https://slovakia.travel/en/about-slovakia/practical-information",
+        "asOf": "2026-12-18"
+      },
+      {
+        "sourceTitle": "CDC Travelers' Health, Slovakia",
+        "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/slovakia",
+        "asOf": "2026-12-18"
+      }
+    ]
+  },
+  "currency": {
+    "label": "Currency",
+    "value": "Euro (EUR)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives Slovakia the currency name Euro and the code EUR, with 2 decimal places as printed in the list. The European Central Bank's Slovakia changeover page says that on 1 January 2009 the euro became legal tender in Slovakia and replaced the Slovak koruna.",
+    "asOf": "2026-12-18",
+    "sources": [
+      {
+        "sourceTitle": "ISO 4217 currency list (SIX)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2026-12-18"
+      },
+      {
+        "sourceTitle": "European Central Bank, Slovakia (since 1 January 2009)",
+        "sourceUrl": "https://www.ecb.europa.eu/euro/changeover/slovakia/html/index.en.html",
+        "asOf": "2026-12-18"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "Europe/Bratislava",
+    "detail": "IANA's zone.tab gives Slovakia one row, Europe/Bratislava, with no comment on it. zone1970.tab puts Slovakia on the Europe/Prague row it shares with Czechia, and the backward file links Europe/Bratislava to Europe/Prague. The sheet prints the zone.tab name. This is the zone name; the sheet does not print a UTC offset. Read on 18 December 2026.",
+    "asOf": "2026-12-18",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-18"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-18"
+      },
+      {
+        "sourceTitle": "IANA tzdb backward",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/backward",
+        "asOf": "2026-12-18"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Embassy of the Slovak Republic in Washington, Schengen visa",
+    "url": "https://mzv.sk/en/web/washington-en/services/schengen-visa",
+    "note": "The embassy's page on the Ministry of Foreign and European Affairs site describes short stays in the Schengen area and says a visa does not by itself entitle the holder to enter. Read on 18 December 2026. We do not restate a visa rule or length of stay, which depend on your passport; check the Slovak mission that serves you before travel.",
+    "asOf": "2026-12-18"
+  },
+  "bestTime": {
+    "intro": "Month by month for Bratislava Airport, from the table above (1991–2020, 133 m). Slovakia.travel names a main tourist season from May to September and recommends cities in May, June, September or October, but it gives no station figures, so each month below is the station file and our month-list rule only. The rule line is our month-list test, not a recommendation: it rewards an average high of 20–30 °C and under 100 mm, and at Bratislava Airport May (21.7 °C) through September (21.9 °C) clear both. Every month is under 100 mm, so rain never decides it. April and October are too cool. Chopok, Kosice and the other Slovakia files are not this table.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 3.1 °C, low −2.8 °C, 37.4 mm. The lowest average high in the table. 7.5 days of 1 mm or more and 65.5 hours of sunshine. The average low is below freezing. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "February",
+        "note": "Average high 5.8 °C, low −1.7 °C, 32.9 mm. The driest month. 6.5 days of 1 mm or more and 99.3 hours of sunshine. The average low is below freezing. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "March",
+        "note": "Average high 11.1 °C, low 1.7 °C, 36.8 mm. 7.0 days of 1 mm or more and 153.7 hours of sunshine. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "April",
+        "note": "Average high 17.5 °C, low 5.7 °C, 35.9 mm. 5.6 days of 1 mm or more and 218.6 hours of sunshine. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "May",
+        "note": "Average high 21.7 °C, low 10.6 °C, 58.6 mm. 8.1 days of 1 mm or more and 258.1 hours of sunshine. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "June",
+        "note": "Average high 25.6 °C, low 14.2 °C, 59.2 mm. 7.7 days of 1 mm or more and 269.4 hours of sunshine. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "July",
+        "note": "Average high 28.0 °C, low 16.2 °C, 61.8 mm. The wettest month. The warmest month on average highs. 7.9 days of 1 mm or more and 286.5 hours of sunshine. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "August",
+        "note": "Average high 27.9 °C, low 15.9 °C, 60.5 mm. 7.0 days of 1 mm or more and 273.3 hours of sunshine. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "September",
+        "note": "Average high 21.9 °C, low 11.2 °C, 58.6 mm. 6.5 days of 1 mm or more and 194.5 hours of sunshine. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "October",
+        "note": "Average high 15.6 °C, low 6.3 °C, 43.6 mm. 6.4 days of 1 mm or more and 134.6 hours of sunshine. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "November",
+        "note": "Average high 9.3 °C, low 2.6 °C, 46.2 mm. 7.7 days of 1 mm or more and 69.5 hours of sunshine. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "December",
+        "note": "Average high 3.7 °C, low −1.5 °C, 42.7 mm. 8.0 days of 1 mm or more and 51.9 hours of sunshine. The average low is below freezing. Fails our month-list rule on temperature (average high below 20 °C)."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, BRATISLAVA_AIRPORT (11816)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/4.4/data/0-data/Region-6-WMO-Normals-9120/Slovakia/CSV/BRATISLAVA_AIRPORT_11816.csv",
+        "asOf": "2026-12-18"
+      },
+      {
+        "sourceTitle": "Slovakia.travel, Practical information",
+        "sourceUrl": "https://slovakia.travel/en/about-slovakia/practical-information",
+        "asOf": "2026-12-18"
+      }
+    ],
+    "asOf": "2026-12-18"
+  }
+}
