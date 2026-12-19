@@ -8,7 +8,7 @@
   "path": "/belize/",
   "dek": "Philip Goldson Airport, WMO 78583. Near Belize City, not Belmopan.",
   "paragraphs": [
-    "The reference station is Philip Goldson Airport, WMO 78583, height 5 m, the international airport near Belize City. Belmopan, the capital, has its own file in the same collection and was not averaged in; the interior and the south are not this table. No official driving-side or tipping page was opened on this pass, so those lines are missing.",
+    "The reference station is Philip Goldson Airport, WMO 78583, height 5 m, the international airport near Belize City. Belmopan, the capital, has its own file in the same collection and was not averaged in; the interior and the south are not this table. Belmopan City Council's written-test sheet says all driving should be done on the right-hand side. No official tipping page was opened on this pass, so that line is missing.",
     "The highest average high in the table is 31.9 °C, in May. The lowest average low is 20.6 °C, in January. The wettest month by the precipitation column is October, at 305.5 mm, and the driest is March, at 41.0 mm."
   ],
   "climate": {
@@ -123,7 +123,14 @@
     "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
     "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs"
   },
-  "driving": null,
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "Belmopan City Council's Information for Written Test sheet says that according to the Motor Vehicle and Road Traffic Ordinance all driving should be done on the right-hand side of the road, and that the KEEP RIGHT sign means keep to the right side of the road. The Motor Vehicles and Road Traffic Act, Chapter 230, Revised Edition 2020, on the Attorney General's Ministry site, was opened and does not itself state the side of the road. The subsidiary regulations were not opened. CDC's traveler page for Belize has no sentence on the side of the road. Read on 19 December 2026.",
+    "asOf": "2026-12-19",
+    "sourceTitle": "Belmopan City Council, Information for Written Test",
+    "sourceUrl": "https://belmopancitycouncil.org/welcome/wp-content/uploads/2022/05/INFORMATION-FOR-WRITTEN-TEST.pdf"
+  },
   "tipping": null,
   "water": {
     "label": "Tap water",

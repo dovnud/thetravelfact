@@ -8,7 +8,7 @@
   "path": "/morocco/",
   "dek": "Rabat-Salé, WMO 60135. The capital, on the Atlantic coast.",
   "paragraphs": [
-    "The reference station is Rabat-Salé, WMO 60135, height 75 m, on the Atlantic. Inland cities such as Marrakech are hotter in summer; Marrakech has its own sheet. No official driving-side or tipping source for Morocco was found on this pass, so those lines are missing.",
+    "The reference station is Rabat-Salé, WMO 60135, height 75 m, on the Atlantic. Inland cities such as Marrakech are hotter in summer; Marrakech has its own sheet. Visit Morocco says cars drive on the right. No official tipping source for Morocco was found on this pass, so that line is missing.",
     "The highest average high in the table is 27.8 °C, in August. The lowest average low is 7.2 °C, in January. The wettest month by the precipitation column is November, at 94.3 mm, and the driest is July, at 0.4 mm."
   ],
   "climate": {
@@ -120,7 +120,14 @@
     "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
     "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs"
   },
-  "driving": null,
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "Visit Morocco, the Moroccan National Tourism Office site, says on its transport page that cars drive on the right and most vehicles have manual transmissions. The Code de la route itself was not opened in a readable official copy on this pass. CDC's traveler page for Morocco has no sentence on the side of the road. Read on 19 December 2026.",
+    "asOf": "2026-12-19",
+    "sourceTitle": "Visit Morocco, Transport",
+    "sourceUrl": "https://www.visitmorocco.com/en/transport"
+  },
   "tipping": null,
   "water": {
     "label": "Tap water",

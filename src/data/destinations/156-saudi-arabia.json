@@ -1,0 +1,276 @@
+{
+  "order": 156,
+  "id": "saudi-arabia",
+  "kind": "country",
+  "name": "Saudi Arabia",
+  "countrySlug": "saudi-arabia",
+  "countryName": "Saudi Arabia",
+  "path": "/saudi-arabia/",
+  "dek": "Riyadh New, WMO 40437, at 614 m. July highs of 43.9 °C, January lows of 7.6 °C, 23.7 mm of rain in April against 0.0 mm from June to September, right-hand traffic, and the Saudi riyal.",
+  "paragraphs": [
+    "The reference station is Riyadh New, WMO 40437, height 614 m, at 24|55|31|N, 46|43|19|E, as the file prints it. NOAA NCEI's 1991–2020 collection has 31 Saudi Arabia files, including Jeddah KAIA, Makkah, Abha, Madinah, Dhahran and Riyadh Old. None was averaged with Riyadh New. So this table is the capital at 614 m, not the Red Sea coast or the Asir highlands. Every month of temperature, precipitation and rain days is built from 30 years, as the file's number-of-years rows print. The sunshine row is present and blank for every month, so this sheet prints no sunshine hours.",
+    "The highest average high is 43.9 °C, in July, and the lowest is 20.7 °C, in January. The lowest average low is 7.6 °C, in January. The wettest month is April, at 23.7 mm, and June, July, August and September are each 0.0 mm; the annual total is 107.6 mm, over 14.9 days of 1 mm or more. Under our month-list rule five months pass: January, February, March, November and December. April through October fail because the average high is above 30 °C. Every month is under 100 mm, so rain never decides it. Jeddah, Makkah, Abha and the other files are not this table."
+  ],
+  "season": [],
+  "climate": {
+    "caption": "Reference station: Riyadh New, WMO 40437, at 614 m. Jeddah KAIA, Makkah, Abha and 27 other Saudi Arabia files in the NOAA NCEI 1991–2020 collection were not averaged with it. The sunshine row is blank.",
+    "stationName": "Riyadh New",
+    "stationId": "WMO 40437",
+    "period": "1991-2020",
+    "elevation": "614 m",
+    "latitude": "24|55|31|N",
+    "longitude": "46|43|19|E",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "20.7",
+        "low": "7.6",
+        "rain": "14.8",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "23.7",
+        "low": "9.9",
+        "rain": "8.3",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "28.0",
+        "low": "13.8",
+        "rain": "19.9",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "33.6",
+        "low": "19.1",
+        "rain": "23.7",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "39.5",
+        "low": "24.1",
+        "rain": "5.7",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "42.8",
+        "low": "26.1",
+        "rain": "0.0",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "43.9",
+        "low": "27.3",
+        "rain": "0.0",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "43.8",
+        "low": "27.0",
+        "rain": "0.0",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "40.9",
+        "low": "23.7",
+        "rain": "0.0",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "35.5",
+        "low": "18.9",
+        "rain": "1.5",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "27.4",
+        "low": "13.6",
+        "rain": "20.1",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "22.3",
+        "low": "9.1",
+        "rain": "13.5",
+        "precip": null
+      }
+    ],
+    "note": "World Meteorological Organization 1991–2020 climatological standard normals, distributed by NOAA NCEI. Monthly values are copied as printed, with leading spaces removed; a value printed with no leading zero, such as -.3, is shown as -0.3. Whole-number values such as 15 are shown as 15.0. The sunshine row is blank in this file.",
+    "sourceTitle": "WMO climate normals 1991-2020, Riyadh New (40437)",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-2-WMO-Normals-9120/SaudiArabia/CSV/RiyadhNew_40437.csv",
+    "asOf": "2026-12-19"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Type G, 220 V and 230 V, 60 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026, shows Saudi Arabia at 220 V and 230 V, 60 Hz, with plug type G. It does not say which voltage a given building uses. A SASO plugs-and-sockets page and a SASO 2203 PDF were requested on 19 December 2026 and returned 404, so no Saudi standards line is printed beside the IEC row. Read on 19 December 2026.",
+    "asOf": "2026-12-19",
+    "sources": [
+      {
+        "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+        "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs",
+        "asOf": "2026-12-19"
+      }
+    ]
+  },
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "Article 53 of the Traffic Law, Royal Decree No. M/85 of 7 November 2007, in the English translation on the Bureau of Experts site, says driving shall be on the right side of the road. The Arabic text on the same Bureau of Experts site says the direction of travel on roads is the right side. CDC's traveler page for Saudi Arabia has no sentence on the side of the road. Read on 19 December 2026.",
+    "asOf": "2026-12-19",
+    "sourceTitle": "Bureau of Experts, Traffic Law (English translation PDF)",
+    "sourceUrl": "https://laws.boe.gov.sa/Files/Download/?attId=5b9ce681-fcdf-4ff4-96a3-adbb0125294d"
+  },
+  "tipping": {
+    "label": "Tipping",
+    "value": "Accepted, not mandatory if the service is already paid for",
+    "detail": "Visit Saudi, the Saudi Tourism Authority site, says on its women-travellers page, updated 29 September 2024, that tipping in Saudi culture is accepted but not mandatory if the services provided are already paid for. The page gives no percentage. Read on 19 December 2026.",
+    "asOf": "2026-12-19",
+    "sources": [
+      {
+        "sourceTitle": "Visit Saudi, Women traveling to Saudi Arabia",
+        "sourceUrl": "https://www.visitsaudi.com/en/stories/solo-woman-traveller-in-saudi",
+        "asOf": "2026-12-19"
+      }
+    ]
+  },
+  "water": {
+    "label": "Tap water",
+    "value": "CDC does not say",
+    "detail": "CDC's traveler page for Saudi Arabia, last reviewed August 25, 2026, does not say whether tap water is safe or unsafe. It says food and water standards around the world vary based on the destination, that standards may also differ within a country, and that risk may change depending on activity type. No Saudi government or tourism-board page stating whether tap water is safe to drink was opened on this pass.",
+    "asOf": "2026-12-19",
+    "sources": [
+      {
+        "sourceTitle": "CDC Travelers' Health, Saudi Arabia",
+        "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/saudi-arabia",
+        "asOf": "2026-12-19"
+      }
+    ]
+  },
+  "currency": {
+    "label": "Currency",
+    "value": "Saudi Riyal (SAR)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives Saudi Arabia the currency name Saudi Riyal and the code SAR, with 2 decimal places as printed in the list. Visit Saudi's travel guide, updated 1 July 2025, says Saudi's currency is the Saudi riyal and that there are 100 halalas per riyal.",
+    "asOf": "2026-12-19",
+    "sources": [
+      {
+        "sourceTitle": "ISO 4217 currency list (SIX)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2026-12-19"
+      },
+      {
+        "sourceTitle": "Visit Saudi, Travel guide",
+        "sourceUrl": "https://www.visitsaudi.com/en/plan-your-trip/travel-guide",
+        "asOf": "2026-12-19"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "Asia/Riyadh",
+    "detail": "IANA's zone.tab gives Saudi Arabia one row, Asia/Riyadh, with no comment on it. zone1970.tab puts Saudi Arabia on the Asia/Riyadh row it shares with Antarctica/Syowa, Kuwait and Yemen, commented Syowa. The backward file links Asia/Aden and Asia/Kuwait to Asia/Riyadh. The sheet prints the zone.tab name. This is the zone name; the sheet does not print a UTC offset. Read on 19 December 2026.",
+    "asOf": "2026-12-19",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-19"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-19"
+      },
+      {
+        "sourceTitle": "IANA tzdb backward",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/backward",
+        "asOf": "2026-12-19"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "KSA Visa, Ministry of Foreign Affairs",
+    "url": "https://ksavisa.sa/en",
+    "note": "The KSA Visa portal is the Ministry of Foreign Affairs visa platform. The page returned HTTP 200 to our fetcher on 19 December 2026. We do not restate who needs a visa, which depends on your passport; check the portal before travel.",
+    "asOf": "2026-12-19"
+  },
+  "bestTime": {
+    "intro": "Month by month for Riyadh New, from the table above (1991–2020, 614 m). Visit Saudi's travel guide describes summer, winter, spring and autumn in general words and gives no station figures, so each month below is the station file and our month-list rule only. The rule line is our month-list test, not a recommendation: it rewards an average high of 20–30 °C and under 100 mm. At Riyadh New, January (20.7 °C), February (23.7 °C), March (28.0 °C), November (27.4 °C) and December (22.3 °C) clear both. April through October fail because the average high is above 30 °C. Every month is under 100 mm, so rain never decides it. Jeddah, Makkah, Abha and the other Saudi files are not this table.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 20.7 °C, low 7.6 °C, 14.8 mm. The lowest average high and the lowest average low in the table. 1.7 days of 1 mm or more. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "February",
+        "note": "Average high 23.7 °C, low 9.9 °C, 8.3 mm. 1.5 days of 1 mm or more. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "March",
+        "note": "Average high 28.0 °C, low 13.8 °C, 19.9 mm. 2.6 days of 1 mm or more. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "April",
+        "note": "Average high 33.6 °C, low 19.1 °C, 23.7 mm. The wettest month. 3.7 days of 1 mm or more. Fails our month-list rule on temperature (average high above 30 °C)."
+      },
+      {
+        "month": "May",
+        "note": "Average high 39.5 °C, low 24.1 °C, 5.7 mm. 0.9 days of 1 mm or more. Fails our month-list rule on temperature (average high above 30 °C)."
+      },
+      {
+        "month": "June",
+        "note": "Average high 42.8 °C, low 26.1 °C, 0.0 mm. Tied for the driest month. 0.0 days of 1 mm or more. Fails our month-list rule on temperature (average high above 30 °C)."
+      },
+      {
+        "month": "July",
+        "note": "Average high 43.9 °C, low 27.3 °C, 0.0 mm. The warmest month on average highs. Tied for the driest month. 0.0 days of 1 mm or more. Fails our month-list rule on temperature (average high above 30 °C)."
+      },
+      {
+        "month": "August",
+        "note": "Average high 43.8 °C, low 27.0 °C, 0.0 mm. Tied for the driest month. 0.0 days of 1 mm or more. Fails our month-list rule on temperature (average high above 30 °C)."
+      },
+      {
+        "month": "September",
+        "note": "Average high 40.9 °C, low 23.7 °C, 0.0 mm. Tied for the driest month. 0.0 days of 1 mm or more. Fails our month-list rule on temperature (average high above 30 °C)."
+      },
+      {
+        "month": "October",
+        "note": "Average high 35.5 °C, low 18.9 °C, 1.5 mm. 0.4 days of 1 mm or more. Fails our month-list rule on temperature (average high above 30 °C)."
+      },
+      {
+        "month": "November",
+        "note": "Average high 27.4 °C, low 13.6 °C, 20.1 mm. 2.5 days of 1 mm or more. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "December",
+        "note": "Average high 22.3 °C, low 9.1 °C, 13.5 mm. 1.7 days of 1 mm or more. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Riyadh New (40437)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-2-WMO-Normals-9120/SaudiArabia/CSV/RiyadhNew_40437.csv",
+        "asOf": "2026-12-19"
+      },
+      {
+        "sourceTitle": "Visit Saudi, Travel guide",
+        "sourceUrl": "https://www.visitsaudi.com/en/plan-your-trip/travel-guide",
+        "asOf": "2026-12-19"
+      }
+    ],
+    "asOf": "2026-12-19"
+  }
+}

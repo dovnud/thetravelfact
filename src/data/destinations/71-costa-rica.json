@@ -8,7 +8,7 @@
   "path": "/costa-rica/",
   "dek": "Juan Santamaría International Airport, WMO 78762, in the Central Valley.",
   "paragraphs": [
-    "The reference station is Juan Santamaría International Airport, WMO 78762, height 913 m. The Costa Rican submission also has Tobías Bolaños, Daniel Oduber (Liberia), and Puerto Limón; none were averaged in. The precipitation row counts 29 years. The highs were checked against the Instituto Meteorológico Nacional's own airport climatology and agree within about half a degree. No official driving-side source for Costa Rica was found on this pass.",
+    "The reference station is Juan Santamaría International Airport, WMO 78762, height 913 m. The Costa Rican submission also has Tobías Bolaños, Daniel Oduber (Liberia), and Puerto Limón; none were averaged in. The precipitation row counts 29 years. The highs were checked against the Instituto Meteorológico Nacional's own airport climatology and agree within about half a degree. Article 100 of Ley 9078 says vehicles must be driven in the right-hand lane.",
     "The highest average high in the table is 33.1 °C, in April. The lowest average low is 15.0 °C, in January and February. The wettest month by the precipitation column is September, at 320.0 mm, and the driest is January, at 7.9 mm."
   ],
   "climate": {
@@ -120,7 +120,14 @@
     "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
     "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs"
   },
-  "driving": null,
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "Article 100 of Ley 9078, Ley de Tránsito por Vías Públicas Terrestres y Seguridad Vial, in the copy on the Sistema Costarricense de Información Jurídica, says vehicles must be driven in the right-hand lane of the road, with listed exceptions for an obstructed right lane, overtaking, a road designed for one direction, and cases the MOPT orders. The SCIJ page for the text we read is marked version 8 of 29, dated 24 February 2019, so later versions were not compared. CDC's traveler page for Costa Rica has no sentence on the side of the road. Read on 19 December 2026.",
+    "asOf": "2026-12-19",
+    "sourceTitle": "SCIJ, Ley 9078, Article 100",
+    "sourceUrl": "https://www.pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?nValor1=1&nValor2=73504&nValor3=115810&param1=NRTC&strTipM=TC"
+  },
   "tipping": {
     "label": "Tipping",
     "value": "10% included in restaurants",
