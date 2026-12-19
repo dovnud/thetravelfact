@@ -8,7 +8,7 @@
   "path": "/taiwan/",
   "dek": "Taipei, WMO 58968. Precipitation only in the NCEI file; highs and lows are blank.",
   "paragraphs": [
-    "The reference station is Taipei, printed Taibei, WMO 58968, height 9 m. The file is in the China folder of the NOAA NCEI 1991–2020 collection. It prints a complete precipitation normal and leaves the mean daily maximum and minimum rows blank, so those cells stay blank. A Central Weather Administration 1991–2020 table for the Taipei station was not retrieved on this pass and was not copied from a third-party site. No official driving-side or tipping page was opened on this pass, so those lines are missing.",
+    "The reference station is Taipei, printed Taibei, WMO 58968, height 9 m. The file is in the China folder of the NOAA NCEI 1991–2020 collection. It prints a complete precipitation normal and leaves the mean daily maximum and minimum rows blank, so those cells stay blank. A Central Weather Administration 1991–2020 table for the Taipei station was not retrieved on this pass and was not copied from a third-party site. Article 39 of the Road Traffic Management and Penalty Act fines a car driver who fails to keep to the right on a roadway without center line markings. No official tipping page was opened on this pass, so that line is missing.",
     "The wettest month by the precipitation column is August, at 340.7 mm, and the driest is November, at 89.9 mm."
   ],
   "climate": {
@@ -120,7 +120,14 @@
     "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
     "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs"
   },
-  "driving": null,
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "Article 39 of the Road Traffic Management and Penalty Act, in the English text on the Laws and Regulations Database of the Republic of China (Taiwan), amended 28 May 2025, fines a car driver who fails to operate the vehicle on the right hand side of the road on any roadway without center line markings, with exemptions for a one-way street and for overtaking. The database says the English text is a translation. CDC's traveler page for Taiwan has no sentence on the side of the road. Read on 19 December 2026.",
+    "asOf": "2026-12-19",
+    "sourceTitle": "Laws and Regulations Database of the Republic of China (Taiwan), Road Traffic Management and Penalty Act, Article 39",
+    "sourceUrl": "https://law.moj.gov.tw/ENG/LawClass/LawAll.aspx?pcode=K0040012"
+  },
   "tipping": null,
   "water": {
     "label": "Tap water",

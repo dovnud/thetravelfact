@@ -120,7 +120,14 @@
     "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
     "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs"
   },
-  "driving": null,
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "Visit Morocco, the Moroccan National Tourism Office site, says on its transport page that cars drive on the right and most vehicles have manual transmissions. The line is national; Marrakech has no separate municipal rule on this sheet. The Code de la route itself was not opened in a readable official copy on this pass. CDC's traveler page for Morocco has no sentence on the side of the road. Read on 19 December 2026.",
+    "asOf": "2026-12-19",
+    "sourceTitle": "Visit Morocco, Transport",
+    "sourceUrl": "https://www.visitmorocco.com/en/transport"
+  },
   "tipping": null,
   "water": {
     "label": "Tap water",

@@ -1,0 +1,291 @@
+{
+  "order": 157,
+  "id": "greenland",
+  "kind": "country",
+  "name": "Greenland",
+  "countrySlug": "greenland",
+  "countryName": "Greenland",
+  "path": "/greenland/",
+  "dek": "Nuuk, WMO 04250, at 80 m. July highs of 10.5 °C, February lows of −10.5 °C, 106.0 mm of rain in September against 53.0 mm in April, right-hand traffic, and the Danish krone.",
+  "paragraphs": [
+    "The reference station is Nuuk, WMO 04250, height 80 m, at 64|11|0|N, 51|43|51|W, as the file prints it. NOAA NCEI's 1991–2020 collection has 36 Denmark/Greenland files, including Mittarfik Nuuk, Ilulissat, Kangerlussuaq, Narsarsuaq, Tasiilaq and Danmarkshavn. None was averaged with Nuuk. So this table is the capital, not the east coast or the north. Not every month is built from 30 years: precipitation counts 24 to 29 years, rain days 27 to 30, and temperature 25 to 28, as the file's number-of-years rows print. The file has no sunshine row.",
+    "The highest average high is 10.5 °C, in July, and the lowest is −5.8 °C, in February. The average low is below freezing from October to May, from −1.1 °C in May to −10.5 °C in February. The wettest month is September, at 106.0 mm, and the driest is April, at 53.0 mm; the annual total is 874.0 mm, over 123.0 days of 1 mm or more. Under our month-list rule no month passes. Every average high is below 20 °C. September is also over 100 mm. Ilulissat, Tasiilaq and the other files are not this table."
+  ],
+  "season": [],
+  "climate": {
+    "caption": "Reference station: Nuuk, WMO 04250, at 80 m. Mittarfik Nuuk, Ilulissat, Kangerlussuaq and 32 other Denmark/Greenland files in the NOAA NCEI 1991–2020 collection were not averaged with it. The file has no sunshine row.",
+    "stationName": "Nuuk",
+    "stationId": "WMO 04250",
+    "period": "1991-2020",
+    "elevation": "80 m",
+    "latitude": "64|11|0|N",
+    "longitude": "51|43|51|W",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "-5.3",
+        "low": "-9.8",
+        "rain": "72.8",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "-5.8",
+        "low": "-10.5",
+        "rain": "55.4",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "-5.5",
+        "low": "-10.0",
+        "rain": "59.2",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "-1.0",
+        "low": "-5.3",
+        "rain": "53.0",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "3.7",
+        "low": "-1.1",
+        "rain": "60.5",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "8.0",
+        "low": "2.0",
+        "rain": "61.7",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "10.5",
+        "low": "4.2",
+        "rain": "75.5",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "9.7",
+        "low": "4.4",
+        "rain": "92.7",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "6.3",
+        "low": "2.1",
+        "rain": "106.0",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "2.0",
+        "low": "-1.6",
+        "rain": "79.7",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "-1.3",
+        "low": "-5.1",
+        "rain": "82.6",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "-3.1",
+        "low": "-7.3",
+        "rain": "74.9",
+        "precip": null
+      }
+    ],
+    "note": "World Meteorological Organization 1991–2020 climatological standard normals, distributed by NOAA NCEI. Monthly values are copied as printed, with leading spaces removed; a value printed with no leading zero, such as -.3, is shown as -0.3. Whole-number values such as 15 are shown as 15.0. Precipitation counts 24 to 29 years, rain days 27 to 30, and temperature 25 to 28. The file has no sunshine row.",
+    "sourceTitle": "WMO climate normals 1991-2020, Nuuk (04250)",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-6-WMO-Normals-9120/DenmarkGreenland/CSV/Nuuk_04250.csv",
+    "asOf": "2026-12-19"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Type C, E, F and K, 230 V, 50 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026, shows Greenland at 230 V and 50 Hz with plug types C, E, F and K. Visit Greenland's FAQ, read on 19 December 2026, has no sentence on plugs, voltage or frequency. The IEC row is labeled, so it is printed.",
+    "asOf": "2026-12-19",
+    "sources": [
+      {
+        "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+        "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs",
+        "asOf": "2026-12-19"
+      },
+      {
+        "sourceTitle": "Visit Greenland, Frequently asked questions",
+        "sourceUrl": "https://visitgreenland.com/plan-your-trip/faq/",
+        "asOf": "2026-12-19"
+      }
+    ]
+  },
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "Section 27 of the Road Traffic Act for Greenland, in the consolidation published as Lovtidende A 2009 No. 995, says drivers shall keep as far to the right as circumstances, including consideration for other road users, allow. Section 30 says that when drivers meet, both shall keep sufficiently to the right in good time. Retsinformation says documents that concern Greenland are not updated on that site and do not show whether the text is still in force. Later insurance decrees still cite this 2009 consolidation. CDC's traveler page for Greenland has no sentence on the side of the road. Read on 19 December 2026.",
+    "asOf": "2026-12-19",
+    "sourceTitle": "Retsinformation, Road Traffic Act for Greenland, LBK nr 995 of 26 October 2009",
+    "sourceUrl": "https://www.retsinformation.dk/eli/lta/2009/995/Pdf"
+  },
+  "tipping": {
+    "label": "Tipping",
+    "value": "Included in prices; extra gratuity is optional",
+    "detail": "Visit Greenland, the national tourist board, says on its FAQ that all prices in Greenland include tips and gratuity, that if the service at a restaurant or by a guide is good, gratuity is appreciated, and that how much to give is entirely up to the visitor. Read on 19 December 2026.",
+    "asOf": "2026-12-19",
+    "sources": [
+      {
+        "sourceTitle": "Visit Greenland, Frequently asked questions",
+        "sourceUrl": "https://visitgreenland.com/plan-your-trip/faq/",
+        "asOf": "2026-12-19"
+      }
+    ]
+  },
+  "water": {
+    "label": "Tap water",
+    "value": "Nukissiorfiit: all distributed water is designated as drinking water",
+    "detail": "Nukissiorfiit, Greenland's utility, says on its water page that all water it distributes is designated as drinking water, including water used for drinking and household use. Visit Greenland's FAQ says water from flowing rivers while hiking can be drunk without purifiers, as long as the waters are connected to a flowing river, and not from a closed small lake. That hiking sentence is not a tap-water ruling. CDC's traveler page, last reviewed August 25, 2026, does not say whether tap water is safe or unsafe. It says food and water standards around the world vary based on the destination, that standards may also differ within a country, and that risk may change depending on activity type. The three are quoted separately and not merged.",
+    "asOf": "2026-12-19",
+    "sources": [
+      {
+        "sourceTitle": "Nukissiorfiit, Vand",
+        "sourceUrl": "https://nukissiorfiit.gl/da/vedvarende-energi/vand/",
+        "asOf": "2026-12-19"
+      },
+      {
+        "sourceTitle": "Visit Greenland, Frequently asked questions",
+        "sourceUrl": "https://visitgreenland.com/plan-your-trip/faq/",
+        "asOf": "2026-12-19"
+      },
+      {
+        "sourceTitle": "CDC Travelers' Health, Greenland",
+        "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/greenland",
+        "asOf": "2026-12-19"
+      }
+    ]
+  },
+  "currency": {
+    "label": "Currency",
+    "value": "Danish Krone (DKK)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives Greenland the currency name Danish Krone and the code DKK, with 2 decimal places as printed in the list. Visit Greenland's FAQ says Danish kroner (DKK) is the valid currency in Greenland.",
+    "asOf": "2026-12-19",
+    "sources": [
+      {
+        "sourceTitle": "ISO 4217 currency list (SIX)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2026-12-19"
+      },
+      {
+        "sourceTitle": "Visit Greenland, Frequently asked questions",
+        "sourceUrl": "https://visitgreenland.com/plan-your-trip/faq/",
+        "asOf": "2026-12-19"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "America/Nuuk",
+    "detail": "IANA's zone.tab gives Greenland four rows: America/Nuuk, commented most of Greenland; America/Danmarkshavn, commented National Park (east coast); America/Scoresbysund, commented Scoresbysund/Ittoqqortoormiit; and America/Thule, commented Thule/Pituffik. zone1970.tab prints the same four names and comments. The backward file links America/Godthab to America/Nuuk. The sheet prints America/Nuuk, the zone for most of Greenland including the capital. This is the zone name; the sheet does not print a UTC offset. Read on 19 December 2026.",
+    "asOf": "2026-12-19",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-19"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-19"
+      },
+      {
+        "sourceTitle": "IANA tzdb backward",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/backward",
+        "asOf": "2026-12-19"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Danish Immigration Service, New to Denmark, Entry to the Faroe Islands or Greenland",
+    "url": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Short-stay-visa/Visa-to-the-Faroe-Island-or-Greenland",
+    "note": "The Danish Immigration Service page, last updated 6 November 2026, covers short stays in Greenland and says a visa to Denmark or another Schengen country is not valid for entry into Greenland. Read on 19 December 2026. We do not restate who needs a visa, which depends on your passport; check the page before travel.",
+    "asOf": "2026-12-19"
+  },
+  "bestTime": {
+    "intro": "Month by month for Nuuk, from the table above (1991–2020, 80 m). Visit Greenland's FAQ says mean temperatures are only advisory and that conditions differ from the south-west to the north-east, but it gives no station figures, so each month below is the station file and our month-list rule only. The rule line is our month-list test, not a recommendation: it rewards an average high of 20–30 °C and under 100 mm. No month at Nuuk clears the 20 °C floor. July is the warmest month, at 10.5 °C. September is the only month over 100 mm, at 106.0 mm. Ilulissat, Tasiilaq and the other Greenland files are not this table.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high −5.3 °C, low −9.8 °C, 72.8 mm. 12.8 days of 1 mm or more. The average high and the average low are below freezing. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "February",
+        "note": "Average high −5.8 °C, low −10.5 °C, 55.4 mm. The lowest average high and the lowest average low in the table. 9.6 days of 1 mm or more. The average high and the average low are below freezing. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "March",
+        "note": "Average high −5.5 °C, low −10.0 °C, 59.2 mm. 10.1 days of 1 mm or more. The average high and the average low are below freezing. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "April",
+        "note": "Average high −1.0 °C, low −5.3 °C, 53.0 mm. The driest month. 8.4 days of 1 mm or more. The average high and the average low are below freezing. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "May",
+        "note": "Average high 3.7 °C, low −1.1 °C, 60.5 mm. 7.7 days of 1 mm or more. The average low is below freezing. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "June",
+        "note": "Average high 8.0 °C, low 2.0 °C, 61.7 mm. 8.1 days of 1 mm or more. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "July",
+        "note": "Average high 10.5 °C, low 4.2 °C, 75.5 mm. The warmest month on average highs. 8.3 days of 1 mm or more. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "August",
+        "note": "Average high 9.7 °C, low 4.4 °C, 92.7 mm. 9.9 days of 1 mm or more. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "September",
+        "note": "Average high 6.3 °C, low 2.1 °C, 106.0 mm. The wettest month, and the only month over 100 mm. 12.1 days of 1 mm or more. Fails our month-list rule on temperature (average high below 20 °C) and on rain (100 mm or more)."
+      },
+      {
+        "month": "October",
+        "note": "Average high 2.0 °C, low −1.6 °C, 79.7 mm. 10.8 days of 1 mm or more. The average low is below freezing. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "November",
+        "note": "Average high −1.3 °C, low −5.1 °C, 82.6 mm. 12.0 days of 1 mm or more. The average high and the average low are below freezing. Fails our month-list rule on temperature (average high below 20 °C)."
+      },
+      {
+        "month": "December",
+        "note": "Average high −3.1 °C, low −7.3 °C, 74.9 mm. 13.2 days of 1 mm or more, the most in the table. The average high and the average low are below freezing. Fails our month-list rule on temperature (average high below 20 °C)."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Nuuk (04250)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-6-WMO-Normals-9120/DenmarkGreenland/CSV/Nuuk_04250.csv",
+        "asOf": "2026-12-19"
+      },
+      {
+        "sourceTitle": "Visit Greenland, Frequently asked questions",
+        "sourceUrl": "https://visitgreenland.com/plan-your-trip/faq/",
+        "asOf": "2026-12-19"
+      }
+    ],
+    "asOf": "2026-12-19"
+  }
+}

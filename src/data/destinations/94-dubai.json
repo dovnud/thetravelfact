@@ -8,7 +8,7 @@
   "path": "/united-arab-emirates/dubai/",
   "dek": "Dubai International Airport, WMO 41194. Highs above 40 °C in mid-summer.",
   "paragraphs": [
-    "Dubai International Airport is WMO 41194, height 8 m, position 25°15′N, 55°20′E. Abu Dhabi, Sharjah, and the other emirates have their own files and were not averaged in. There is no United Arab Emirates country sheet; the plug, currency, time-zone, and water lines below are national. No official driving-side or tipping source was found on this pass, so those lines are missing.",
+    "Dubai International Airport is WMO 41194, height 8 m, position 25°15′N, 55°20′E. Abu Dhabi, Sharjah, and the other emirates have their own files and were not averaged in. There is no United Arab Emirates country sheet; the plug, currency, time-zone, and water lines below are national. The UAE government fact sheet says motorists drive on the right. No official tipping source was found on this pass, so that line is missing.",
     "The highest average high in the table is 41.9 °C, in August. The lowest average low is 15.3 °C, in January. The wettest month by the precipitation column is March, at 21.7 mm, and the driest is August, at 0.003 mm."
   ],
   "climate": {
@@ -120,7 +120,14 @@
     "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
     "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs"
   },
-  "driving": null,
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "The United Arab Emirates government's official platform, on its fact sheet under Roadways, says motorists drive on the right hand side of the road. Federal Decree-Law No. 14 of 2024 on traffic regulation, in the English download on the UAE legislation portal, was opened and does not itself state the side of the road. CDC's traveler page for the United Arab Emirates has no sentence on the side of the road. Read on 19 December 2026.",
+    "asOf": "2026-12-19",
+    "sourceTitle": "UAE Government portal, Fact sheet",
+    "sourceUrl": "https://u.ae/en/about-the-uae/fact-sheet/"
+  },
   "tipping": null,
   "water": {
     "label": "Tap water",

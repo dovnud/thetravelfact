@@ -2562,5 +2562,57 @@
    "sourceTitle": "GOV.UK FCDO travel advice, Slovakia: Getting help",
    "sourceUrl": "https://www.gov.uk/foreign-travel-advice/slovakia/getting-help"
   }
+ },
+ "saudi-arabia": {
+  "advisory": {
+   "label": "Travel advisory",
+   "value": "Level 3: Reconsider Travel",
+   "detail": "The U.S. Department of State's travel advisory for Saudi Arabia is Level 3, \"Reconsider Travel\". The State Department's feed dates this advisory 23 October 2026. The feed summary says to reconsider travel due to risk of drone and missile targeting of American interests by Iran and the Iranian-supported Houthis, armed conflict, terrorism, exit bans, and local laws regarding social media activity, and that some areas have increased risk. It says that on 23 October 2026 the Department ordered non-emergency U.S. government employees and their family members to leave Saudi Arabia, and that U.S. government employees are not allowed to travel within 20 miles of the Yemen border. Levels run from 1 (exercise normal precautions) to 4 (do not travel). The advisory page itself returned 403 to our fetcher, so this is the feed's summary, not the full page.",
+   "asOf": "2026-12-19",
+   "sourceTitle": "U.S. Department of State, Saudi Arabia Travel Advisory",
+   "sourceUrl": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.sau.html"
+  },
+  "health": {
+   "label": "Health and vaccines",
+   "value": "Routine shots, plus Hepatitis A, Hepatitis B and typhoid; meningococcal vaccine required for Hajj or Umrah",
+   "detail": "Hepatitis A vaccine is recommended for unvaccinated travelers one year old or older; infants 6 to 11 months old should also be vaccinated. Hepatitis B vaccine is recommended for unvaccinated travelers younger than 60; unvaccinated travelers 60 and older may get it. Typhoid vaccine is recommended for most travelers. CDC says meningococcal vaccine is required for those traveling to Saudi Arabia to take part in Hajj or Umrah, and that the Kingdom requires travelers aged one year and older arriving for Hajj or Umrah to show proof of quadrivalent (ACWY) meningococcal vaccine. CDC recommends malaria medicine only for Asir and Jazan (also spelled Jizan) regions near the Yemen border, and says there is no malaria transmission in Jeddah, Mecca, Medina, Riyadh or Ta'if. Yellow fever vaccine is not recommended; it is required for travelers 9 months or older arriving from countries with risk of yellow fever transmission, including layovers of more than 12 hours. CDC says dogs infected with rabies are sometimes found in Saudi Arabia. Its non-vaccine-preventable list includes MERS, leptospirosis and schistosomiasis. Travel health notice on the page: Global Measles (Level 1, May 28, 2025). This is a short summary of CDC's traveler page, last reviewed August 25, 2026, not medical advice; CDC advises seeing a doctor at least a month before the trip.",
+   "asOf": "2026-12-19",
+   "sourceTitle": "CDC Travelers' Health, Saudi Arabia",
+   "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/saudi-arabia"
+  },
+  "emergency": {
+   "label": "Emergency numbers",
+   "value": "911 · 112 without a Saudi SIM",
+   "detail": "The UK Foreign, Commonwealth & Development Office's travel advice for Saudi Arabia, under Emergency services, lists 911 for ambulance, fire and police, and says that if you do not have a Saudi SIM card, call 112 in an emergency. Visit Saudi's travel guide lists Call 997, Call 911 and Call 999. The two lists are quoted separately.",
+   "asOf": "2026-12-19",
+   "sourceTitle": "GOV.UK FCDO travel advice, Saudi Arabia: Getting help",
+   "sourceUrl": "https://www.gov.uk/foreign-travel-advice/saudi-arabia/getting-help"
+  }
+ },
+ "greenland": {
+  "advisory": {
+   "label": "Travel advisory",
+   "value": "Level 2: Exercise Increased Caution",
+   "detail": "The U.S. Department of State's travel advisory for Greenland is Level 2, \"Exercise Increased Caution\". The State Department's feed dates this advisory 23 November 2026. The feed summary says to exercise increased caution because of environmental hazards posed by extreme weather conditions and limited emergency services. It says the U.S. government's ability to provide consular services in Greenland is extremely limited, that the landscape includes vast stretches of territory remote from cities and settlements, and that in some areas search and rescue efforts could take several days. Levels run from 1 (exercise normal precautions) to 4 (do not travel). The advisory page itself returned 403 to our fetcher, so this is the feed's summary, not the full page.",
+   "asOf": "2026-12-19",
+   "sourceTitle": "U.S. Department of State, Greenland Travel Advisory",
+   "sourceUrl": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.grl.html"
+  },
+  "health": {
+   "label": "Health and vaccines",
+   "value": "Routine shots, plus Hepatitis B; Hepatitis A for most travelers",
+   "detail": "CDC says to consider hepatitis A vaccination for most travelers, and that it is recommended for travelers doing higher-risk activities such as visiting smaller cities, villages or rural areas. Hepatitis B vaccine is recommended for unvaccinated travelers of all ages traveling to Greenland. CDC says dogs infected with rabies are not commonly found in Greenland, and that rabies is present in some terrestrial wildlife species. Yellow fever vaccine is not recommended and is not required. Its non-vaccine-preventable list includes leptospirosis, hantavirus and tuberculosis. Travel health notice on the page: Global Measles (Level 1, May 28, 2025). This is a short summary of CDC's traveler page, last reviewed August 25, 2026, not medical advice; CDC advises seeing a doctor at least a month before the trip.",
+   "asOf": "2026-12-19",
+   "sourceTitle": "CDC Travelers' Health, Greenland",
+   "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/greenland"
+  },
+  "emergency": {
+   "label": "Emergency numbers",
+   "value": "Police alarm 701448",
+   "detail": "Greenland Police's Nuuk station page lists Alarm +299 701448 and says the main telephone number for Greenlandic Police is +299 701448. The UK Foreign, Commonwealth & Development Office's Denmark travel advice, which also covers Greenland, says under Emergency medical number to dial 112 and ask for an ambulance. The getting-help section of that same advice is headed Emergency services in Denmark and lists 112 for ambulance, fire and police. The two lists are quoted separately.",
+   "asOf": "2026-12-19",
+   "sourceTitle": "Greenland Police, Nuuk Police Station",
+   "sourceUrl": "https://politi.gl/en/police-stations/nuuk-police-station"
+  }
  }
 }

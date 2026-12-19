@@ -776,3 +776,23 @@ Why: both island stories now exist, so the comparison adds no new station and do
 
 Rejected for this pass: best time to visit the canary islands (590, KD 2), still no Canary sheet; warmest places in europe in october (170), smaller than this cluster.
 
+## 19 December 2026
+
+DataForSEO keyword_overview (US, English), one call, 56 keywords, $0.01848 (logged in api_spend_log.csv).
+
+### Country candidates (volume, KD)
+
+kuwait currency 18,100 (KD 7); saudi arabia currency 12,100 (KD 5), best time to visit saudi arabia 110 (KD 0); ethiopia currency 4,400 (KD 5), best time 210 (KD 0); kenya currency 4,400 (KD 4), best time 1,300 (KD 1); bahrain currency 2,400 (KD 2); greenland currency 2,400 (KD 6), best time to visit greenland 880 (KD 0); guyana currency 2,400 (KD 0); lebanon currency 2,400 (KD 5); algeria currency 1,900 (KD 0); uganda currency 1,900 (KD 6), best time 210 (KD 0); armenia currency 1,600 (KD 0), best time 110 (KD 0).
+
+**Skipped, no NCEI 1991–2020 folder** (archive version 6.6): Kuwait, Kenya, Ethiopia, Uganda, Lebanon, North Macedonia.
+
+**Picks: Saudi Arabia and Greenland.** Riyadh New (WMO 40437) has complete precipitation, rain-day, maximum and minimum rows; the sunshine row is blank. Nuuk (WMO 04250) has complete precipitation, rain-day, maximum and minimum rows and no sunshine row.
+
+**Next country candidates:** Bahrain (41150), Guyana (81001), Algeria (60390), Luxembourg (06590), Cape Verde (08589/08594), Armenia.
+
+### Story pick, 19 December 2026
+
+23. **best time to visit canary islands** — 590, KD 0, informational; **best time to visit the canary islands** — 590, KD 2. Cluster: canary islands weather by month 390 (KD 0). About 1,570 a month informational. URL: /journal/best-time-to-visit-the-canary-islands/.
+
+Why: NOAA has Tenerife, Gran Canaria, Lanzarote, Fuerteventura and La Palma files. No Canary sheet, list or story existed. Same month-list rule as Madeira and the Azores. Six coastal stations pass twelve months; Tenerife North passes May to October. No cannibalization: the Spain sheet is Madrid.
+

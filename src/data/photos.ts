@@ -1264,4 +1264,28 @@ export const photos: Record<string, PhotoCredit> = {
     licenseUrl: "https://creativecommons.org/licenses/by/2.0",
     page: "https://commons.wikimedia.org/wiki/File:Bratislava_old_town.jpg",
   },
+  "saudi-arabia": {
+    src: "/photos/saudi-arabia.jpg",
+    alt: "The Riyadh skyline at dusk, with the Kingdom Centre tower and its skybridge on the right, other lit towers in the centre, and city lights below a purple sky",
+    artist: "B.alotaby",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    page: "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
+  },
+  "greenland": {
+    src: "/photos/greenland.jpg",
+    alt: "Brightly painted wooden houses in red, green, yellow and blue on a rocky slope above the water at Nuuk, with a flat-topped mountain across the bay under a pale sky",
+    artist: "amanderson2",
+    license: "CC BY 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0",
+    page: "https://commons.wikimedia.org/wiki/File:Very_colorful_houses_along_coast_Nuuk_Greenland.jpg",
+  },
+  "canary-islands": {
+    src: "/photos/canary-islands.jpg",
+    alt: "Mount Teide on Tenerife rising above a sea of cloud, with dark volcanic rock and the Cinchado formation in the foreground under a clear sky",
+    artist: "Mike McBey",
+    license: "CC BY 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0",
+    page: "https://commons.wikimedia.org/wiki/File:Mount_Teide,_Tenerife_(49778492652).jpg",
+  },
 };
