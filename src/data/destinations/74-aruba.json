@@ -120,7 +120,14 @@
     "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
     "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs"
   },
-  "driving": null,
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "Aruba Tourism Authority's driving guide states: \"The driving side in Aruba is on the right-hand side. If you want to overtake someone, you do so on the left-hand side.\" Read on 20 December 2026.",
+    "asOf": "2026-12-20",
+    "sourceTitle": "Aruba Tourism Authority, Driving in Aruba",
+    "sourceUrl": "https://www.aruba.com/us/plan-your-visit/getting-around-aruba/driving-in-aruba"
+  },
   "tipping": {
     "label": "Tipping",
     "value": "Not mandatory; check for a service charge",

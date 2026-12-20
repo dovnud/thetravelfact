@@ -796,3 +796,28 @@ kuwait currency 18,100 (KD 7); saudi arabia currency 12,100 (KD 5), best time to
 
 Why: NOAA has Tenerife, Gran Canaria, Lanzarote, Fuerteventura and La Palma files. No Canary sheet, list or story existed. Same month-list rule as Madeira and the Azores. Six coastal stations pass twelve months; Tenerife North passes May to October. No cannibalization: the Spain sheet is Madrid.
 
+## 20 December 2026
+
+DataForSEO keyword_overview (US, English), one call, 42 keywords, $0.01644 (logged in api_spend_log.csv).
+
+### Country candidates (volume, KD)
+
+bolivia currency 6,600 (KD 2), best time to visit bolivia 590 (KD 0); qatar currency 6,600 (KD 0), best time to visit qatar 110 (KD 0); oman currency 3,600 (KD 1), best time to visit oman 320 (KD 0); bahrain currency 2,400 (KD 2, 19 Dec pull), bahrain weather by month 30 (KD 0), bahrain plug type 20 (KD 0), best time to visit bahrain 20 (KD 0); guyana currency 2,400 (KD 0, 19 Dec pull), best time to visit guyana 110 (KD 0), guyana weather by month 20 (KD 0); cape verde currency 1,600 (18 Dec), best time to visit cape verde 390 (KD 0), cape verde weather by month 170 (KD 0); luxembourg currency 1,900 (18 Dec), best time to visit luxembourg 70 (KD 0), luxembourg weather by month 70 (KD 0); algeria currency 1,900 (19 Dec), best time to visit algeria 70 (KD 1); armenia currency 1,600 (19 Dec), best time to visit armenia 110 (KD 0), armenia weather by month 40 (KD 0).
+
+**Skipped:** Qatar and Bolivia have no NOAA NCEI 1991–2020 folder (archive version 6.6); Oman's Muscat (41256) and Salalah (41316) files have blank daily maximum and minimum temperature rows.
+
+**Picks: Bahrain and Guyana.** Bahrain International Airport (WMO 41150) has complete precipitation, rain-day, max, min and sunshine rows; Georgetown Botanical Gardens (WMO 81001) has complete 30-year precipitation, rain-day, max and min rows.
+
+**Next country candidates:** Algeria (60390), Luxembourg (06590), Cape Verde (08589/08594), Armenia.
+
+### Story pick, 20 December 2026
+
+24. **rainy season in thailand** — 4,400, KD 7, informational. URL: /journal/rainy-season-in-thailand/.
+
+Cluster (informational): when is monsoon season in thailand 1,900 (KD 13), when is rainy season in thailand 1,000 (KD 7, 23 Nov pull). Total cluster ~7,300/mo US informational.
+
+Why: high volume, low-to-medium KD, and zero cannibalization with /thailand/ or /thailand/bangkok/ (which cover only Bangkok Metropolis). NOAA NCEI has complete 1991–2020 files for Bangkok (48455), Chiang Mai (48327), Phuket (48564), Phuket Airport (48565), Ko Samui (48550), and Hua Hin (48475), showing the clear monsoon split between the Andaman coast (September–October peak, 350–399 mm) and the lower Gulf coast (Ko Samui November peak, 444.6 mm).
+
+### Site unit, 20 December 2026
+
+Filled sourced right-hand driving lines for four remaining gap sheets: Aruba (Aruba Tourism Authority), Curaçao (Curaçao Tourist Board), and French Polynesia and Bora Bora (Code de la Route Polynésien, Art. 312-8). Five sheets remain without a driving line (Guatemala, El Salvador, Madagascar, Egypt, Venezuela).

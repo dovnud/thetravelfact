@@ -2614,5 +2614,57 @@
    "sourceTitle": "Greenland Police, Nuuk Police Station",
    "sourceUrl": "https://politi.gl/en/police-stations/nuuk-police-station"
   }
+ },
+ "bahrain": {
+  "advisory": {
+   "label": "Travel advisory",
+   "value": "Level 3: Reconsider Travel",
+   "detail": "The U.S. Department of State's travel advisory for Bahrain is Level 3, \"Reconsider Travel\". The State Department's feed dates this advisory 23 October 2026 and cites terrorism and armed conflict, noting U.S. government employee travel restrictions and regional hostilities. Levels run from 1 (exercise normal precautions) to 4 (do not travel). This summary is taken from the State Department's RSS feed on 20 December 2026.",
+   "asOf": "2026-12-20",
+   "sourceTitle": "U.S. Department of State, Bahrain Travel Advisory",
+   "sourceUrl": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bhr.html"
+  },
+  "health": {
+   "label": "Health and vaccines",
+   "value": "Routine shots, plus Hepatitis A, Hepatitis B and Typhoid",
+   "detail": "CDC recommends routine vaccines, COVID-19 vaccination, Hepatitis A (for unvaccinated travelers aged 1 year or older), Hepatitis B (for unvaccinated travelers under 60), and Typhoid for most travelers. Yellow fever vaccine is not recommended and not required for direct travel from the United States. Dogs infected with rabies are not commonly found in Bahrain. Travel health notice on the page: Global Measles (Level 1, May 28, 2025). Short summary of CDC's traveler page, last reviewed August 25, 2026, not medical advice; CDC advises seeing a doctor at least a month before travel.",
+   "asOf": "2026-12-20",
+   "sourceTitle": "CDC Travelers' Health, Bahrain",
+   "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/bahrain"
+  },
+  "emergency": {
+   "label": "Emergency numbers",
+   "value": "999",
+   "detail": "The UK Foreign, Commonwealth & Development Office's travel advice for Bahrain, under Emergency services, lists 999 for ambulance, fire and police. Read on 20 December 2026.",
+   "asOf": "2026-12-20",
+   "sourceTitle": "GOV.UK FCDO travel advice, Bahrain: Getting help",
+   "sourceUrl": "https://www.gov.uk/foreign-travel-advice/bahrain/getting-help"
+  }
+ },
+ "guyana": {
+  "advisory": {
+   "label": "Travel advisory",
+   "value": "Level 3: Reconsider Travel",
+   "detail": "The U.S. Department of State's travel advisory for Guyana is Level 3, \"Reconsider Travel\". The State Department's feed dates this advisory 26 August 2026 and cites violent crime, including murder and armed robbery, noting that Stabroek Market is off limits to U.S. government employees at all times and Bourda Market during evening hours. Levels run from 1 (exercise normal precautions) to 4 (do not travel). This summary is taken from the State Department's RSS feed on 20 December 2026.",
+   "asOf": "2026-12-20",
+   "sourceTitle": "U.S. Department of State, Guyana Travel Advisory",
+   "sourceUrl": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.guy.html"
+  },
+  "health": {
+   "label": "Health and vaccines",
+   "value": "Routine shots, plus Hepatitis A, Hepatitis B, Typhoid, Yellow Fever and Malaria prevention for some areas",
+   "detail": "CDC recommends routine vaccines, COVID-19 vaccination, Hepatitis A, Hepatitis B (under 60), Typhoid for most travelers, and Yellow Fever vaccine for all travelers aged 9 months or older. CDC also recommends prescription antimalarial medicine for travelers going to certain areas of Guyana, and notes rabies is present in bats. Travel health notice on the page: Global Measles (Level 1, May 28, 2025). Short summary of CDC's traveler page, last reviewed September 3, 2026, not medical advice; CDC advises seeing a doctor at least a month before travel.",
+   "asOf": "2026-12-20",
+   "sourceTitle": "CDC Travelers' Health, Guyana",
+   "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/guyana"
+  },
+  "emergency": {
+   "label": "Emergency numbers",
+   "value": "911 police · 912 fire · 913 ambulance",
+   "detail": "The UK Foreign, Commonwealth & Development Office's travel advice for Guyana, under Emergency services, lists 911 for police, 912 for fire, and 913 for ambulance. Read on 20 December 2026.",
+   "asOf": "2026-12-20",
+   "sourceTitle": "GOV.UK FCDO travel advice, Guyana: Getting help",
+   "sourceUrl": "https://www.gov.uk/foreign-travel-advice/guyana/getting-help"
+  }
  }
 }

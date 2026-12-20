@@ -1,0 +1,254 @@
+{
+  "order": 158,
+  "id": "bahrain",
+  "kind": "country",
+  "name": "Bahrain",
+  "countrySlug": "bahrain",
+  "countryName": "Bahrain",
+  "path": "/bahrain/",
+  "dek": "Bahrain International Airport, WMO 41150, at 2 m. July highs of 39.7 °C, January lows of 14.5 °C, 18.1 mm of rain in January against 0.0 mm from June to September, right-hand traffic, and the Bahraini dinar.",
+  "paragraphs": [
+    "The reference station is Bahrain International Airport, WMO 41150, height 2 m, at 26|16|00|N, 50|39|00|E, as the file prints it. It is the only Bahrain station file in NOAA NCEI's 1991–2020 collection. All five principal rows—precipitation, rain days of 1 mm or more, daily maximum temperature, daily minimum temperature and sunshine hours—are complete for all twelve months.",
+    "The highest average high is 39.7 °C, in July, and August is nearly the same at 39.6 °C. The lowest average high is 20.7 °C, in January, with an average low of 14.5 °C. Rain falls almost entirely between November and April: January is the wettest month at 18.1 mm across 2.5 rain days, while June, July, August and September are each 0.0 mm. Annual precipitation totals 85.1 mm across 12.6 days of 1 mm or more, with 3,390.4 hours of sunshine a year. Under our month-list rule five months pass: January, February, March, November and December. April through October fail because the average high is above 30 °C."
+  ],
+  "season": [],
+  "climate": {
+    "caption": "Reference station: Bahrain International Airport, WMO 41150, at 2 m. It is the sole Bahrain file in the NOAA NCEI 1991–2020 collection.",
+    "stationName": "Bahrain International Airport",
+    "stationId": "WMO 41150",
+    "period": "1991-2020",
+    "elevation": "2 m",
+    "latitude": "26|16|00|N",
+    "longitude": "50|39|00|E",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "20.7",
+        "low": "14.5",
+        "rain": "18.1",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "22.0",
+        "low": "15.4",
+        "rain": "13.0",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "25.5",
+        "low": "18.1",
+        "rain": "14.7",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "30.6",
+        "low": "22.4",
+        "rain": "5.8",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "36.1",
+        "low": "27.2",
+        "rain": "0.5",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "38.6",
+        "low": "30.0",
+        "rain": "0.0",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "39.7",
+        "low": "31.4",
+        "rain": "0.0",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "39.6",
+        "low": "31.5",
+        "rain": "0.0",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "37.7",
+        "low": "29.5",
+        "rain": "0.0",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "34.0",
+        "low": "26.4",
+        "rain": "0.9",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "28.0",
+        "low": "21.6",
+        "rain": "16.8",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "22.9",
+        "low": "16.8",
+        "rain": "15.2",
+        "precip": null
+      }
+    ],
+    "note": "World Meteorological Organization 1991–2020 climatological standard normals, distributed by NOAA NCEI. Monthly values are copied as printed. Annual sunshine totals 3,390.4 hours (220.6 hours in February to 343.7 hours in June).",
+    "sourceTitle": "WMO climate normals 1991-2020, Bahrain International Airport (41150)",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-2-WMO-Normals-9120/Bahrain/CSV/BahrainInternationalAirport_41150.csv",
+    "asOf": "2026-12-20"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Type G, 230 V, 50 Hz",
+    "detail": "Bahrain's Electricity and Water Authority (EWA) Regulation for Electricity Installations specifies a nominal supply of 400/230 V at 50 Hz and 13 A socket outlets on ring circuits (UK-style Type G). The archived IEC world-plugs page returned HTTP 429 on this pass, so EWA's regulation is cited directly. Read on 20 December 2026.",
+    "asOf": "2026-12-20",
+    "sources": [
+      {
+        "sourceTitle": "Electricity and Water Authority (EWA), Regulation for Electricity Installations",
+        "sourceUrl": "https://legacy.ewa.bh/en/Business/OtherServices/Documents/EDD%20Regulation%20for%20Electricty%20Installaltions%20_En.pdf",
+        "asOf": "2026-12-20"
+      }
+    ]
+  },
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "Bahrain International Circuit's traffic rules page states: \"Vehicles drive on the right-hand side of the road in Bahrain.\" Law No. 23 of 2014 (Traffic Law) on legalaffairs.gov.bh returned an incomplete download on this pass, and CDC's traveler page for Bahrain has no sentence on the driving side. Read on 20 December 2026.",
+    "asOf": "2026-12-20",
+    "sourceTitle": "Bahrain International Circuit, Traffic rules in Bahrain",
+    "sourceUrl": "https://www.bahrain.gp/en/traffic-rules-in-bahrain"
+  },
+  "tipping": null,
+  "water": {
+    "label": "Tap water",
+    "value": "CDC does not say",
+    "detail": "CDC's traveler page for Bahrain, last reviewed August 25, 2026, does not state whether tap water is safe or unsafe to drink; under Typhoid it advises practicing safe food and water habits. No official Bahrain government or utility page giving a plain drinking-water ruling for visitors was verified on this pass.",
+    "asOf": "2026-12-20",
+    "sources": [
+      {
+        "sourceTitle": "CDC Travelers' Health, Bahrain",
+        "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/bahrain",
+        "asOf": "2026-12-20"
+      }
+    ]
+  },
+  "currency": {
+    "label": "Currency",
+    "value": "Bahraini Dinar (BHD)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives Bahrain the currency name Bahraini Dinar and the code BHD, with 3 decimal places (1,000 fils to a dinar).",
+    "asOf": "2026-12-20",
+    "sources": [
+      {
+        "sourceTitle": "ISO 4217 currency list (SIX)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2026-12-20"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "Asia/Bahrain",
+    "detail": "IANA's zone.tab gives Bahrain one row, Asia/Bahrain, with no comment. zone1970.tab places Bahrain on the Asia/Qatar row (QA,BH), and the backward file links Asia/Qatar to Asia/Bahrain. The sheet prints the zone.tab name and does not print a UTC offset. Read on 20 December 2026.",
+    "asOf": "2026-12-20",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-20"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-20"
+      },
+      {
+        "sourceTitle": "IANA tzdb backward",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/backward",
+        "asOf": "2026-12-20"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Bahrain Electronic Visa Service (NPRA)",
+    "url": "https://www.evisa.gov.bh/",
+    "note": "Official visa portal operated by the Nationality, Passports and Residence Affairs (NPRA). We do not restate who needs a visa, which depends on your passport; check the portal before travel.",
+    "asOf": "2026-12-20"
+  },
+  "bestTime": {
+    "intro": "Month by month for Bahrain International Airport, from the table above (1991–2020, 2 m). The rule line is our month-list test, not a recommendation: it requires an average high of 20–30 °C and under 100 mm of rain. Five months pass: January (20.7 °C), February (22.0 °C), March (25.5 °C), November (28.0 °C) and December (22.9 °C). April through October fail because the average high exceeds 30 °C. Every month is well under 100 mm, so rain never decides it.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 20.7 °C, low 14.5 °C, 18.1 mm. The coolest and wettest month in the table, with 2.5 days of 1 mm or more and 231.5 hours of sunshine. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "February",
+        "note": "Average high 22.0 °C, low 15.4 °C, 13.0 mm. 1.9 days of 1 mm or more and 220.6 hours of sunshine. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "March",
+        "note": "Average high 25.5 °C, low 18.1 °C, 14.7 mm. 2.5 days of 1 mm or more and 245.1 hours of sunshine. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "April",
+        "note": "Average high 30.6 °C, low 22.4 °C, 5.8 mm. 1.3 days of 1 mm or more and 256.3 hours of sunshine. Fails our month-list rule on temperature (average high above 30 °C)."
+      },
+      {
+        "month": "May",
+        "note": "Average high 36.1 °C, low 27.2 °C, 0.5 mm. 0.3 days of 1 mm or more and 316.4 hours of sunshine. Fails our month-list rule on temperature (average high above 30 °C)."
+      },
+      {
+        "month": "June",
+        "note": "Average high 38.6 °C, low 30.0 °C, 0.0 mm. Tied for the driest month and the sunniest at 343.7 hours. Fails our month-list rule on temperature (average high above 30 °C)."
+      },
+      {
+        "month": "July",
+        "note": "Average high 39.7 °C, low 31.4 °C, 0.0 mm. The hottest month on average highs; tied for the driest, with 336.6 hours of sunshine. Fails our month-list rule on temperature (average high above 30 °C)."
+      },
+      {
+        "month": "August",
+        "note": "Average high 39.6 °C, low 31.5 °C, 0.0 mm. Highest average lows and tied for the driest, with 334.1 hours of sunshine. Fails our month-list rule on temperature (average high above 30 °C)."
+      },
+      {
+        "month": "September",
+        "note": "Average high 37.7 °C, low 29.5 °C, 0.0 mm. Tied for the driest month, with 315.9 hours of sunshine. Fails our month-list rule on temperature (average high above 30 °C)."
+      },
+      {
+        "month": "October",
+        "note": "Average high 34.0 °C, low 26.4 °C, 0.9 mm. 0.2 days of 1 mm or more and 306.0 hours of sunshine. Fails our month-list rule on temperature (average high above 30 °C)."
+      },
+      {
+        "month": "November",
+        "note": "Average high 28.0 °C, low 21.6 °C, 16.8 mm. 1.6 days of 1 mm or more and 249.0 hours of sunshine. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      },
+      {
+        "month": "December",
+        "note": "Average high 22.9 °C, low 16.8 °C, 15.2 mm. 2.3 days of 1 mm or more and 235.4 hours of sunshine. Passes our month-list rule (average high 20–30 °C, under 100 mm)."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Bahrain International Airport (41150)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-2-WMO-Normals-9120/Bahrain/CSV/BahrainInternationalAirport_41150.csv",
+        "asOf": "2026-12-20"
+      }
+    ],
+    "asOf": "2026-12-20"
+  }
+}
