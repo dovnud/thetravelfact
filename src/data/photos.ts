@@ -1288,4 +1288,28 @@ export const photos: Record<string, PhotoCredit> = {
     licenseUrl: "https://creativecommons.org/licenses/by/2.0",
     page: "https://commons.wikimedia.org/wiki/File:Mount_Teide,_Tenerife_(49778492652).jpg",
   },
+  "bahrain": {
+    src: "/photos/bahrain.jpg",
+    alt: "High-rise glass towers along Bahrain Bay in Manama reflecting across calm water under a bright sky",
+    artist: "Zairon",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    page: "https://commons.wikimedia.org/wiki/File:Manama_Bahrain_Bay_01.jpg",
+  },
+  "guyana": {
+    src: "/photos/guyana.jpg",
+    alt: "St. George's Cathedral in Georgetown, Guyana, a tall white wooden Gothic Revival church framed by palms and green trees",
+    artist: "Ian Mackenzie",
+    license: "CC BY 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0",
+    page: "https://commons.wikimedia.org/wiki/File:St._Georges_Cathedral_Georgetown,_Guyana.jpg",
+  },
+  "thailand-rainy-season": {
+    src: "/photos/thailand-rainy-season.jpg",
+    alt: "A curved sandy beach on Ko Samui lined with coconut palms, calm turquoise Gulf of Thailand water, and tropical clouds on the horizon",
+    artist: "Vyacheslav Argenberg",
+    license: "CC BY 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/4.0",
+    page: "https://commons.wikimedia.org/wiki/File:Koh_Samui,_Island,_Beach_2,_Thailand.jpg",
+  },
 };

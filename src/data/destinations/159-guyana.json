@@ -1,0 +1,249 @@
+{
+  "order": 159,
+  "id": "guyana",
+  "kind": "country",
+  "name": "Guyana",
+  "countrySlug": "guyana",
+  "countryName": "Guyana",
+  "path": "/guyana/",
+  "dek": "Georgetown Botanical Gardens, WMO 81001, at 1.2 m. Year-round highs of 29.6 to 31.6 °C, two wet seasons peaking in June (303.1 mm) and December (276.3 mm), left-hand traffic, and the Guyana dollar.",
+  "paragraphs": [
+    "The reference station is Georgetown Botanical Gardens, WMO 81001, height 1.2 m, at 06|48|31.7|N, 058|08|45.6|W, as the file prints it. NOAA NCEI's 1991–2020 collection holds 33 Guyana station files, including Cheddi Jagan International Airport (81002), Lethem (81006) and Mabaruma (81100); none was averaged with Georgetown. Precipitation, rain days of 1 mm or more, daily maximum temperature and daily minimum temperature are all built from 30 years of observations.",
+    "Temperatures barely move across the year: average highs sit between 29.6 °C (January) and 31.6 °C (October), and average lows stay between 21.8 °C and 23.6 °C. Rainfall defines the calendar, with two wet seasons—May to July (peaking at 303.1 mm and 22 rain days in June) and November to January (276.3 mm in December, 238.9 mm in January)—and a drier window in September (92.2 mm) and October (69.2 mm). Annual rain totals 2,281.1 mm across 169.0 rain days. Under our month-list rule no month passes: January, February and December clear the 30 °C cap but exceed 100 mm of rain, while September and October clear the rain cap but sit above 30 °C."
+  ],
+  "season": [],
+  "climate": {
+    "caption": "Reference station: Georgetown Botanical Gardens, WMO 81001, at 1.2 m. Thirty-two other Guyana files in the NOAA NCEI 1991–2020 collection were not averaged with it.",
+    "stationName": "Georgetown Botanical Gardens",
+    "stationId": "WMO 81001",
+    "period": "1991-2020",
+    "elevation": "1.2 m",
+    "latitude": "06|48|31.7|N",
+    "longitude": "058|08|45.6|W",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "29.6",
+        "low": "22.9",
+        "rain": "238.9",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "29.9",
+        "low": "22.9",
+        "rain": "126.7",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "30.9",
+        "low": "21.8",
+        "rain": "100.2",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "30.5",
+        "low": "23.4",
+        "rain": "142.0",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "30.2",
+        "low": "23.6",
+        "rain": "287.0",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "30.2",
+        "low": "22.9",
+        "rain": "303.1",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "30.2",
+        "low": "22.4",
+        "rain": "281.8",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "31.0",
+        "low": "23.2",
+        "rain": "166.9",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "31.3",
+        "low": "23.0",
+        "rain": "92.2",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "31.6",
+        "low": "21.8",
+        "rain": "69.2",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "31.1",
+        "low": "23.2",
+        "rain": "196.8",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "30.0",
+        "low": "23.3",
+        "rain": "276.3",
+        "precip": null
+      }
+    ],
+    "note": "World Meteorological Organization 1991–2020 climatological standard normals, distributed by NOAA NCEI. Monthly values are copied as printed. Every row for precipitation, rain days, maximum temperature and minimum temperature reports 30 years of data.",
+    "sourceTitle": "WMO climate normals 1991-2020, Georgetown Botanical Gardens (81001)",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-3-WMO-Normals-9120/Guyana/CSV/GTBotanicalGardens_81001.csv",
+    "asOf": "2026-12-20"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Types A, B, D and G, 240 V, 60 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026, lists Guyana at 240 V, 60 Hz, with plug types A, B, D and G. Because four socket shapes appear on the list, travelers should carry a universal adapter and confirm their charger accepts 240 V. Read on 20 December 2026.",
+    "asOf": "2026-12-20",
+    "sources": [
+      {
+        "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+        "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs",
+        "asOf": "2026-12-20"
+      }
+    ]
+  },
+  "driving": {
+    "label": "Driving side",
+    "value": "Left",
+    "detail": "Section 47(1) of Guyana's Motor Vehicles and Road Traffic Act (Cap. 51:02, Part VII, \"Rule of the road\"), hosted by the Ministry of Home Affairs, requires every driver when meeting or being overtaken to keep their vehicle \"on the left or near side of the road\" and to overtake on the right. Read on 20 December 2026.",
+    "asOf": "2026-12-20",
+    "sourceTitle": "Ministry of Home Affairs, Motor Vehicles and Road Traffic Act (Cap. 51:02)",
+    "sourceUrl": "https://moha.gov.gy/wp-content/uploads/2021/04/Motor-Vehicle-and-Road-Act.pdf"
+  },
+  "tipping": null,
+  "water": {
+    "label": "Tap water",
+    "value": "CDC does not say",
+    "detail": "CDC's traveler page for Guyana, last reviewed September 3, 2026, does not state whether tap water is safe or unsafe to drink; under Typhoid it advises practicing safe food and water habits. No official Guyana government or utility page giving a plain drinking-water ruling for visitors was verified on this pass.",
+    "asOf": "2026-12-20",
+    "sources": [
+      {
+        "sourceTitle": "CDC Travelers' Health, Guyana",
+        "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/guyana",
+        "asOf": "2026-12-20"
+      }
+    ]
+  },
+  "currency": {
+    "label": "Currency",
+    "value": "Guyana Dollar (GYD)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives Guyana the currency name Guyana Dollar and the code GYD, with 2 decimal places.",
+    "asOf": "2026-12-20",
+    "sources": [
+      {
+        "sourceTitle": "ISO 4217 currency list (SIX)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2026-12-20"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "America/Guyana",
+    "detail": "IANA's zone.tab and zone1970.tab both give Guyana one row, America/Guyana, with no comment. The sheet prints the zone.tab name and does not print a UTC offset. Read on 20 December 2026.",
+    "asOf": "2026-12-20",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-20"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-20"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Ministry of Foreign Affairs and International Cooperation",
+    "url": "https://minfor.gov.gy/home",
+    "note": "Official ministry site publishing Guyana's immigration and visitor-visa advisories. We do not restate who needs a visa, which depends on your passport; check the ministry before travel.",
+    "asOf": "2026-12-20"
+  },
+  "bestTime": {
+    "intro": "Month by month for Georgetown Botanical Gardens, from the table above (1991–2020, 1.2 m). The rule line is our month-list test, not a recommendation: it requires an average high of 20–30 °C and under 100 mm of rain. No month passes both in Georgetown. September (92.2 mm) and October (69.2 mm) are the only months under 100 mm, but their average highs sit at 31.3 °C and 31.6 °C. January (29.6 °C), February (29.9 °C) and December (30.0 °C) sit within the temperature cap but all exceed 100 mm of rain.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 29.6 °C, low 22.9 °C, 238.9 mm. Coolest average high of the year, with 15 days of 1 mm or more. Fails our month-list rule on rain (above 100 mm)."
+      },
+      {
+        "month": "February",
+        "note": "Average high 29.9 °C, low 22.9 °C, 126.7 mm. 12 days of 1 mm or more. Fails our month-list rule on rain (above 100 mm)."
+      },
+      {
+        "month": "March",
+        "note": "Average high 30.9 °C, low 21.8 °C, 100.2 mm. 10 days of 1 mm or more. Fails our month-list rule on both temperature (above 30 °C) and rain (just over 100 mm)."
+      },
+      {
+        "month": "April",
+        "note": "Average high 30.5 °C, low 23.4 °C, 142.0 mm. 11 days of 1 mm or more. Fails our month-list rule on both temperature and rain."
+      },
+      {
+        "month": "May",
+        "note": "Average high 30.2 °C, low 23.6 °C, 287.0 mm. 19 days of 1 mm or more as the main wet season starts. Fails our month-list rule on both temperature and rain."
+      },
+      {
+        "month": "June",
+        "note": "Average high 30.2 °C, low 22.9 °C, 303.1 mm. The wettest month in the table, with 22 days of 1 mm or more. Fails our month-list rule on both temperature and rain."
+      },
+      {
+        "month": "July",
+        "note": "Average high 30.2 °C, low 22.4 °C, 281.8 mm. 21 days of 1 mm or more. Fails our month-list rule on both temperature and rain."
+      },
+      {
+        "month": "August",
+        "note": "Average high 31.0 °C, low 23.2 °C, 166.9 mm. 14 days of 1 mm or more. Fails our month-list rule on both temperature and rain."
+      },
+      {
+        "month": "September",
+        "note": "Average high 31.3 °C, low 23.0 °C, 92.2 mm. Fewest rain days (7 days of 1 mm or more). Clears the rain cap, but fails our month-list rule on temperature (above 30 °C)."
+      },
+      {
+        "month": "October",
+        "note": "Average high 31.6 °C, low 21.8 °C, 69.2 mm. The driest and hottest month on average highs, with 8 days of 1 mm or more. Clears the rain cap, but fails on temperature."
+      },
+      {
+        "month": "November",
+        "note": "Average high 31.1 °C, low 23.2 °C, 196.8 mm. 12 days of 1 mm or more as the second wet season builds. Fails our month-list rule on both temperature and rain."
+      },
+      {
+        "month": "December",
+        "note": "Average high 30.0 °C, low 23.3 °C, 276.3 mm. 19 days of 1 mm or more. Clears the temperature cap, but fails our month-list rule on rain (above 100 mm)."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Georgetown Botanical Gardens (81001)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-3-WMO-Normals-9120/Guyana/CSV/GTBotanicalGardens_81001.csv",
+        "asOf": "2026-12-20"
+      }
+    ],
+    "asOf": "2026-12-20"
+  }
+}

@@ -123,7 +123,14 @@
     "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
     "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs"
   },
-  "driving": null,
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "Curaçao Tourist Board's traffic-rules FAQ states: \"On the island people drive on the right side and all traffic from the right on crossings and roundabouts has the right of way, unless otherwise stated on road signs.\" Read on 20 December 2026.",
+    "asOf": "2026-12-20",
+    "sourceTitle": "Curaçao Tourist Board, Traffic rules FAQ",
+    "sourceUrl": "https://www.curacao.com/en/questions/getting-around/are-there-specific-traffic-rules-to-know-about"
+  },
   "tipping": null,
   "water": {
     "label": "Tap water",

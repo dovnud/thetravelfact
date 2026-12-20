@@ -130,7 +130,14 @@
       }
     ]
   },
-  "driving": null,
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "Article 312-8 of the Code de la Route Polynésien (inserted by Arrêté n° 1409 CM of 18 October 2013, Art. 7), published on service-public.pf, states that in normal driving every driver must keep their vehicle near the right edge of the roadway (\"près du bord droit de la chaussée\"). Read on 20 December 2026.",
+    "asOf": "2026-12-20",
+    "sourceTitle": "Service-public.pf, Code de la Route Polynésien (PDF)",
+    "sourceUrl": "https://www.service-public.pf/dtt/wp-content/uploads/sites/47/2017/10/Code-de-la-Route-Polyn%C3%A9sien-du-09.01.17.pdf"
+  },
   "tipping": {
     "label": "Tipping",
     "value": "Not expected; service charge included",
