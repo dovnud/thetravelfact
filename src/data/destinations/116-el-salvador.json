@@ -122,7 +122,14 @@
     "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
     "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs"
   },
-  "driving": null,
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "Article 98 of El Salvador's Reglamento General de Tránsito y Seguridad Vial (Decreto Nº 61) lists the general rules for vehicle traffic, and item 1 is \"Conducir siempre por la derecha de la vía\": always drive on the right of the road. The text read is the archived FONAT copy of the decree, archived 16 August 2024. Read on 21 December 2026.",
+    "asOf": "2026-12-21",
+    "sourceTitle": "FONAT, Reglamento General de Tránsito y Seguridad Vial, Decreto Nº 61, Art. 98(1) (archived copy, 16 August 2024)",
+    "sourceUrl": "https://www.fonat.gob.sv/"
+  },
   "tipping": null,
   "water": {
     "label": "Tap water",

@@ -123,7 +123,14 @@
     "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
     "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs"
   },
-  "driving": null,
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "Article 100 of Guatemala's Reglamento de Tránsito (Acuerdo Gubernativo 273-98 of 22 May 1998), headed \"Circulación. Por La Derecha\", says that vehicles on all public roads drive on the right and as close as possible to the right edge, especially on curves and blind hill crests: \"los vehículos circularán en todas las vías públicas por la derecha y lo más cerca posible del borde derecho\". The text read is the copy on the Policía Nacional Civil portal (pnc.gob.gt). Read on 21 December 2026.",
+    "asOf": "2026-12-21",
+    "sourceTitle": "Policía Nacional Civil de Guatemala, Reglamento de Tránsito, Acuerdo Gubernativo 273-98, Artículo 100",
+    "sourceUrl": "https://pnc.gob.gt/"
+  },
   "tipping": null,
   "water": {
     "label": "Tap water",

@@ -120,7 +120,14 @@
     "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
     "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs"
   },
-  "driving": null,
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "Article L3.3-2 of Madagascar's Loi n° 2017-002 portant Code de la Route says that in normal traffic conditions every driver of a motorized or non-motorized vehicle must drive on the right part of the roadway: \"doit circuler obligatoirement sur la partie droite de la chaussée\". The text read is the copy on the official legal site cnlegis.gov.mg. Read on 21 December 2026.",
+    "asOf": "2026-12-21",
+    "sourceTitle": "CNLEGIS (cnlegis.gov.mg), Loi n° 2017-002 portant Code de la Route, Article L3.3-2",
+    "sourceUrl": "https://www.cnlegis.gov.mg/"
+  },
   "tipping": null,
   "water": {
     "label": "Tap water",

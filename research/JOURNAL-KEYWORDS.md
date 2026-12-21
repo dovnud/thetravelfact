@@ -821,3 +821,29 @@ Why: high volume, low-to-medium KD, and zero cannibalization with /thailand/ or 
 ### Site unit, 20 December 2026
 
 Filled sourced right-hand driving lines for four remaining gap sheets: Aruba (Aruba Tourism Authority), Curaçao (Curaçao Tourist Board), and French Polynesia and Bora Bora (Code de la Route Polynésien, Art. 312-8). Five sheets remain without a driving line (Guatemala, El Salvador, Madagascar, Egypt, Venezuela).
+
+## 21 December 2026
+
+DataForSEO keyword_overview, 55 keywords, US English, $0.01848.
+
+### Country candidates (volume, KD)
+
+suriname currency 2,400 (KD 5), best time to visit suriname 40 (KD 0); myanmar currency 2,400 (KD 0), best time to visit myanmar 90 (KD 0); armenia currency 1,600 (KD 0), best time to visit armenia 110 (KD 0); algeria currency 1,900 (KD 0), best time to visit algeria 70 (KD 1); luxembourg currency 1,900 (KD 10), best time to visit luxembourg 70 (KD 0), luxembourg weather by month 70 (KD 0); cape verde currency 1,600 (KD 1), cabo verde currency 1,600 (KD 2), best time to visit cape verde 390 (KD 0), cape verde weather by month 170 (KD 0); senegal currency 1,300 (KD 8), best time to visit senegal 170 (KD 0); kyrgyzstan currency 1,600 (KD 0); moldova currency 1,300 (KD 4); zambia currency 1,600 (KD 19), best time to visit zambia 110 (KD 0).
+
+**Skipped:** Armenia. The Yerevan Agro (37783) and Yerevan Arabkir (37789) files in NOAA NCEI 1991–2020 have blank daily maximum and daily minimum temperature rows, so a sheet could not print highs and lows.
+
+**Picks: Suriname and Myanmar.** Zorg en Hoop (WMO 81200) has complete 30-year precipitation, max and min rows; Kabaaye (WMO 48097) has complete 30-year precipitation, rain-day, max and min rows.
+
+**Next country candidates:** Algeria (Alger Dar El Beida 60390), Luxembourg (Luxembourg 06590), Cape Verde (Praia 08589 / Sal 08594).
+
+### Story pick, 21 December 2026
+
+25. **rainy season in costa rica** — 6,600, KD 5, informational. URL: /journal/rainy-season-in-costa-rica/.
+
+Other story candidates from the same pull: hurricane season in mexico 2,400 (KD 0), rainy season in vietnam 2,400 (KD 6), bali rainy season 1,600 (KD 0), rainy season in bali 1,600 (KD 0), rainy season in philippines 1,600 (KD 8), best time to visit the caribbean 1,600 (KD 0), monsoon season in india 1,900 (KD 33), when is hurricane season 49,500 (KD 29).
+
+Why: highest-volume low-KD story candidate, and NOAA NCEI has four complete 1991–2020 Costa Rica files that show the Pacific/Central Valley and Caribbean calendars peak in different months: Puerto Limón (78767), Juan Santamaría (78762), Tobías Bolaños (78764), Daniel Oduber (78774).
+
+### Site unit, 21 December 2026
+
+Filled sourced right-hand driving lines for three gap sheets: Guatemala (Reglamento de Tránsito, Art. 100), El Salvador (Reglamento General de Tránsito y Seguridad Vial, Art. 98(1)) and Madagascar (Code de la Route, Art. L3.3-2). Two sheets remain without a driving line (Egypt, Venezuela).

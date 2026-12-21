@@ -1,0 +1,247 @@
+{
+  "order": 160,
+  "id": "suriname",
+  "kind": "country",
+  "name": "Suriname",
+  "countrySlug": "suriname",
+  "countryName": "Suriname",
+  "path": "/suriname/",
+  "dek": "Zorg en Hoop, WMO 81200, at 3 m, in Paramaribo. Year-round highs of 28.7 to 32.1 °C, two wetter seasons peaking in May (306.6 mm) and December (183.7 mm), a drier window in September and October, left-hand traffic, and the Surinam dollar.",
+  "paragraphs": [
+    "The reference station is Zorg en Hoop, WMO 81200, height 3 m, at 5|48|41|N, 55|11|12|W, as the file prints it. It is the Paramaribo airfield station. NOAA NCEI's 1991–2020 collection holds 3 Suriname station files: Zorg en Hoop, Nickerie (81202) and J.A. Pengel International Airport (81225); the other two were not averaged with Zorg en Hoop. Precipitation, daily maximum temperature and daily minimum temperature are each built from 30 years of observations. The file has no row for rain days of 1 mm or more and no sunshine row.",
+    "Average highs stay between 28.7 °C (March) and 32.1 °C (October), and average lows stay between 23.2 °C and 25.1 °C. Rain falls in every month. The long wet season runs from April to July and peaks in May at 306.6 mm; a shorter wet season peaks in December at 183.7 mm. September (90.3 mm) and October (86.5 mm) are the only months under 100 mm, and they are also the hottest, with average highs of 32.0 °C and 32.1 °C. Annual precipitation totals 2,135.5 mm. Under our month-list rule no month passes."
+  ],
+  "season": [],
+  "climate": {
+    "caption": "Reference station: Zorg en Hoop, WMO 81200, at 3 m, in Paramaribo. The Nickerie and J.A. Pengel International Airport files were not averaged with it.",
+    "stationName": "Zorg en Hoop",
+    "stationId": "WMO 81200",
+    "period": "1991-2020",
+    "elevation": "3 m",
+    "latitude": "5|48|41|N",
+    "longitude": "55|11|12|W",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "29.2",
+        "low": "24.1",
+        "rain": "172.7",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "29.4",
+        "low": "23.2",
+        "rain": "146.2",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "28.7",
+        "low": "23.5",
+        "rain": "130.5",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "29.9",
+        "low": "24.5",
+        "rain": "215.8",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "30.0",
+        "low": "23.7",
+        "rain": "306.6",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "30.2",
+        "low": "24.4",
+        "rain": "295.6",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "30.7",
+        "low": "24.4",
+        "rain": "234.3",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "31.5",
+        "low": "24.6",
+        "rain": "147.7",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "32.0",
+        "low": "25.1",
+        "rain": "90.3",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "32.1",
+        "low": "25.1",
+        "rain": "86.5",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "31.2",
+        "low": "24.8",
+        "rain": "125.7",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "30.0",
+        "low": "24.2",
+        "rain": "183.7",
+        "precip": null
+      }
+    ],
+    "note": "World Meteorological Organization 1991–2020 climatological standard normals, distributed by NOAA NCEI. Monthly values are copied as printed. Precipitation, maximum temperature and minimum temperature each report 30 years of data. The file prints no rain-day or sunshine row.",
+    "sourceTitle": "WMO climate normals 1991-2020, Zorg en Hoop (81200)",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-3-WMO-Normals-9120/Suriname/CSV/ZorgEnHoop_81200.csv",
+    "asOf": "2026-12-21"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Types C and F, 127 V, 60 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026, lists Suriname at 127 V, 60 Hz, with plug types C and F. Travelers from 230 V countries should check that their chargers accept 127 V. Read on 21 December 2026.",
+    "asOf": "2026-12-21",
+    "sources": [
+      {
+        "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+        "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs",
+        "asOf": "2026-12-21"
+      }
+    ]
+  },
+  "driving": {
+    "label": "Driving side",
+    "value": "Left",
+    "detail": "Article 7(1) of Suriname's Rijbesluit 1957 (the traffic decree of 23 November 1957), in the copy published by the Suriname Bureau of Standards (SRiS), says that, except as the following paragraphs provide, a driver must keep to the left on the road: \"is de bestuurder verplicht op de door hem gevolgde weg links te houden\". The Suriname Tourism Board's transport page also says \"Suriname has left-hand traffic\". Read on 21 December 2026.",
+    "asOf": "2026-12-21",
+    "sources": [
+      {
+        "sourceTitle": "Suriname Bureau of Standards (SRiS), Rijbesluit 1957, Article 7(1)",
+        "sourceUrl": "https://www.sris.sr/wp-content/uploads/2018/11/rijbesluit_1957.pdf",
+        "asOf": "2026-12-21"
+      },
+      {
+        "sourceTitle": "Suriname Tourism Board, Transport in Suriname",
+        "sourceUrl": "https://suriname.travel/transport-in-suriname/",
+        "asOf": "2026-12-21"
+      }
+    ]
+  },
+  "tipping": null,
+  "water": null,
+  "currency": {
+    "label": "Currency",
+    "value": "Surinam Dollar (SRD)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives Suriname the currency name Surinam Dollar and the code SRD, with 2 decimal places.",
+    "asOf": "2026-12-21",
+    "sources": [
+      {
+        "sourceTitle": "ISO 4217 currency list (SIX)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2026-12-21"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "America/Paramaribo",
+    "detail": "IANA's zone.tab and zone1970.tab both give Suriname one row, America/Paramaribo. The sheet prints the zone name and does not print a UTC offset. Read on 21 December 2026.",
+    "asOf": "2026-12-21",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-21"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-21"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Suriname Immigration and Customs Form (Government of Suriname)",
+    "url": "https://icf.sr/",
+    "note": "Official Suriname Immigration & Customs Form portal. We do not restate who needs an entry card or visa, which depends on your passport; check the portal before travel.",
+    "asOf": "2026-12-21"
+  },
+  "bestTime": {
+    "intro": "Month by month for Zorg en Hoop in Paramaribo, from the table above (1991–2020, 3 m). The rule line is our month-list test, not a recommendation: it requires an average high of 20–30 °C and under 100 mm of rain. September (90.3 mm, 32.0 °C) and October (86.5 mm, 32.1 °C) are the only months under 100 mm, but both are above 30 °C. No month passes.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 29.2 °C, low 24.1 °C, 172.7 mm. Fails our month-list rule on rain (100 mm or more)."
+      },
+      {
+        "month": "February",
+        "note": "Average high 29.4 °C, low 23.2 °C, 146.2 mm. Fails our month-list rule on rain (100 mm or more)."
+      },
+      {
+        "month": "March",
+        "note": "Average high 28.7 °C, low 23.5 °C, 130.5 mm. Fails our month-list rule on rain (100 mm or more)."
+      },
+      {
+        "month": "April",
+        "note": "Average high 29.9 °C, low 24.5 °C, 215.8 mm. Fails our month-list rule on rain (100 mm or more)."
+      },
+      {
+        "month": "May",
+        "note": "Average high 30.0 °C, low 23.7 °C, 306.6 mm. Fails our month-list rule on rain (100 mm or more)."
+      },
+      {
+        "month": "June",
+        "note": "Average high 30.2 °C, low 24.4 °C, 295.6 mm. Fails our month-list rule on temperature (above 30 °C) and rain (100 mm or more)."
+      },
+      {
+        "month": "July",
+        "note": "Average high 30.7 °C, low 24.4 °C, 234.3 mm. Fails our month-list rule on temperature (above 30 °C) and rain (100 mm or more)."
+      },
+      {
+        "month": "August",
+        "note": "Average high 31.5 °C, low 24.6 °C, 147.7 mm. Fails our month-list rule on temperature (above 30 °C) and rain (100 mm or more)."
+      },
+      {
+        "month": "September",
+        "note": "Average high 32.0 °C, low 25.1 °C, 90.3 mm. Fails our month-list rule on temperature (above 30 °C)."
+      },
+      {
+        "month": "October",
+        "note": "Average high 32.1 °C, low 25.1 °C, 86.5 mm. Fails our month-list rule on temperature (above 30 °C)."
+      },
+      {
+        "month": "November",
+        "note": "Average high 31.2 °C, low 24.8 °C, 125.7 mm. Fails our month-list rule on temperature (above 30 °C) and rain (100 mm or more)."
+      },
+      {
+        "month": "December",
+        "note": "Average high 30.0 °C, low 24.2 °C, 183.7 mm. Fails our month-list rule on rain (100 mm or more)."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Zorg en Hoop (81200)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-3-WMO-Normals-9120/Suriname/CSV/ZorgEnHoop_81200.csv",
+        "asOf": "2026-12-21"
+      }
+    ],
+    "asOf": "2026-12-21"
+  }
+}

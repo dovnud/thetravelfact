@@ -1,0 +1,237 @@
+{
+  "order": 161,
+  "id": "myanmar",
+  "kind": "country",
+  "name": "Myanmar",
+  "countrySlug": "myanmar",
+  "countryName": "Myanmar",
+  "path": "/myanmar/",
+  "dek": "Kabaaye, WMO 48097, at 20 m, in Yangon. April highs of 37.7 °C, January lows of 16.6 °C, a monsoon from May to October peaking at 624.5 mm in July, and a dry season from November to April, right-hand traffic, and the kyat.",
+  "paragraphs": [
+    "The reference station is Kabaaye, WMO 48097, height 20 m, at 16|52|00|N, 96|11|00|E, as the file prints it, in Yangon. NOAA NCEI's 1991–2020 collection holds 49 Myanmar station files, including Mingaladon (48096) and Mandalay (48042); none was averaged with Kabaaye. Precipitation, rain days of 1 mm or more, daily maximum temperature and daily minimum temperature are each built from 30 years of observations. The file prints no sunshine row.",
+    "The calendar splits into a dry season and a monsoon. From November to April, monthly rain stays between 3.0 mm (February) and 52.6 mm (November), with fewer than 4 rain days a month. Rain jumps to 333.8 mm in May and peaks in July at 624.5 mm across 26.7 rain days, then falls to 217.4 mm in October. Average highs are highest before the monsoon, at 37.7 °C in April, and lowest in the dry season, at 33.1 °C in January, when the average low is 16.6 °C. Annual precipitation totals 2,841.0 mm across 136.6 rain days. Under our month-list rule no month passes, because every average high is above 30 °C."
+  ],
+  "season": [],
+  "climate": {
+    "caption": "Reference station: Kabaaye, WMO 48097, at 20 m, in Yangon. The 48 other Myanmar files in the NOAA NCEI 1991–2020 collection were not averaged with it.",
+    "stationName": "Kabaaye",
+    "stationId": "WMO 48097",
+    "period": "1991-2020",
+    "elevation": "20 m",
+    "latitude": "16|52|00|N",
+    "longitude": "96|11|00|E",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "33.1",
+        "low": "16.6",
+        "rain": "4.5",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "35.1",
+        "low": "18.1",
+        "rain": "3.0",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "36.8",
+        "low": "20.9",
+        "rain": "15.1",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "37.7",
+        "low": "23.5",
+        "rain": "37.9",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "34.5",
+        "low": "24.0",
+        "rain": "333.8",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "31.3",
+        "low": "23.2",
+        "rain": "554.0",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "30.6",
+        "low": "22.8",
+        "rain": "624.5",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "30.3",
+        "low": "22.8",
+        "rain": "562.2",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "31.3",
+        "low": "22.8",
+        "rain": "426.8",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "32.7",
+        "low": "22.7",
+        "rain": "217.4",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "33.6",
+        "low": "21.1",
+        "rain": "52.6",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "32.9",
+        "low": "17.9",
+        "rain": "9.2",
+        "precip": null
+      }
+    ],
+    "note": "World Meteorological Organization 1991–2020 climatological standard normals, distributed by NOAA NCEI. Monthly values are copied as printed. Precipitation, rain days, maximum temperature and minimum temperature each report 30 years of data. Annual rain days total 136.6. The file prints no sunshine row.",
+    "sourceTitle": "WMO climate normals 1991-2020, Kabaaye (48097)",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-2-WMO-Normals-9120/Myanmar/CSV/Kabaaye_48097.csv",
+    "asOf": "2026-12-21"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Types C, D, F and G, 230 V, 50 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026, lists the country as \"Burma\" at 230 V, 50 Hz, with plug types C, D, F and G. Because four socket shapes appear on the list, travelers should carry a universal adapter. Read on 21 December 2026.",
+    "asOf": "2026-12-21",
+    "sources": [
+      {
+        "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+        "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs",
+        "asOf": "2026-12-21"
+      }
+    ]
+  },
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "The Road Transport Administration Department's English Driver Guide, under its traffic-lane rules, says: \"Driving shall normally be made on the right side of the traffic lane. If a left turning is intended, it shall be made only after crossing into the left traffic lane\". The wording describes position within the lane rather than the side of the road, so read it with that caveat. Read on 21 December 2026.",
+    "asOf": "2026-12-21",
+    "sourceTitle": "Road Transport Administration Department, English Driver Guide",
+    "sourceUrl": "https://www.myanmarrtad.com/?q=en/content/86"
+  },
+  "tipping": null,
+  "water": null,
+  "currency": {
+    "label": "Currency",
+    "value": "Kyat (MMK)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives Myanmar the currency name Kyat and the code MMK, with 2 decimal places.",
+    "asOf": "2026-12-21",
+    "sources": [
+      {
+        "sourceTitle": "ISO 4217 currency list (SIX)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2026-12-21"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "Asia/Yangon",
+    "detail": "IANA's zone.tab gives Myanmar one row, Asia/Yangon; zone1970.tab lists the same zone for MM and CC. The sheet prints the zone name and does not print a UTC offset. Read on 21 December 2026.",
+    "asOf": "2026-12-21",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-21"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-21"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Ministry of Immigration and Population, Myanmar e-Visa",
+    "url": "https://evisa.moip.gov.mm/",
+    "note": "Official Myanmar e-Visa portal. We do not restate who needs a visa, which depends on your passport; check the portal before travel.",
+    "asOf": "2026-12-21"
+  },
+  "bestTime": {
+    "intro": "Month by month for Kabaaye in Yangon, from the table above (1991–2020, 20 m). The rule line is our month-list test, not a recommendation: it requires an average high of 20–30 °C and under 100 mm of rain. Every month has an average high above 30 °C. The dry months are November to April, all under 53 mm. No month passes.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 33.1 °C, low 16.6 °C, 4.5 mm. 0.4 days of 1 mm or more. Fails our month-list rule on temperature (above 30 °C)."
+      },
+      {
+        "month": "February",
+        "note": "Average high 35.1 °C, low 18.1 °C, 3.0 mm. 0.2 days of 1 mm or more. Fails our month-list rule on temperature (above 30 °C)."
+      },
+      {
+        "month": "March",
+        "note": "Average high 36.8 °C, low 20.9 °C, 15.1 mm. 0.8 days of 1 mm or more. Fails our month-list rule on temperature (above 30 °C)."
+      },
+      {
+        "month": "April",
+        "note": "Average high 37.7 °C, low 23.5 °C, 37.9 mm. 2.4 days of 1 mm or more. Fails our month-list rule on temperature (above 30 °C)."
+      },
+      {
+        "month": "May",
+        "note": "Average high 34.5 °C, low 24.0 °C, 333.8 mm. 14.5 days of 1 mm or more. Fails our month-list rule on temperature (above 30 °C) and rain (100 mm or more)."
+      },
+      {
+        "month": "June",
+        "note": "Average high 31.3 °C, low 23.2 °C, 554.0 mm. 25.9 days of 1 mm or more. Fails our month-list rule on temperature (above 30 °C) and rain (100 mm or more)."
+      },
+      {
+        "month": "July",
+        "note": "Average high 30.6 °C, low 22.8 °C, 624.5 mm. 26.7 days of 1 mm or more. Fails our month-list rule on temperature (above 30 °C) and rain (100 mm or more)."
+      },
+      {
+        "month": "August",
+        "note": "Average high 30.3 °C, low 22.8 °C, 562.2 mm. 26.5 days of 1 mm or more. Fails our month-list rule on temperature (above 30 °C) and rain (100 mm or more)."
+      },
+      {
+        "month": "September",
+        "note": "Average high 31.3 °C, low 22.8 °C, 426.8 mm. 21.4 days of 1 mm or more. Fails our month-list rule on temperature (above 30 °C) and rain (100 mm or more)."
+      },
+      {
+        "month": "October",
+        "note": "Average high 32.7 °C, low 22.7 °C, 217.4 mm. 14.0 days of 1 mm or more. Fails our month-list rule on temperature (above 30 °C) and rain (100 mm or more)."
+      },
+      {
+        "month": "November",
+        "note": "Average high 33.6 °C, low 21.1 °C, 52.6 mm. 3.4 days of 1 mm or more. Fails our month-list rule on temperature (above 30 °C)."
+      },
+      {
+        "month": "December",
+        "note": "Average high 32.9 °C, low 17.9 °C, 9.2 mm. 0.4 days of 1 mm or more. Fails our month-list rule on temperature (above 30 °C)."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Kabaaye (48097)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-2-WMO-Normals-9120/Myanmar/CSV/Kabaaye_48097.csv",
+        "asOf": "2026-12-21"
+      }
+    ],
+    "asOf": "2026-12-21"
+  }
+}

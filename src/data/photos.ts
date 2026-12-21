@@ -1312,4 +1312,28 @@ export const photos: Record<string, PhotoCredit> = {
     licenseUrl: "https://creativecommons.org/licenses/by/4.0",
     page: "https://commons.wikimedia.org/wiki/File:Koh_Samui,_Island,_Beach_2,_Thailand.jpg",
   },
+  "suriname": {
+    src: "/photos/suriname.jpg",
+    alt: "The Presidential Palace of Suriname in Paramaribo, a white colonial building with a columned portico and arched veranda, framed by trees",
+    artist: "Jashda",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    page: "https://commons.wikimedia.org/wiki/File:Wiki_Loves_Monuments_2022_Presidentieel_Paleis_in_Suriname_(cropped).jpg",
+  },
+  "myanmar": {
+    src: "/photos/myanmar.jpg",
+    alt: "The golden stupa of Shwedagon Pagoda in Yangon, Myanmar, rising above a terrace of smaller gilded stupas under a blue sky",
+    artist: "Bjørn Christian Tørrissen",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    page: "https://commons.wikimedia.org/wiki/File:Shwedagon_Pagoda_2017.jpg",
+  },
+  "costa-rica-rainy-season": {
+    src: "/photos/costa-rica-rainy-season.jpg",
+    alt: "A small boat carrying visitors along a canal lined with palms and dense rainforest in Tortuguero National Park on Costa Rica's Caribbean coast",
+    artist: "Lars0001",
+    license: "Public domain",
+    licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
+    page: "https://commons.wikimedia.org/wiki/File:Tortuguero_boat_trip.JPG",
+  },
 };
