@@ -847,3 +847,35 @@ Why: highest-volume low-KD story candidate, and NOAA NCEI has four complete 1991
 ### Site unit, 21 December 2026
 
 Filled sourced right-hand driving lines for three gap sheets: Guatemala (Reglamento de Tránsito, Art. 100), El Salvador (Reglamento General de Tránsito y Seguridad Vial, Art. 98(1)) and Madagascar (Code de la Route, Art. L3.3-2). Two sheets remain without a driving line (Egypt, Venezuela).
+
+### Country candidates pull, 22 December 2026
+
+Pulled 22 December 2026 from DataForSEO Labs `google/keyword_overview/live` (US, English, 38 keywords, cost $0.01656).
+
+| Country | Country vol | Travel / Weather / Best time | NOAA NCEI 1991–2020 check |
+|---|---:|---|---|
+| Cape Verde | 1,000,000 | travel 18,100 (KD 14), weather 1,600, best time 390 (KD 0) | Praia (08589) complete P1/P2/P3/P4; Sal (08594) also complete |
+| Algeria | 246,000 | weather 2,900 (KD 0), travel 590, best time 70 (KD 1) | Alger Dar-El-Beida (60390) complete P1/P2/P3/P4 (P8 partial) |
+| Senegal | 246,000 | best time 170 (KD 0) | Not opened yet |
+| Luxembourg | 201,000 | weather 2,400 (KD 3), travel 170 (KD 9), best time 70 (KD 1) | Luxembourg (06590) complete |
+| Mongolia | 201,000 | best time 590 (KD 0) | Not opened yet |
+| Kyrgyzstan | 201,000 | best time 390 (KD 0) | Not opened yet |
+| Moldova | 135,000 | best time 20 | Not opened yet |
+| Brunei | 90,500 | best time 40 | Not opened yet |
+| Zambia | 74,000 | best time 110 (KD 0) | Not opened yet |
+
+**Picks: Cape Verde and Algeria.** Highest unbuilt demand with complete NOAA NCEI 1991–2020 station files: Praia (WMO 08589) and Alger Dar-El-Beida (WMO 60390).
+
+**Next country candidates:** Luxembourg (06590), Mongolia, Senegal, Kyrgyzstan.
+
+### Story pick, 22 December 2026
+
+26. **hurricane season in mexico** — 2,400, KD 0, informational. URL: /journal/hurricane-season-in-mexico/.
+
+Cluster (US English, 22 December 2026): cancun hurricane season 2,900 (KD 0), hurricane season in mexico 2,400 (KD 0), mexico hurricane season 2,400 (KD 3), when is hurricane season in cancun 2,400 (KD 0), when is hurricane season in mexico 1,900 (KD 0), cabo hurricane season 1,600 (KD 0), cabo san lucas hurricane season 1,600 (KD 0), puerto vallarta hurricane season 480 (KD 0), does cabo get hurricanes 140 (KD 0), tulum hurricane season 140 (KD 0), playa del carmen hurricane season 110 (KD 0), riviera maya hurricane season 110 (KD 0), does puerto vallarta get hurricanes 90 (KD 0). Total cluster volume: 16,600+/mo, almost all KD 0.
+
+Why: KD 0 informational cluster that pairs official NOAA NHC 1991–2020 Atlantic vs. Eastern Pacific climatology with our five existing SMN 1991–2020 Mexico destination sheets (Cancún, Cabo San Lucas, Puerto Vallarta, Mexico City, Guadalajara) and links into our Caribbean and Hawaii hurricane season stories.
+
+### Site unit, 22 December 2026
+
+Filled the sourced right-hand driving line for **Venezuela** (Reglamento de la Ley de Tránsito Terrestre, Gaceta Oficial N° 5.420 Extraordinario, Art. 232). One sheet remains without a sourced driving line (**Egypt**).

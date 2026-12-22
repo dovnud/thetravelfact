@@ -1,0 +1,237 @@
+{
+  "order": 162,
+  "id": "cape-verde",
+  "kind": "country",
+  "name": "Cape Verde",
+  "countrySlug": "cape-verde",
+  "countryName": "Cape Verde",
+  "path": "/cape-verde/",
+  "dek": "Praia, WMO 08589, at 70 m, on Santiago Island. Dry weather from December to June, a short late-summer rain peak of 75.3 mm in September, highs between 26.7 °C and 31.0 °C, right-hand traffic, and the Cabo Verde escudo.",
+  "paragraphs": [
+    "The reference station is Praia, WMO 08589, height 70 m, at 14|55|27|N, 023|29|38|W, as the file prints it, on Santiago Island. NOAA NCEI's 1991–2020 collection holds two other Cabo Verde station files, Sal (08594) and Mindelo (08583); neither was averaged with Praia. Precipitation and rain days of 1 mm or more each report 30 years of observations in every month. Daily maximum and minimum temperatures report 30 years in eleven months and 29 years in September. The file prints no sunshine row.",
+    "Praia stays warm and mostly dry all year. Annual precipitation is 176.9 mm across 12.4 rain days, and almost all of it falls from August to October: 54.6 mm in August, 75.3 mm in September, and 27.2 mm in October. From January to June, monthly totals sit between 0.0 mm and 0.8 mm. Average highs range from 26.7 °C in January to 31.0 °C in October, with average lows from 19.5 °C in February to 24.4 °C in September. Under our month-list rule (average high 20–30 °C and precipitation under 100 mm), nine months pass: January through July, plus November and December. August, September, and October miss because average highs sit just above 30 °C."
+  ],
+  "season": [],
+  "climate": {
+    "caption": "Reference station: Praia, WMO 08589, at 70 m, on Santiago Island. The other two Cabo Verde files in NOAA NCEI's 1991–2020 collection (Sal 08594 and Mindelo 08583) were not averaged with it.",
+    "stationName": "Praia",
+    "stationId": "WMO 08589",
+    "period": "1991-2020",
+    "elevation": "70 m",
+    "latitude": "14|55|27|N",
+    "longitude": "023|29|38|W",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "26.7",
+        "low": "19.8",
+        "rain": "0.8",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "26.9",
+        "low": "19.5",
+        "rain": "0.4",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "27.8",
+        "low": "19.8",
+        "rain": "0.1",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "28.1",
+        "low": "20.3",
+        "rain": "0.0",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "28.7",
+        "low": "20.9",
+        "rain": "0.3",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "29.5",
+        "low": "21.9",
+        "rain": "0.0",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "29.7",
+        "low": "23.1",
+        "rain": "5.9",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "30.5",
+        "low": "24.2",
+        "rain": "54.6",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "30.8",
+        "low": "24.4",
+        "rain": "75.3",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "31.0",
+        "low": "23.9",
+        "rain": "27.2",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "29.8",
+        "low": "22.8",
+        "rain": "4.4",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "27.8",
+        "low": "21.1",
+        "rain": "7.9",
+        "precip": null
+      }
+    ],
+    "note": "World Meteorological Organization 1991–2020 climatological standard normals, distributed by NOAA NCEI. Monthly values are copied as printed. Precipitation and rain days (12.4 per year) report 30 years in every month; daily maximum and minimum temperatures report 30 years in eleven months and 29 years in September. The file prints no sunshine row.",
+    "sourceTitle": "WMO climate normals 1991-2020, Praia (08589)",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-1-WMO-Normals-9120/CaboVerde/CSV/PRAIA_8589.csv",
+    "asOf": "2026-12-22"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Types C and F, 220 V, 50 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026, gives Cape Verde 220 V, 50 Hz, with plug types C and F. Read on 22 December 2026.",
+    "asOf": "2026-12-22",
+    "sources": [
+      {
+        "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+        "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs",
+        "asOf": "2026-12-22"
+      }
+    ]
+  },
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "Article 13(1) of Cape Verde's Código da Estrada (Decreto-Legislativo n.º 4/2005), headed \"Posição de marcha\", states that vehicle traffic keeps to the right side of the carriageway, as close as possible to the verge or sidewalk: \"O trânsito de veículos ou de animais é efectuado pelo lado direito das faixas de rodagem, o mais próximo possível da berma ou passeio, conservando destes uma distância que permita evitar acidentes.\" Read from the official PDF on portaldocomercio.gov.cv on 22 December 2026.",
+    "asOf": "2026-12-22",
+    "sourceTitle": "Código da Estrada de Cabo Verde, Decreto-Legislativo n.º 4/2005, Artigo 13.º",
+    "sourceUrl": "https://portaldocomercio.gov.cv/documents/68033/73643/Decreto-Legislativo+4_2005.pdf/5d9451fa-20bc-b528-5346-0e953bd5d23b?t=1684750902634"
+  },
+  "tipping": null,
+  "water": null,
+  "currency": {
+    "label": "Currency",
+    "value": "Cabo Verde Escudo (CVE)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives Cabo Verde the currency name Cabo Verde Escudo and the code CVE, with 2 decimal places.",
+    "asOf": "2026-12-22",
+    "sources": [
+      {
+        "sourceTitle": "ISO 4217 currency list (SIX)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2026-12-22"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "Atlantic/Cape_Verde",
+    "detail": "IANA's zone.tab and zone1970.tab each give Cabo Verde (CV) one row, Atlantic/Cape_Verde. The sheet prints the zone name and does not print a UTC offset. Read on 22 December 2026.",
+    "asOf": "2026-12-22",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-22"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-22"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Cabo Verde EASE (Airport Security Tax & Pre-Registration)",
+    "url": "https://www.ease.gov.cv/",
+    "note": "Official Cabo Verde pre-registration and Airport Security Tax (TSA) portal. We do not restate who needs a visa, which depends on your passport; check the portal before travel.",
+    "asOf": "2026-12-22"
+  },
+  "bestTime": {
+    "summary": "Nine months pass our month-list rule (average high 20–30 °C and under 100 mm) at Praia (WMO 08589): January through July, plus November and December. January to June is virtually rainless (0.0 to 0.8 mm a month). August, September, and October bring the brief late-summer rain peak (up to 75.3 mm in September) and average highs just over 30 °C.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 26.7 °C, low 19.8 °C, 0.8 mm. 0.2 days of 1 mm or more. Passes our month-list rule."
+      },
+      {
+        "month": "February",
+        "note": "Average high 26.9 °C, low 19.5 °C, 0.4 mm. 0.1 days of 1 mm or more. Passes our month-list rule."
+      },
+      {
+        "month": "March",
+        "note": "Average high 27.8 °C, low 19.8 °C, 0.1 mm. 0.0 days of 1 mm or more. Passes our month-list rule."
+      },
+      {
+        "month": "April",
+        "note": "Average high 28.1 °C, low 20.3 °C, 0.0 mm. 0.0 days of 1 mm or more. Passes our month-list rule."
+      },
+      {
+        "month": "May",
+        "note": "Average high 28.7 °C, low 20.9 °C, 0.3 mm. 0.0 days of 1 mm or more. Passes our month-list rule."
+      },
+      {
+        "month": "June",
+        "note": "Average high 29.5 °C, low 21.9 °C, 0.0 mm. 0.0 days of 1 mm or more. Passes our month-list rule."
+      },
+      {
+        "month": "July",
+        "note": "Average high 29.7 °C, low 23.1 °C, 5.9 mm. 0.9 days of 1 mm or more. Passes our month-list rule."
+      },
+      {
+        "month": "August",
+        "note": "Average high 30.5 °C, low 24.2 °C, 54.6 mm. 4.0 days of 1 mm or more. Fails our month-list rule on temperature (above 30 °C)."
+      },
+      {
+        "month": "September",
+        "note": "Average high 30.8 °C, low 24.4 °C, 75.3 mm. 5.0 days of 1 mm or more. Fails our month-list rule on temperature (above 30 °C)."
+      },
+      {
+        "month": "October",
+        "note": "Average high 31.0 °C, low 23.9 °C, 27.2 mm. 1.8 days of 1 mm or more. Fails our month-list rule on temperature (above 30 °C)."
+      },
+      {
+        "month": "November",
+        "note": "Average high 29.8 °C, low 22.8 °C, 4.4 mm. 0.2 days of 1 mm or more. Passes our month-list rule."
+      },
+      {
+        "month": "December",
+        "note": "Average high 27.8 °C, low 21.1 °C, 7.9 mm. 0.2 days of 1 mm or more. Passes our month-list rule."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Praia (08589)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-1-WMO-Normals-9120/CaboVerde/CSV/PRAIA_8589.csv",
+        "asOf": "2026-12-22"
+      }
+    ],
+    "asOf": "2026-12-22"
+  }
+}

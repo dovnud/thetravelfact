@@ -1,0 +1,237 @@
+{
+  "order": 163,
+  "id": "algeria",
+  "kind": "country",
+  "name": "Algeria",
+  "countrySlug": "algeria",
+  "countryName": "Algeria",
+  "path": "/algeria/",
+  "dek": "Alger Dar-El-Beida, WMO 60390, at 25 m, in Algiers. Dry, hot summers (1.5 mm in July, 32.9 °C highs in August), mild rainy winters peaking at 102.7 mm in November, right-hand traffic, and the Algerian dinar.",
+  "paragraphs": [
+    "The reference station is Alger Dar-El-Beida, WMO 60390, height 25 m, at 36|41|24|N, 003|13|00|E, as the file prints it, serving Algiers. NOAA NCEI's 1991–2020 collection holds 46 other Algeria station files across the coast, highlands, and Sahara, including Oran, Constantine, and Tamanrasset; none was averaged with Algiers. Precipitation, rain days of 1 mm or more, daily maximum temperature, and daily minimum temperature are each built from 30 years of observations. The sunshine row is blank for April and August through December, so sunshine is not printed.",
+    "Algiers has a classic Mediterranean split. Summers are hot and nearly rainless: July averages 32.1 °C and 1.5 mm across 0.4 rain days, and August reaches 32.9 °C with 10.6 mm. Rain returns in autumn and peaks in November at 102.7 mm across 9.2 rain days, followed by 86.4 mm in December and 84.2 mm in January, when average highs dip to 17.1 °C and lows to 5.5 °C. Annual precipitation totals 601.0 mm across 64.5 rain days. Under our month-list rule (average high 20–30 °C and precipitation under 100 mm), five months pass: April, May, June, September, and October."
+  ],
+  "season": [],
+  "climate": {
+    "caption": "Reference station: Alger Dar-El-Beida, WMO 60390, at 25 m, in Algiers. The 46 other Algeria files in NOAA NCEI's 1991–2020 collection were not averaged with it.",
+    "stationName": "Alger Dar-El-Beida",
+    "stationId": "WMO 60390",
+    "period": "1991-2020",
+    "elevation": "25 m",
+    "latitude": "36|41|24|N",
+    "longitude": "003|13|00|E",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "17.1",
+        "low": "5.5",
+        "rain": "84.2",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "17.5",
+        "low": "5.6",
+        "rain": "72.1",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "19.7",
+        "low": "7.5",
+        "rain": "58.9",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "21.8",
+        "low": "9.4",
+        "rain": "58.0",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "25.0",
+        "low": "12.6",
+        "rain": "39.0",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "29.0",
+        "low": "16.2",
+        "rain": "8.6",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "32.1",
+        "low": "19.4",
+        "rain": "1.5",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "32.9",
+        "low": "20.4",
+        "rain": "10.6",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "29.8",
+        "low": "17.9",
+        "rain": "27.5",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "26.5",
+        "low": "14.3",
+        "rain": "51.5",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "21.2",
+        "low": "10.1",
+        "rain": "102.7",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "18.2",
+        "low": "7.0",
+        "rain": "86.4",
+        "precip": null
+      }
+    ],
+    "note": "World Meteorological Organization 1991–2020 climatological standard normals, distributed by NOAA NCEI. Monthly values are copied as printed. Precipitation, rain days (64.5 per year), maximum temperature, and minimum temperature each report 30 years of data. The sunshine row is incomplete (NA for April and August through December) and is omitted.",
+    "sourceTitle": "WMO climate normals 1991-2020, Alger Dar-El-Beida (60390)",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-1-WMO-Normals-9120/Algeria/CSV/AlgerDarElBeida_60390.csv",
+    "asOf": "2026-12-22"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Types C and F, 230 V, 50 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026, gives Algeria 230 V, 50 Hz, with plug types C and F. Read on 22 December 2026.",
+    "asOf": "2026-12-22",
+    "sources": [
+      {
+        "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+        "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs",
+        "asOf": "2026-12-22"
+      }
+    ]
+  },
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "Article 8 of Algeria's Décret exécutif n° 04-381 of 28 November 2004 (setting road-traffic rules, published in Journal Officiel de la République Algérienne n° 76) states that under normal driving conditions a driver must keep their vehicle close to the right edge of the roadway: \"En marche normale, le conducteur doit maintenir son véhicule ou ses animaux près du bord droit de la chaussée autant que le lui permet l'état ou le profil de celle-ci.\" Read from the official JORADP PDF on 22 December 2026.",
+    "asOf": "2026-12-22",
+    "sourceTitle": "Journal Officiel de la République Algérienne n° 76, Décret exécutif n° 04-381 du 28 novembre 2004, Article 8",
+    "sourceUrl": "https://www.joradp.dz/FTP/jo-francais/2004/F2004076.pdf"
+  },
+  "tipping": null,
+  "water": null,
+  "currency": {
+    "label": "Currency",
+    "value": "Algerian Dinar (DZD)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives Algeria the currency name Algerian Dinar and the code DZD, with 2 decimal places.",
+    "asOf": "2026-12-22",
+    "sources": [
+      {
+        "sourceTitle": "ISO 4217 currency list (SIX)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2026-12-22"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "Africa/Algiers",
+    "detail": "IANA's zone.tab and zone1970.tab each give Algeria (DZ) one row, Africa/Algiers. The sheet prints the zone name and does not print a UTC offset. Read on 22 December 2026.",
+    "asOf": "2026-12-22",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-22"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-22"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Consulate General of Algeria in New York, Visa Services",
+    "url": "https://algeria-cgny.org/visa/",
+    "note": "Official Algerian consular visa page. We do not restate who needs a visa, which depends on your passport; check the consulate page before travel.",
+    "asOf": "2026-12-22"
+  },
+  "bestTime": {
+    "summary": "Five months pass our month-list rule (average high 20–30 °C and under 100 mm) at Alger Dar-El-Beida (WMO 60390): April, May, June, September, and October. July and August are drier (1.5 mm and 10.6 mm) but average above 30 °C. November peaks at 102.7 mm of rain, and December through March average below 20 °C.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 17.1 °C, low 5.5 °C, 84.2 mm. 8.4 days of 1 mm or more. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "February",
+        "note": "Average high 17.5 °C, low 5.6 °C, 72.1 mm. 8.7 days of 1 mm or more. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "March",
+        "note": "Average high 19.7 °C, low 7.5 °C, 58.9 mm. 7.0 days of 1 mm or more. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "April",
+        "note": "Average high 21.8 °C, low 9.4 °C, 58.0 mm. 6.1 days of 1 mm or more. Passes our month-list rule."
+      },
+      {
+        "month": "May",
+        "note": "Average high 25.0 °C, low 12.6 °C, 39.0 mm. 4.3 days of 1 mm or more. Passes our month-list rule."
+      },
+      {
+        "month": "June",
+        "note": "Average high 29.0 °C, low 16.2 °C, 8.6 mm. 1.4 days of 1 mm or more. Passes our month-list rule."
+      },
+      {
+        "month": "July",
+        "note": "Average high 32.1 °C, low 19.4 °C, 1.5 mm. 0.4 days of 1 mm or more. Fails our month-list rule on temperature (above 30 °C)."
+      },
+      {
+        "month": "August",
+        "note": "Average high 32.9 °C, low 20.4 °C, 10.6 mm. 1.4 days of 1 mm or more. Fails our month-list rule on temperature (above 30 °C)."
+      },
+      {
+        "month": "September",
+        "note": "Average high 29.8 °C, low 17.9 °C, 27.5 mm. 4.0 days of 1 mm or more. Passes our month-list rule."
+      },
+      {
+        "month": "October",
+        "note": "Average high 26.5 °C, low 14.3 °C, 51.5 mm. 5.4 days of 1 mm or more. Passes our month-list rule."
+      },
+      {
+        "month": "November",
+        "note": "Average high 21.2 °C, low 10.1 °C, 102.7 mm. 9.2 days of 1 mm or more. Fails our month-list rule on rain (100 mm or more)."
+      },
+      {
+        "month": "December",
+        "note": "Average high 18.2 °C, low 7.0 °C, 86.4 mm. 8.2 days of 1 mm or more. Fails our month-list rule on temperature (below 20 °C)."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Alger Dar-El-Beida (60390)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-1-WMO-Normals-9120/Algeria/CSV/AlgerDarElBeida_60390.csv",
+        "asOf": "2026-12-22"
+      }
+    ],
+    "asOf": "2026-12-22"
+  }
+}

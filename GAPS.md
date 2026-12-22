@@ -382,3 +382,14 @@ Still open:
 - **Skipped countries (21 December):** Armenia; the Yerevan Agro (37783) and Yerevan Arabkir (37789) files have blank daily maximum and minimum temperature rows.
 - **Next country candidates:** Algeria (60390), Luxembourg (06590), Cape Verde (08589 / 08594).
 - **Search Console** is still not connected, so no query data was used.
+
+## Daily run, 22 December 2026
+
+- **Cape Verde (Praia, WMO 08589, 70 m).** NOAA NCEI 1991–2020 file has 30 years for precipitation and rain days in every month, and 30 years for daily max/min temperatures in eleven months (29 years in September). No sunshine row. Sal (08594) and Mindelo (08583) were not averaged in. Plugs from IEC World Plugs archive (16 August 2026): Types C and F, 220 V, 50 Hz. Driving side from Decreto-Legislativo n.º 4/2005 (Código da Estrada de Cabo Verde), Artigo 13.º(1), on portaldocomercio.gov.cv (HTTP 200). Entry link: Cabo Verde EASE portal (ease.gov.cv, HTTP 200). Tipping and tap water left blank (no official ruling verified).
+- **Algeria (Alger Dar-El-Beida, WMO 60390, 25 m).** NOAA NCEI 1991–2020 file has 30 years for precipitation, rain days, daily max and daily min temperatures in every month. Sunshine row is NA for April and August through December and is omitted. The 46 other Algeria station files were not averaged in. Plugs from IEC World Plugs archive (16 August 2026): Types C and F, 230 V, 50 Hz. Driving side from Décret exécutif n° 04-381 of 28 November 2004, Article 8 (Journal Officiel de la République Algérienne n° 76, joradp.dz, HTTP 200). Entry link: Consulate General of Algeria in New York visa page (algeria-cgny.org/visa/, HTTP 200; embwashington.mfa.gov.dz returned HTTP 500). Tipping and tap water left blank (no official ruling verified).
+- **Driving-side gap fill (22 December).** Added sourced right-hand driving line for **Venezuela** (Reglamento de la Ley de Tránsito Terrestre, Gaceta Oficial N° 5.420 Extraordinario, Artículo 232, read from Justia Venezuela PDF). **Still without a driving line (1 sheet):** Egypt (no primary official text verified on this pass).
+- **NOAA URL check.** PRAIA_8589.csv and AlgerDarElBeida_60390.csv both returned HTTP 200.
+- **Mexico hurricane-season story.** Uses NOAA NHC Tropical Cyclone Climatology (1991–2020, nhc.noaa.gov/climo/?text) and the five existing SMN 1991–2020 station files already cited on our Mexico destination sheets (Cancún 23155, Cabo San Lucas 3005, El Cuale / Puerto Vallarta 14339, Tacubaya / Mexico City 9048, Guadalajara 14065).
+- **Photos.** Cape Verde: Palácio da Cultura, Praia, by Xandu, Public domain. Algeria: La baie d'Alger (cropped), by Manini row, CC BY-SA 4.0. Mexico hurricane season: Cancun Strand Luftbild, by dronepicr, CC BY 2.0.
+- **Next country candidates:** Luxembourg (06590), Mongolia, Senegal, Kyrgyzstan.
+- **Search Console** is still not connected, so no query data was used.

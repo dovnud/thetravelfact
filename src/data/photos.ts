@@ -1336,4 +1336,28 @@ export const photos: Record<string, PhotoCredit> = {
     licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
     page: "https://commons.wikimedia.org/wiki/File:Tortuguero_boat_trip.JPG",
   },
+  "cape-verde": {
+    src: "/photos/cape-verde.jpg",
+    alt: "Palácio da Cultura Ildo Lobo in Praia, Cape Verde, a pale yellow colonial-style building with arched balconies",
+    artist: "Xandu",
+    license: "Public domain",
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+    page: "https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio_da_Cultura,_Praia,_Cape_Verde.jpg",
+  },
+  "algeria": {
+    src: "/photos/algeria.jpg",
+    alt: "Panoramic view over the Bay of Algiers and the white hillside buildings of Algeria's capital",
+    artist: "Manini row",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    page: "https://commons.wikimedia.org/wiki/File:La_baie_d%27Alger_(cropped).jpg",
+  },
+  "mexico-hurricane-season": {
+    src: "/photos/mexico-hurricane-season.jpg",
+    alt: "Aerial view of the Caribbean coastline and hotel zone beach strip in Cancún, Mexico",
+    artist: "dronepicr",
+    license: "CC BY 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0",
+    page: "https://commons.wikimedia.org/wiki/File:Cancun_Strand_Luftbild_(22143397586).jpg",
+  },
 };

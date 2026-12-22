@@ -120,7 +120,14 @@
     "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
     "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs"
   },
-  "driving": null,
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "Article 232 of Venezuela's Reglamento de la Ley de Tránsito Terrestre (Gaceta Oficial N° 5.420 Extraordinario) states that the circulation rules channel vehicle traffic to the right of the driver's direction of travel: \"Las normas de circulación establecidas en este Reglamento están dirigidas a canalizar el tránsito de vehículos por la derecha del sentido de la marcha del conductor.\" Article 258(1) sets overtaking to the left on all road types. Read from the Justia Venezuela copy on 22 December 2026.",
+    "asOf": "2026-12-22",
+    "sourceTitle": "Reglamento de la Ley de Tránsito Terrestre (Gaceta Oficial N° 5.420 Extraordinario), Artículo 232",
+    "sourceUrl": "https://docs.venezuela.justia.com/federales/reglamentos/reglamento-de-la-ley-de-transito-terrestre.pdf"
+  },
   "tipping": null,
   "water": {
     "label": "Tap water",
