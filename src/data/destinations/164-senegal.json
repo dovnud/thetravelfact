@@ -1,0 +1,230 @@
+{
+  "order": 164,
+  "id": "senegal",
+  "kind": "country",
+  "name": "Senegal",
+  "countrySlug": "senegal",
+  "countryName": "Senegal",
+  "path": "/senegal/",
+  "dek": "Dakar, WMO 61641, at 24.49 m on the Atlantic coast. Dry weather from November to June, a rainy season peaking at 165.6 mm in August, average highs from 25.0 °C to 31.3 °C, and the CFA franc BCEAO.",
+  "paragraphs": [
+    "The reference station is Dakar, WMO 61641, height 24.49 m, at 14|43|48|N, 017|30|00|W, as the file prints it, on the Atlantic coast. Precipitation, rain days of 1 mm or more, daily maximum temperature, and daily minimum temperature are each built from 30 years of observations in every month. The file prints no sunshine row.",
+    "Dakar has a long dry season and a short rainy one. From November to May, monthly precipitation stays between 0.0 mm and 1.2 mm, and April and May print 0. June brings 7.0 mm. Rain then arrives in earnest: 52.8 mm in July, 165.6 mm in August, 138.4 mm in September, and 26.3 mm in October. Annual precipitation is 392.5 mm across 26.8 rain days, and August alone averages 9.8 of those days. Average highs range from 25.0 °C in April to 31.3 °C in October, with average lows from 18.0 °C in February to 25.5 °C in October. Under our month-list rule (average high 20–30 °C and precipitation under 100 mm), seven months pass: January through June, and December. July and November miss because average highs sit just above 30 °C; August, September, and October are also above 30 °C, and August and September exceed 100 mm."
+  ],
+  "season": [],
+  "climate": {
+    "caption": "Reference station: Dakar, WMO 61641, at 24.49 m, on the Atlantic coast. The table is Dakar's, not a national average.",
+    "stationName": "Dakar",
+    "stationId": "WMO 61641",
+    "period": "1991-2020",
+    "elevation": "24.49 m",
+    "latitude": "14|43|48|N",
+    "longitude": "017|30|00|W",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "25.9",
+        "low": "18.6",
+        "rain": "1.2",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "25.2",
+        "low": "18.0",
+        "rain": "0.4",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "25.2",
+        "low": "18.4",
+        "rain": "0.1",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "25.0",
+        "low": "19.1",
+        "rain": "0.0",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "26.2",
+        "low": "20.7",
+        "rain": "0.0",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "28.7",
+        "low": "23.6",
+        "rain": "7.0",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "30.1",
+        "low": "25.2",
+        "rain": "52.8",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "30.5",
+        "low": "25.4",
+        "rain": "165.6",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "30.9",
+        "low": "25.2",
+        "rain": "138.4",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "31.3",
+        "low": "25.5",
+        "rain": "26.3",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "30.1",
+        "low": "23.5",
+        "rain": "0.3",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "27.9",
+        "low": "21.0",
+        "rain": "0.4",
+        "precip": null
+      }
+    ],
+    "note": "World Meteorological Organization 1991–2020 climatological standard normals, distributed by NOAA NCEI. Monthly values are copied as printed; whole-number values such as 0 are shown as 0.0. Precipitation, rain days (26.8 per year), daily maximum temperature, and daily minimum temperature each report 30 years in every month. The file prints no sunshine row.",
+    "sourceTitle": "WMO climate normals 1991-2020, Dakar (61641)",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-1-WMO-Normals-9120/Senegal/CSV/Dakar_61641.csv",
+    "asOf": "2026-12-23"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Types C, D, E and K, 230 V, 50 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026, gives Senegal 230 V, 50 Hz, with plug types C, D, E, K. Read on 23 December 2026.",
+    "asOf": "2026-12-23",
+    "sources": [
+      {
+        "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+        "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs",
+        "asOf": "2026-12-23"
+      }
+    ]
+  },
+  "driving": null,
+  "tipping": null,
+  "water": null,
+  "currency": {
+    "label": "Currency",
+    "value": "CFA Franc BCEAO (XOF)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives Senegal the currency name CFA Franc BCEAO and the code XOF, with 0 decimal places.",
+    "asOf": "2026-12-23",
+    "sources": [
+      {
+        "sourceTitle": "ISO 4217 currency list (SIX)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2026-12-23"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "Africa/Dakar",
+    "detail": "IANA's zone.tab gives Senegal one row, Africa/Dakar. zone1970.tab puts Senegal on the Africa/Abidjan row it shares with Côte d'Ivoire, Burkina Faso, Ghana, Gambia, Guinea, Iceland, Mali, Mauritania, Saint Helena, Sierra Leone and Togo. The sheet prints the zone.tab name. Read on 23 December 2026.",
+    "asOf": "2026-12-23",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-23"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-23"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Ministry of Foreign Affairs of Senegal, visa application page",
+    "url": "https://www.diplomatie.gouv.sn/demande-de-visa",
+    "note": "The Senegalese foreign ministry's visa application page. We do not restate who needs a visa, which depends on your passport; check the ministry page before travel.",
+    "asOf": "2026-12-23"
+  },
+  "bestTime": {
+    "summary": "Seven months pass our month-list rule (average high 20–30 °C and under 100 mm) at Dakar (WMO 61641): January through June, and December. November to May is almost rainless (0.0 to 1.2 mm a month). The rainy season peaks in August (165.6 mm) and September (138.4 mm), and July through November average above 30 °C.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 25.9 °C, low 18.6 °C, 1.2 mm. 0.1 days of 1 mm or more. Passes our month-list rule."
+      },
+      {
+        "month": "February",
+        "note": "Average high 25.2 °C, low 18.0 °C, 0.4 mm. 0.2 days of 1 mm or more. Passes our month-list rule."
+      },
+      {
+        "month": "March",
+        "note": "Average high 25.2 °C, low 18.4 °C, 0.1 mm. 0.1 days of 1 mm or more. Passes our month-list rule."
+      },
+      {
+        "month": "April",
+        "note": "Average high 25.0 °C, low 19.1 °C, 0.0 mm. 0.0 days of 1 mm or more. Passes our month-list rule."
+      },
+      {
+        "month": "May",
+        "note": "Average high 26.2 °C, low 20.7 °C, 0.0 mm. 0.0 days of 1 mm or more. Passes our month-list rule."
+      },
+      {
+        "month": "June",
+        "note": "Average high 28.7 °C, low 23.6 °C, 7.0 mm. 0.6 days of 1 mm or more. Passes our month-list rule."
+      },
+      {
+        "month": "July",
+        "note": "Average high 30.1 °C, low 25.2 °C, 52.8 mm. 4.2 days of 1 mm or more. Fails our month-list rule on temperature (above 30 °C)."
+      },
+      {
+        "month": "August",
+        "note": "Average high 30.5 °C, low 25.4 °C, 165.6 mm. 9.8 days of 1 mm or more. Fails our month-list rule on temperature (above 30 °C) and rain (100 mm or more)."
+      },
+      {
+        "month": "September",
+        "note": "Average high 30.9 °C, low 25.2 °C, 138.4 mm. 9.2 days of 1 mm or more. Fails our month-list rule on temperature (above 30 °C) and rain (100 mm or more)."
+      },
+      {
+        "month": "October",
+        "note": "Average high 31.3 °C, low 25.5 °C, 26.3 mm. 2.4 days of 1 mm or more. Fails our month-list rule on temperature (above 30 °C)."
+      },
+      {
+        "month": "November",
+        "note": "Average high 30.1 °C, low 23.5 °C, 0.3 mm. 0.1 days of 1 mm or more. Fails our month-list rule on temperature (above 30 °C)."
+      },
+      {
+        "month": "December",
+        "note": "Average high 27.9 °C, low 21.0 °C, 0.4 mm. 0.1 days of 1 mm or more. Passes our month-list rule."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Dakar (61641)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-1-WMO-Normals-9120/Senegal/CSV/Dakar_61641.csv",
+        "asOf": "2026-12-23"
+      }
+    ],
+    "asOf": "2026-12-23"
+  }
+}

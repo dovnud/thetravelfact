@@ -1360,4 +1360,28 @@ export const photos: Record<string, PhotoCredit> = {
     licenseUrl: "https://creativecommons.org/licenses/by/2.0",
     page: "https://commons.wikimedia.org/wiki/File:Cancun_Strand_Luftbild_(22143397586).jpg",
   },
+  "senegal": {
+    src: "/photos/senegal.jpg",
+    alt: "Old colonial houses and a small church on the rocky shore of Gorée Island, Senegal, seen across blue water",
+    artist: "Warren McKenzie",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    page: "https://commons.wikimedia.org/wiki/File:Goree-island-senegal.png",
+  },
+  "luxembourg": {
+    src: "/photos/luxembourg.jpg",
+    alt: "View over the Grund district of Luxembourg City, with old stone fortification walls, a bridge crowded with visitors, and houses along the river in the valley below",
+    artist: "Flocci Nivis",
+    license: "CC BY 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/4.0",
+    page: "https://commons.wikimedia.org/wiki/File:20180901_Grund_Luxembourg_City_03.jpg",
+  },
+  "philippines-rainy-season": {
+    src: "/photos/philippines-rainy-season.jpg",
+    alt: "Flooded green rice terraces stepping down the hillsides around a village of thatched and metal-roofed houses in Batad, Banaue, Philippines",
+    artist: "CEphoto, Uwe Aranas",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    page: "https://commons.wikimedia.org/wiki/File:Banaue_Philippines_Batad-Rice-Terraces-02.jpg",
+  },
 };

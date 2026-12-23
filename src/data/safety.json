@@ -2770,5 +2770,57 @@
    "sourceTitle": "GOV.UK FCDO travel advice, Algeria: Getting help",
    "sourceUrl": "https://www.gov.uk/foreign-travel-advice/algeria/getting-help"
   }
+ },
+ "senegal": {
+  "advisory": {
+   "label": "Travel advisory",
+   "value": "Level 1: Exercise Normal Precautions",
+   "detail": "The U.S. Department of State's travel advisory for Senegal is Level 1, \"Exercise Normal Precautions\". The State Department's feed dates this advisory 1 December 2025 and says Senegal is generally a safe destination for travelers. Levels run from 1 (exercise normal precautions) to 4 (do not travel). This summary is taken from the State Department's RSS feed on 23 December 2026.",
+   "asOf": "2026-12-23",
+   "sourceTitle": "U.S. Department of State, Senegal Travel Advisory",
+   "sourceUrl": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.sen.html"
+  },
+  "health": {
+   "label": "Health and vaccines",
+   "value": "Routine shots, plus Hepatitis A, Hepatitis B, Typhoid, Malaria pills, Yellow fever",
+   "detail": "Hepatitis A vaccine is recommended for unvaccinated travelers one year old or older going to Senegal. Hepatitis B vaccine is recommended for unvaccinated travelers of all ages. Typhoid vaccine is recommended for most travelers. CDC recommends that travelers going to Senegal take prescription medicine to prevent malaria. CDC recommends yellow fever vaccine for all travelers aged 9 months or older; it is not required for direct travel from the United States, but travelers aged 9 months or older arriving from countries with risk of yellow fever transmission must show proof of vaccination. Meningococcal vaccine is recommended for travelers 2 months or older going to areas of Senegal in the meningitis belt during the dry season (roughly December to June). Dogs infected with rabies are commonly found in Senegal. Travel health notices on the page: Diphtheria in Africa (Level 1, updated December 8, 2026); Multidrug-Resistant Typhoid Fever in Senegal (November 18, 2026); Global Measles (May 28, 2025). Short summary of CDC's traveler page, last reviewed December 8, 2026, not medical advice; CDC advises seeing a doctor at least a month before travel.",
+   "asOf": "2026-12-23",
+   "sourceTitle": "CDC Travelers' Health, Senegal",
+   "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/senegal"
+  },
+  "emergency": {
+   "label": "Emergency numbers",
+   "value": "Ambulance 15 · Fire 18 · Police 17",
+   "detail": "The UK Foreign, Commonwealth & Development Office's travel advice for Senegal, under Emergency services, lists ambulance 15, fire 18, and police 17, and says to call 123 for the military police, who may be more responsive in the countryside. Read on 23 December 2026.",
+   "asOf": "2026-12-23",
+   "sourceTitle": "GOV.UK FCDO travel advice, Senegal: Getting help",
+   "sourceUrl": "https://www.gov.uk/foreign-travel-advice/senegal/getting-help"
+  }
+ },
+ "luxembourg": {
+  "advisory": {
+   "label": "Travel advisory",
+   "value": "Level 1: Exercise Normal Precautions",
+   "detail": "The U.S. Department of State's travel advisory for Luxembourg is Level 1, \"Exercise Normal Precautions\". The State Department's feed dates this advisory 8 April 2026 and says Luxembourg is generally a safe destination for travelers, noting that petty crime can occur, especially in popular tourist locations, and that most crimes against foreigners are crimes of opportunity such as purse snatching and pickpocketing. Levels run from 1 (exercise normal precautions) to 4 (do not travel). This summary is taken from the State Department's RSS feed on 23 December 2026.",
+   "asOf": "2026-12-23",
+   "sourceTitle": "U.S. Department of State, Luxembourg Travel Advisory",
+   "sourceUrl": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lux.html"
+  },
+  "health": {
+   "label": "Health and vaccines",
+   "value": "Routine shots, plus Hepatitis A (consider), Hepatitis B",
+   "detail": "CDC says to consider hepatitis A vaccine for most travelers, and recommends it for higher-risk activities such as visiting smaller cities, villages or rural areas, or eating street food. Hepatitis B vaccine is recommended for unvaccinated travelers of all ages traveling to Luxembourg. CDC does not recommend yellow fever vaccine for Luxembourg, and no proof is required. Dogs infected with rabies are not commonly found in Luxembourg. The page lists no typhoid line. Short summary of CDC's traveler page, last reviewed August 25, 2026, not medical advice; CDC advises seeing a doctor at least a month before travel.",
+   "asOf": "2026-12-23",
+   "sourceTitle": "CDC Travelers' Health, Luxembourg",
+   "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/luxembourg"
+  },
+  "emergency": {
+   "label": "Emergency numbers",
+   "value": "Ambulance 112 · Fire 112 · Police 113",
+   "detail": "The UK Foreign, Commonwealth & Development Office's travel advice for Luxembourg, under Emergency services, lists ambulance 112, fire 112, and police 113. Read on 23 December 2026.",
+   "asOf": "2026-12-23",
+   "sourceTitle": "GOV.UK FCDO travel advice, Luxembourg: Getting help",
+   "sourceUrl": "https://www.gov.uk/foreign-travel-advice/luxembourg/getting-help"
+  }
  }
 }

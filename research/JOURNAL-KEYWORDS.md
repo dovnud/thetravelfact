@@ -879,3 +879,37 @@ Why: KD 0 informational cluster that pairs official NOAA NHC 1991–2020 Atlanti
 ### Site unit, 22 December 2026
 
 Filled the sourced right-hand driving line for **Venezuela** (Reglamento de la Ley de Tránsito Terrestre, Gaceta Oficial N° 5.420 Extraordinario, Art. 232). One sheet remains without a sourced driving line (**Egypt**).
+
+### Country candidates pull, 23 December 2026
+
+Pulled 23 December 2026 from DataForSEO Labs google/keyword_overview/live (US, English, 28 country keywords, cost $0.01536).
+
+| Country | Country vol | NOAA NCEI 1991–2020 check |
+|---|---:|---|
+| Senegal | 246,000 | Dakar (61641) complete |
+| Luxembourg | 201,000 | Luxembourg (06590) complete, with sunshine |
+| Mongolia | 201,000 | Not opened yet |
+| Kyrgyzstan | 201,000 | Not opened yet |
+| Moldova | 135,000 | Not opened yet |
+| Brunei | 90,500 | Not opened yet |
+| Zambia | 74,000 | Not opened yet |
+
+Related terms in the second pull: senegal weather 720 (KD 0), best time to visit senegal 170 (KD 0), luxembourg weather 2,400 (KD 3), best time to visit luxembourg 70 (KD 0).
+
+**Picks: Senegal and Luxembourg.** Highest unbuilt demand among the candidates with complete NOAA NCEI 1991–2020 station files already opened: Dakar (WMO 61641) and Luxembourg (WMO 06590).
+
+**Next country candidates:** Mongolia, Kyrgyzstan, Moldova, Brunei, Zambia.
+
+### Story pick, 23 December 2026
+
+Second pull: 51 keywords, cost $0.01788. Day total: $0.03324.
+
+27. **rainy season in philippines** — 1,600, KD 8, informational. URL: /journal/rainy-season-in-the-philippines/.
+
+Other story candidates (US English, 23 December 2026): rainy season in vietnam 2,400 (KD 6), rainy season in bali 1,600 (KD 0), bali rainy season 1,600 (KD 0), rainy season in hawaii 5,400 (KD 2), monsoon season in thailand 4,400 (KD 7), rainy season in india 1,900 (KD 9), monsoon season in india 1,900 (KD 33).
+
+Why: low-KD informational query that pairs fourteen NOAA NCEI 1991–2020 Philippines station files with our Philippines sheet, showing the west-coast dry winter against the east-coast wet winter, and links into the Southeast Asia sheets and month lists.
+
+### Site unit, 23 December 2026
+
+Filled the sourced right-hand driving line for **Egypt** (Egyptian Traffic Portal, Ministry of Interior). No sheet remains without a sourced driving line.

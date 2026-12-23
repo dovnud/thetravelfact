@@ -1,0 +1,249 @@
+{
+  "order": 165,
+  "id": "luxembourg",
+  "kind": "country",
+  "name": "Luxembourg",
+  "countrySlug": "luxembourg",
+  "countryName": "Luxembourg",
+  "path": "/luxembourg/",
+  "dek": "Luxembourg, WMO 06590, at 376 m. Rain spread across the year (49.4 mm in April to 89.5 mm in December), summer highs of 21.7 °C to 23.9 °C, right-hand traffic, drinkable tap water, and the euro.",
+  "paragraphs": [
+    "The reference station is Luxembourg, WMO 06590, height 376 m, at 49|37|33.9|N, 6|12|12.5|E, as the file prints it. Precipitation, rain days of 1 mm or more, daily maximum temperature, daily minimum temperature, and sunshine duration are each built from 30 years of observations in every month.",
+    "Rain in Luxembourg is spread fairly evenly through the year. The driest month is April, at 49.4 mm, and the wettest is December, at 89.5 mm; no month reaches 100 mm. The year totals 831.3 mm across 124.3 rain days, from 8.6 days in September to 13.1 in December. Average highs run from 3.8 °C in January to 23.9 °C in July, and average lows from -1.0 °C in January to 13.8 °C in July. Sunshine totals 1,802.9 hours a year, from 41.9 hours in December to 257.6 hours in July. Under our month-list rule (average high 20–30 °C and precipitation under 100 mm), three months pass: June, July, and August. September misses narrowly, with an average high of 19.0 °C, and October through May are cooler still."
+  ],
+  "season": [],
+  "climate": {
+    "caption": "Reference station: Luxembourg, WMO 06590, at 376 m. The table is this station's, not a national average.",
+    "stationName": "Luxembourg",
+    "stationId": "WMO 06590",
+    "period": "1991-2020",
+    "elevation": "376 m",
+    "latitude": "49|37|33.9|N",
+    "longitude": "6|12|12.5|E",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "3.8",
+        "low": "-1.0",
+        "rain": "71.5",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "5.2",
+        "low": "-0.7",
+        "rain": "59.5",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "9.8",
+        "low": "2.0",
+        "rain": "56.6",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "14.4",
+        "low": "5.1",
+        "rain": "49.4",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "18.4",
+        "low": "8.7",
+        "rain": "73.3",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "21.7",
+        "low": "11.8",
+        "rain": "73.0",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "23.9",
+        "low": "13.8",
+        "rain": "72.1",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "23.5",
+        "low": "13.6",
+        "rain": "71.9",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "19.0",
+        "low": "10.3",
+        "rain": "66.6",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "13.5",
+        "low": "6.6",
+        "rain": "76.2",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "7.7",
+        "low": "2.8",
+        "rain": "71.7",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "4.5",
+        "low": "0.0",
+        "rain": "89.5",
+        "precip": null
+      }
+    ],
+    "note": "World Meteorological Organization 1991–2020 climatological standard normals, distributed by NOAA NCEI. Monthly values are copied as printed. Precipitation, rain days (124.3 per year), daily maximum temperature, daily minimum temperature, and sunshine duration (1,802.9 hours per year) each report 30 years in every month.",
+    "sourceTitle": "WMO climate normals 1991-2020, Luxembourg (06590)",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-6-WMO-Normals-9120/Luxembourg/CSV/Luxembourg_06590.csv",
+    "asOf": "2026-12-23"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Types C and F, 230 V, 50 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026, gives Luxembourg 230 V, 50 Hz, with plug types C, F. Read on 23 December 2026.",
+    "asOf": "2026-12-23",
+    "sources": [
+      {
+        "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+        "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs",
+        "asOf": "2026-12-23"
+      }
+    ]
+  },
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "Article 118(1)(a) of Luxembourg's Code de la route, in the section \"Du sens de la circulation\", states that in normal driving drivers must keep close to the right edge of the carriageway: \"Les conducteurs doivent circuler, en marche normale, près du bord droit de la chaussée autant que le leur permet l'état ou le profil de celle-ci.\" Read from the consolidated text published as Mémorial A 673 of 28 July 2017 on Legilux, on 23 December 2026.",
+    "asOf": "2026-12-23",
+    "sourceTitle": "Legilux, Code de la route (consolidated, Mémorial A 673 of 28 July 2017), Article 118(1)(a)",
+    "sourceUrl": "https://legilux.public.lu/eli/etat/leg/code/route/20170801"
+  },
+  "tipping": null,
+  "water": {
+    "label": "Tap water",
+    "value": "Drinkable",
+    "detail": "The practical-information page of Visit Luxembourg, the Luxembourg City Tourist Office site, says under Drinking water: \"Tap water from is drinkable in Luxembourg.\" The sentence is quoted as printed, including the stray word \"from\". Read on 23 December 2026.",
+    "asOf": "2026-12-23",
+    "sources": [
+      {
+        "sourceTitle": "Visit Luxembourg, Practical information about Luxembourg",
+        "sourceUrl": "https://www.visitluxembourg.com/plan-your-stay/practical-information",
+        "asOf": "2026-12-23"
+      }
+    ]
+  },
+  "currency": {
+    "label": "Currency",
+    "value": "Euro (EUR)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives Luxembourg the currency name Euro and the code EUR, with 2 decimal places.",
+    "asOf": "2026-12-23",
+    "sources": [
+      {
+        "sourceTitle": "ISO 4217 currency list (SIX)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2026-12-23"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "Europe/Luxembourg",
+    "detail": "IANA's zone.tab gives Luxembourg one row, Europe/Luxembourg. zone1970.tab puts Luxembourg on the Europe/Brussels row it shares with Belgium and the Netherlands. The sheet prints the zone.tab name. Read on 23 December 2026.",
+    "asOf": "2026-12-23",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-23"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-23"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Guichet.lu, the Luxembourg government's citizen portal",
+    "url": "https://guichet.public.lu/en/citoyens/immigration/visite.html",
+    "note": "The government portal's page \"Visiting Luxembourg (up to 90 days)\". We do not restate who needs a visa, which depends on your passport; check the portal before travel.",
+    "asOf": "2026-12-23"
+  },
+  "bestTime": {
+    "summary": "Three months pass our month-list rule (average high 20–30 °C and under 100 mm) at Luxembourg (WMO 06590): June, July, and August, with average highs of 21.7 °C, 23.9 °C and 23.5 °C. No month reaches 100 mm of precipitation. September's average high is 19.0 °C, just under the 20 °C floor, and October through May are cooler.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 3.8 °C, low -1.0 °C, 71.5 mm. 11.7 days of 1 mm or more. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "February",
+        "note": "Average high 5.2 °C, low -0.7 °C, 59.5 mm. 10.3 days of 1 mm or more. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "March",
+        "note": "Average high 9.8 °C, low 2.0 °C, 56.6 mm. 10.3 days of 1 mm or more. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "April",
+        "note": "Average high 14.4 °C, low 5.1 °C, 49.4 mm. 8.7 days of 1 mm or more. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "May",
+        "note": "Average high 18.4 °C, low 8.7 °C, 73.3 mm. 10.0 days of 1 mm or more. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "June",
+        "note": "Average high 21.7 °C, low 11.8 °C, 73.0 mm. 9.9 days of 1 mm or more. Passes our month-list rule."
+      },
+      {
+        "month": "July",
+        "note": "Average high 23.9 °C, low 13.8 °C, 72.1 mm. 9.9 days of 1 mm or more. Passes our month-list rule."
+      },
+      {
+        "month": "August",
+        "note": "Average high 23.5 °C, low 13.6 °C, 71.9 mm. 9.2 days of 1 mm or more. Passes our month-list rule."
+      },
+      {
+        "month": "September",
+        "note": "Average high 19.0 °C, low 10.3 °C, 66.6 mm. 8.6 days of 1 mm or more. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "October",
+        "note": "Average high 13.5 °C, low 6.6 °C, 76.2 mm. 10.4 days of 1 mm or more. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "November",
+        "note": "Average high 7.7 °C, low 2.8 °C, 71.7 mm. 12.2 days of 1 mm or more. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "December",
+        "note": "Average high 4.5 °C, low 0.0 °C, 89.5 mm. 13.1 days of 1 mm or more. Fails our month-list rule on temperature (below 20 °C)."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Luxembourg (06590)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-6-WMO-Normals-9120/Luxembourg/CSV/Luxembourg_06590.csv",
+        "asOf": "2026-12-23"
+      }
+    ],
+    "asOf": "2026-12-23"
+  }
+}

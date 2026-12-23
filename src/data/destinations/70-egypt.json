@@ -8,7 +8,7 @@
   "path": "/egypt/",
   "dek": "Cairo (A.P.), WMO 62366. Rain is close to zero most months.",
   "paragraphs": [
-    "The reference station is Cairo (A.P.), WMO 62366, height 64.12 m. The Egyptian submission also has Luxor, Aswan, Hurghada, Sharm El Sheikh, and Alexandria; none were averaged in. The file prints values to two decimals, and they are shown that way. No official driving-side or tipping source for Egypt was found on this pass, so those lines are missing.",
+    "The reference station is Cairo (A.P.), WMO 62366, height 64.12 m. The Egyptian submission also has Luxor, Aswan, Hurghada, Sharm El Sheikh, and Alexandria; none were averaged in. The file prints values to two decimals, and they are shown that way. No official tipping source for Egypt was found, so that line is missing.",
     "The highest average high in the table is 35 °C, in July. The lowest average low is 10.08 °C, in January. The wettest month by the precipitation column is March, at 6.28 mm, and the driest is June, July, August, and September, at 0 mm."
   ],
   "climate": {
@@ -120,7 +120,26 @@
     "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
     "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs"
   },
-  "driving": null,
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "The official Egyptian Traffic Portal of the Ministry of Interior, on its definitions page for the Interior Minister's decision, defines traffic direction as \"The right side of the road in the same direction where the vehicle or the pedestrian are proceeding\". The portal's FAQ page says \"Every driver must stick to the right lane\". Both pages were checked on 23 December 2026.",
+    "asOf": "2026-12-23",
+    "sourceTitle": "Egyptian Traffic Portal (Ministry of Interior), Definitions, Interior Minister Decision",
+    "sourceUrl": "https://traffic.moi.gov.eg/English/OurServices/InfoServices/InteriorMinisterDecision/Pages/Definitions.aspx",
+    "sources": [
+      {
+        "sourceTitle": "Egyptian Traffic Portal (Ministry of Interior), Definitions, Interior Minister Decision",
+        "sourceUrl": "https://traffic.moi.gov.eg/English/OurServices/InfoServices/InteriorMinisterDecision/Pages/Definitions.aspx",
+        "asOf": "2026-12-23"
+      },
+      {
+        "sourceTitle": "Egyptian Traffic Portal (Ministry of Interior), FAQ",
+        "sourceUrl": "https://traffic.moi.gov.eg/English/pages/faq.aspx",
+        "asOf": "2026-12-23"
+      }
+    ]
+  },
   "tipping": null,
   "water": {
     "label": "Tap water",
