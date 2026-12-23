@@ -1,0 +1,292 @@
+---
+import Base from "../layouts/Base.astro";
+import { destinations } from "../lib/destinations";
+import { MONTHS, RULE, monthPath, monthSlug, picksFor, unrated } from "../lib/months";
+import { stories, storyPath } from "../lib/journal";
+
+// The picker runs on the same numbers the sheets print. Nothing here is new data:
+// each line is one sheet's own climate table, read at build time.
+const data = destinations.map((d) => ({
+  n: d.name,
+  c: d.kind === "country" ? (d.sheetLabel ?? "Country sheet") : d.countryName,
+  p: d.path,
+  s: d.climate.stationName,
+  per: d.climate.period,
+  o: d.order,
+  m: MONTHS.map((_, i) => {
+    const mo = d.climate.months[i];
+    if (!mo || mo.high == null || mo.rain == null) return null;
+    const high = Number(mo.high);
+    const rain = Number(mo.rain);
+    if (!Number.isFinite(high) || !Number.isFinite(rain)) return null;
+    return [high, mo.low == null ? null : Number(mo.low), rain];
+  }),
+}));
+const dataJson = JSON.stringify(data).replace(/<\//g, "<\\/");
+
+// The server-rendered state is January under the house rule, identical to the January list.
+// The script below takes over when a visitor moves a control.
+const startMonth = 0;
+const startPicks = picksFor(startMonth);
+const startMissing = unrated(startMonth);
+const total = destinations.length;
+
+const readNextSlugs = [
+  "warmest-places-in-europe-in-january",
+  "warmest-places-in-europe-in-february",
+  "rainy-season-in-thailand",
+  "rainy-season-in-costa-rica",
+  "hurricane-season-in-mexico",
+  "best-time-to-visit-the-mediterranean",
+];
+const readNext = readNextSlugs
+  .map((slug) => stories.find((s) => s.frontmatter.slug === slug))
+  .filter((s) => s != null);
+
+const title = "Trip picker: where to go, by your weather";
+const description = `Pick a month, set the daytime warmth and the rain you will accept, and the list rebuilds from the sourced station tables behind all ${total} sheets. Every line links to its sheet.`;
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ItemList",
+      name: "Trip picker: sheets that pass the house rule in January",
+      itemListElement: startPicks.map((p, i) => ({ "@type": "ListItem", position: i + 1, name: p.d.name, url: new URL(p.d.path, "https://thetravelfact.com").href })),
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://thetravelfact.com/" },
+        { "@type": "ListItem", position: 2, name: "Trip picker", item: "https://thetravelfact.com/trip-picker/" },
+      ],
+    },
+  ],
+};
+---
+
+<Base title={title} description={description} jsonLd={jsonLd}>
+  <article class="shell page prose hub" data-pagefind-body data-pagefind-meta="country:Tool">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true"> / </span><span>Trip picker</span></nav>
+    <p class="eyebrow">Tool</p>
+    <h1 data-pagefind-meta="title" data-pagefind-weight="10">The trip picker</h1>
+    <p class="dek">Pick a month. Set the warmth and the rain you will accept. The list rebuilds from the same station tables as the sheets, and every line links to its sheet.</p>
+
+    <div class="picker-controls">
+      <h2>Your limits</h2>
+      <ul class="month-links" id="pk-months">
+        {MONTHS.map((m, i) => (
+          <li><button type="button" data-m={i} aria-pressed={i === startMonth ? "true" : "false"}>{m.slice(0, 3)}</button></li>
+        ))}
+      </ul>
+      <div class="picker-grid">
+        <div class="picker-field">
+          <label for="pk-min">Daytime high, at least <output id="pk-min-out" for="pk-min">{RULE.minHigh} °C</output></label>
+          <input type="range" id="pk-min" min="0" max="35" step="1" value={RULE.minHigh} />
+        </div>
+        <div class="picker-field">
+          <label for="pk-max">Daytime high, at most <output id="pk-max-out" for="pk-max">{RULE.maxHigh} °C</output></label>
+          <input type="range" id="pk-max" min="10" max="42" step="1" value={RULE.maxHigh} />
+        </div>
+        <div class="picker-field">
+          <label for="pk-rain">Rain in the month, under <output id="pk-rain-out" for="pk-rain">{RULE.maxRain} mm</output></label>
+          <input type="range" id="pk-rain" min="20" max="400" step="10" value={RULE.maxRain} />
+        </div>
+      </div>
+      <div class="picker-row">
+        <span class="picker-sort">
+          <label for="pk-sort">Sort</label>
+          <select id="pk-sort">
+            <option value="driest" selected>Driest first</option>
+            <option value="warmest">Warmest first</option>
+            <option value="coolest">Coolest first</option>
+          </select>
+        </span>
+        <ul class="picker-presets" aria-label="Presets">
+          <li><button type="button" data-preset="house">House rule</button></li>
+          <li><button type="button" data-preset="beach">Beach heat</button></li>
+          <li><button type="button" data-preset="mild">Mild and dry</button></li>
+          <li><button type="button" data-preset="cool">Cool escape</button></li>
+        </ul>
+      </div>
+      <p class="note">The house rule is the one the month lists use: average high {RULE.minHigh}–{RULE.maxHigh} °C and under {RULE.maxRain} mm. The presets only move the sliders; nothing is hidden.</p>
+      <noscript><p class="note">The sliders need JavaScript. The same tables, one month at a time under the house rule, are the <a href={monthPath("January")}>month lists</a>.</p></noscript>
+    </div>
+
+    <p class="picker-count" id="pk-count" aria-live="polite"><b>{startPicks.length}</b> of {total} sheets match in {MONTHS[startMonth]}.</p>
+    <div class="table-wrap">
+      <table class="board">
+        <caption id="pk-caption">{MONTHS[startMonth]}: sheets inside the limits, driest first.</caption>
+        <thead>
+          <tr>
+            <th scope="col">Sheet</th>
+            <th scope="col">Country</th>
+            <th scope="col" class="num">High °C</th>
+            <th scope="col" class="num">Low °C</th>
+            <th scope="col" class="num">mm</th>
+            <th scope="col">Station, period</th>
+          </tr>
+        </thead>
+        <tbody id="pk-rows">
+          {startPicks.map((p) => (
+            <tr>
+              <th scope="row"><a href={`${p.d.path}#weather`}>{p.d.name}</a></th>
+              <td>{p.d.kind === "country" ? (p.d.sheetLabel ?? "Country sheet") : p.d.countryName}</td>
+              <td class="num">{p.high}</td>
+              <td class="num">{p.low ?? "–"}</td>
+              <td class="num">{p.rain}</td>
+              <td>{p.d.climate.stationName}, {p.d.climate.period}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p class="note" id="pk-empty" hidden>No sheet passes those limits this month. Loosen one limit, or try the next month.</p>
+
+    <h2>Not rated</h2>
+    <p id="pk-unrated">
+      These sheets have no average high or no precipitation figure for {MONTHS[startMonth]} in their table, so the picker cannot rate them. They are not excluded on merit:{" "}
+      {startMissing.map((d, i) => <>{i > 0 && ", "}<a href={d.path}>{d.name}</a></>)}{startMissing.length === 0 && "none"}.
+    </p>
+
+    <h2>How it works</h2>
+    <p>
+      Every sheet on this site prints one named weather station's climate table, usually the 1991–2020 normal. The picker reads those same tables. When you pick a month and set a warmth band and a rain limit, it lists the sheets whose own table for that month falls inside your limits, and it shows the station and the period next to each line so you can check the source yourself.
+    </p>
+    <p>
+      That is the whole method. We do not add taste, crowds, prices, or events, and no destination pays to be listed. A monthly rain total is an average, not a promise about a particular week, and a station is one point: a coast, a mountain, or the other end of a country can differ. The sheet behind each line carries the rest of the facts for the place: plugs and voltage, driving side, tipping, tap water, currency, and the official entry link.
+    </p>
+    <p>
+      Start with the month you can travel. Set the warmth band to weather you actually enjoy, not weather you can survive. Then set the rain limit: under 100 mm is the house rule, under 60 mm is a dry month almost anywhere, and over 150 mm is a wet season in most of the tropics. If the list comes back empty, loosen one limit at a time; the empty list is also an answer, and the next month over is one click away.
+    </p>
+
+    <h2>The fixed lists</h2>
+    <p>
+      The same tables, one month at a time, under the house rule only. If you want a list you can read without touching a slider, use these.
+    </p>
+    <ul class="month-links">
+      {MONTHS.map((m) => <li><a href={monthPath(m)}>{m}</a></li>)}
+    </ul>
+
+    {readNext.length > 0 && (
+      <>
+        <h2>Read next</h2>
+        <ul class="home-stories">
+          {readNext.map((s) => <li><a href={storyPath(s.frontmatter.slug)}><span class="kicker">{s.frontmatter.kicker}</span> {s.frontmatter.title}</a></li>)}
+        </ul>
+      </>
+    )}
+  </article>
+
+  <script type="application/json" id="pk-data" set:html={dataJson}></script>
+  <script>
+    (function () {
+      var MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+      var data = JSON.parse(document.getElementById("pk-data").textContent);
+      var state = { month: 0, min: 20, max: 30, rain: 100, sort: "driest" };
+      var $ = function (id) { return document.getElementById(id); };
+      var minEl = $("pk-min"), maxEl = $("pk-max"), rainEl = $("pk-rain"), sortEl = $("pk-sort");
+      var monthBtns = Array.prototype.slice.call(document.querySelectorAll("#pk-months button"));
+
+      function clamp(v, lo, hi) { return Math.min(hi, Math.max(lo, v)); }
+
+      function readParams() {
+        var q = new URLSearchParams(window.location.search);
+        var slug = (q.get("month") || "").toLowerCase();
+        MONTHS.forEach(function (m, i) { if (m.toLowerCase() === slug) state.month = i; });
+        if (q.get("min") != null && isFinite(+q.get("min"))) state.min = clamp(+q.get("min"), +minEl.min, +minEl.max);
+        if (q.get("max") != null && isFinite(+q.get("max"))) state.max = clamp(+q.get("max"), +maxEl.min, +maxEl.max);
+        if (q.get("rain") != null && isFinite(+q.get("rain"))) state.rain = clamp(+q.get("rain"), +rainEl.min, +rainEl.max);
+        if (["driest", "warmest", "coolest"].indexOf(q.get("sort")) >= 0) state.sort = q.get("sort");
+      }
+
+      function writeParams() {
+        var q = new URLSearchParams();
+        q.set("month", MONTHS[state.month].toLowerCase());
+        q.set("min", state.min); q.set("max", state.max); q.set("rain", state.rain); q.set("sort", state.sort);
+        window.history.replaceState(null, "", window.location.pathname + "?" + q.toString());
+      }
+
+      function syncControls() {
+        minEl.value = state.min; maxEl.value = state.max; rainEl.value = state.rain; sortEl.value = state.sort;
+        $("pk-min-out").textContent = state.min + " °C";
+        $("pk-max-out").textContent = state.max + " °C";
+        $("pk-rain-out").textContent = state.rain + " mm";
+        monthBtns.forEach(function (b, i) { b.setAttribute("aria-pressed", i === state.month ? "true" : "false"); });
+      }
+
+      function cell(text) { var td = document.createElement("td"); td.textContent = text; return td; }
+
+      function render() {
+        var rows = [], missing = [];
+        data.forEach(function (d) {
+          var m = d.m[state.month];
+          if (!m) { missing.push(d); return; }
+          if (m[0] >= state.min && m[0] <= state.max && m[2] < state.rain) rows.push({ d: d, high: m[0], low: m[1], rain: m[2] });
+        });
+        if (state.sort === "driest") rows.sort(function (a, b) { return a.rain - b.rain || a.d.o - b.d.o; });
+        if (state.sort === "warmest") rows.sort(function (a, b) { return b.high - a.high || a.rain - b.rain || a.d.o - b.d.o; });
+        if (state.sort === "coolest") rows.sort(function (a, b) { return a.high - b.high || a.rain - b.rain || a.d.o - b.d.o; });
+
+        var tbody = $("pk-rows");
+        while (tbody.firstChild) tbody.removeChild(tbody.firstChild);
+        rows.forEach(function (r) {
+          var tr = document.createElement("tr");
+          var th = document.createElement("th");
+          th.setAttribute("scope", "row");
+          var a = document.createElement("a");
+          a.href = r.d.p + "#weather"; a.textContent = r.d.n;
+          th.appendChild(a); tr.appendChild(th);
+          tr.appendChild(cell(r.d.c));
+          var hi = cell(String(r.high)); hi.className = "num"; tr.appendChild(hi);
+          var lo = cell(r.low == null ? "–" : String(r.low)); lo.className = "num"; tr.appendChild(lo);
+          var rn = cell(String(r.rain)); rn.className = "num"; tr.appendChild(rn);
+          tr.appendChild(cell(r.d.s + ", " + r.d.per));
+          tbody.appendChild(tr);
+        });
+
+        $("pk-count").innerHTML = "<b>" + rows.length + "</b> of " + data.length + " sheets match in " + MONTHS[state.month] + ".";
+        var sortWord = state.sort === "driest" ? "driest first" : state.sort === "warmest" ? "warmest first" : "coolest first";
+        $("pk-caption").textContent = MONTHS[state.month] + ": sheets inside the limits, " + sortWord + ".";
+        $("pk-empty").hidden = rows.length > 0;
+
+        var un = $("pk-unrated");
+        while (un.firstChild) un.removeChild(un.firstChild);
+        un.appendChild(document.createTextNode("These sheets have no average high or no precipitation figure for " + MONTHS[state.month] + " in their table, so the picker cannot rate them. They are not excluded on merit: "));
+        if (missing.length === 0) { un.appendChild(document.createTextNode("none.")); }
+        missing.forEach(function (d, i) {
+          if (i > 0) un.appendChild(document.createTextNode(", "));
+          var a = document.createElement("a");
+          a.href = d.p; a.textContent = d.n;
+          un.appendChild(a);
+        });
+        un.appendChild(document.createTextNode("."));
+      }
+
+      function update(write) {
+        state.min = +minEl.value; state.max = +maxEl.value; state.rain = +rainEl.value; state.sort = sortEl.value;
+        syncControls(); render();
+        if (write) writeParams();
+      }
+
+      monthBtns.forEach(function (b, i) {
+        b.addEventListener("click", function () { state.month = i; syncControls(); render(); writeParams(); });
+      });
+      [minEl, maxEl, rainEl].forEach(function (el) { el.addEventListener("input", function () { update(false); }); el.addEventListener("change", function () { update(true); }); });
+      sortEl.addEventListener("change", function () { update(true); });
+
+      var presets = { house: [20, 30, 100], beach: [26, 36, 60], mild: [16, 24, 80], cool: [8, 19, 150] };
+      Array.prototype.forEach.call(document.querySelectorAll("[data-preset]"), function (b) {
+        b.addEventListener("click", function () {
+          var p = presets[b.getAttribute("data-preset")];
+          if (!p) return;
+          minEl.value = p[0]; maxEl.value = p[1]; rainEl.value = p[2];
+          update(true);
+        });
+      });
+
+      readParams();
+      minEl.value = state.min; maxEl.value = state.max; rainEl.value = state.rain; sortEl.value = state.sort;
+      syncControls(); render();
+    })();
+  </script>
+</Base>

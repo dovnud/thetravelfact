@@ -42,6 +42,9 @@ const jsonLd = {
     <p>
       A sheet is listed when its own climate table gives, for {month}, an average daily high from {RULE.minHigh} °C to {RULE.maxHigh} °C, inclusive, and less than {RULE.maxRain} mm in the precipitation or rainfall column. That is the whole rule. We do not add taste, crowds, prices, or events. Each figure is the station named on the linked sheet, usually a 1991–2020 normal; a few sheets use another period, and the sheet says which. A station is one point: a coast, a mountain, or the other end of a country can differ.
     </p>
+    <p>
+      These limits are ours, not yours. The <a href={`/trip-picker/?month=${monthSlug(month)}`}>trip picker</a> runs the same station tables with your own month, warmth and rain limits, and rebuilds the list as you move the sliders.
+    </p>
     <div class="table-wrap">
       <table class="board">
         <caption>{month}: sheets that pass the rule, sorted by precipitation, lowest first.</caption>
