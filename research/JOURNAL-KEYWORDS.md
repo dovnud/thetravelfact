@@ -913,3 +913,25 @@ Why: low-KD informational query that pairs fourteen NOAA NCEI 1991–2020 Philip
 ### Site unit, 23 December 2026
 
 Filled the sourced right-hand driving line for **Egypt** (Egyptian Traffic Portal, Ministry of Interior). No sheet remains without a sourced driving line.
+
+### Country candidates & story pull, 24 December 2026
+
+Pulled 24 December 2026 from DataForSEO Labs google/keyword_overview/live (US, English, 31 keywords, cost $0.01572).
+
+- Country travel terms: moldova weather 1,600 (KD 0), moldova currency 1,300 (KD 0), best time to visit moldova 20; brunei weather 260 (KD 0), best time to visit brunei 40 (KD 0); zambia weather 480 (KD 11), best time to visit zambia 110 (KD 0). Mongolia (mongolia currency 2,900, weather 1,600, best time 590) and Kyrgyzstan (currency 1,600, weather 480, best time 390) were skipped because their WMO 1991–2020 files lack daily max/min temperature rows (and Bishkek lacks precipitation).
+
+**Picks: Moldova and Brunei.** Highest remaining unbuilt country demand with complete 1991–2020 NOAA NCEI station files: Chisinau (WMO 33815) and Brunei Meteorological Observation Station (WMO 96315).
+
+### Story pick, 24 December 2026
+
+28. **rainy season in hawaii** — 5,400, KD 2, informational. URL: /journal/rainy-season-in-hawaii/.
+
+Cluster (US English, 24 December 2026): rainy season in hawaii 5,400 (KD 2), hawaii rainy season 5,400 (KD 6), hawaii wet season 5,400 (KD 7), when is rainy season in hawaii 3,600 (KD 8), kauai rainy season 720 (KD 0), maui rainy season 590 (KD 0), oahu rainy season 390 (KD 0), honolulu rainy season 210 (KD 1), big island rainy season 70 (KD 0), when does it rain in hawaii 70 (KD 10), wettest month in hawaii 30 (KD 0). Total cluster volume: 21,870+/mo, KD 0–10.
+
+Other story candidates logged: rainy season in japan 2,400 (KD 9), japan rainy season 2,400 (KD 11), when is rainy season in japan 1,000 (KD 3), rainy season in bali 1,600 (KD 0), dry season in costa rica 1,300 (KD 12), rainy season in mexico 720 (KD 0).
+
+Why: massive low-KD informational cluster (21,870+/mo) that does not cannibalize /journal/hawaii-hurricane-season/ (summer/autumn hurricanes) or the single-station Hawaii sheet, answered cleanly with ten official 1991–2020 NOAA NCEI stations across Oʻahu, Maui, Kauaʻi, Hawaiʻi Island, and Molokaʻi.
+
+### Site unit, 24 December 2026
+
+Added sourced month-by-month `bestTime` sections to all 6 Spain sheets (**Spain, Barcelona, Madrid, Seville, Mallorca, Valencia**), derived from each sheet's existing 1991–2020 WMO climate table.

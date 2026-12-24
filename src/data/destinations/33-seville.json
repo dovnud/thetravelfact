@@ -171,5 +171,66 @@
     "url": "https://www.exteriores.gob.es/Consulados/londres/en/ServiciosConsulares/Paginas/Consular/Condiciones-de-entrada-en-Espana.aspx",
     "note": "The foreign ministry's consular page on conditions for entry into Spain, dated 26 February 2026 on that page. We do not restate a visa rule.",
     "asOf": "2026-11-15"
+  },
+  "bestTime": {
+    "summary": "5 months pass our month-list rule (average high 20–30 °C and under 100 mm) at Sevilla/San Pablo (WMO 8391): March, April, May, October, November. No month reaches 100 mm of precipitation. June, July, August, September fail on heat (average high above 30 °C), and the remaining months are cooler than 20 °C.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 16.2 °C, low 6.1 °C, 56.3 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "February",
+        "note": "Average high 18.2 °C, low 7.0 °C, 46.2 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "March",
+        "note": "Average high 21.5 °C, low 9.5 °C, 46.9 mm. Passes our month-list rule."
+      },
+      {
+        "month": "April",
+        "note": "Average high 23.7 °C, low 11.5 °C, 54.0 mm. Passes our month-list rule."
+      },
+      {
+        "month": "May",
+        "note": "Average high 27.8 °C, low 14.7 °C, 33.9 mm. Passes our month-list rule."
+      },
+      {
+        "month": "June",
+        "note": "Average high 32.4 °C, low 18.2 °C, 5.8 mm. Fails our month-list rule on temperature (above 30 °C)."
+      },
+      {
+        "month": "July",
+        "note": "Average high 35.7 °C, low 20.4 °C, 0.6 mm. Fails our month-list rule on temperature (above 30 °C)."
+      },
+      {
+        "month": "August",
+        "note": "Average high 35.6 °C, low 20.6 °C, 2.5 mm. Fails our month-list rule on temperature (above 30 °C)."
+      },
+      {
+        "month": "September",
+        "note": "Average high 31.1 °C, low 18.2 °C, 33.1 mm. Fails our month-list rule on temperature (above 30 °C)."
+      },
+      {
+        "month": "October",
+        "note": "Average high 26.0 °C, low 14.7 °C, 75.4 mm. Passes our month-list rule."
+      },
+      {
+        "month": "November",
+        "note": "Average high 20.1 °C, low 10.0 °C, 72.2 mm. Passes our month-list rule."
+      },
+      {
+        "month": "December",
+        "note": "Average high 16.8 °C, low 7.4 °C, 77.2 mm. Fails our month-list rule on temperature (below 20 °C)."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Sevilla/San Pablo (8391)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-6-WMO-Normals-9120/Spain/CSV/SEVILLASANPABLO_8391.csv",
+        "asOf": "2026-11-15"
+      }
+    ],
+    "asOf": "2026-12-24"
   }
 }

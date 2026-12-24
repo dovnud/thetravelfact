@@ -1384,4 +1384,28 @@ export const photos: Record<string, PhotoCredit> = {
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
     page: "https://commons.wikimedia.org/wiki/File:Banaue_Philippines_Batad-Rice-Terraces-02.jpg",
   },
+  "moldova": {
+    src: "/photos/moldova.jpg",
+    alt: "Chișinău City Hall (Consiliul Municipal Chișinău) in Moldova",
+    credit: "Rodion Gavriloi",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    page: "https://commons.wikimedia.org/wiki/File:Consiliul_Municipal_Chi%C8%99in%C4%83u_(cropped).jpg",
+  },
+  "brunei": {
+    src: "/photos/brunei.jpg",
+    alt: "Bandar Seri Begawan waterfront at night in Brunei",
+    credit: "Pangalau",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    page: "https://commons.wikimedia.org/wiki/File:Brunei_Fireworks_%26_Drone_Light_Show_2024_12.jpg",
+  },
+  "hawaii-rainy-season": {
+    src: "/photos/hawaii-rainy-season.jpg",
+    alt: "Green ridges and clouds over Kalalau Valley on the Nā Pali Coast, Kauaʻi, Hawaii",
+    credit: "Dcrjsr",
+    license: "CC BY 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/3.0",
+    page: "https://commons.wikimedia.org/wiki/File:NaPali_overlook_Kalalau_Valley.jpg",
+  },
 };

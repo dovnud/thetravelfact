@@ -1,0 +1,237 @@
+{
+  "order": 167,
+  "id": "brunei",
+  "kind": "country",
+  "name": "Brunei",
+  "countrySlug": "brunei",
+  "countryName": "Brunei",
+  "path": "/brunei/",
+  "dek": "Brunei Meteorological Observation Station, WMO 96315, at 43 m. Equatorial heat and heavy rain all year (3,065.9 mm, 33.0–35.1 °C highs), left-hand traffic, Type G plugs, and the Brunei dollar.",
+  "paragraphs": [
+    "The reference station is Brunei Meteorological Observation Station, WMO 96315, height 43 m, at 04|57|00|N, 114|56|00|E, as the file prints it. Precipitation, rain days of 1 mm or more, daily maximum temperature, daily minimum temperature, and sunshine duration are each built from 30 years of observations in every month. It is the only Brunei Darussalam file in the WMO 1991–2020 collection.",
+    "Brunei is hot and wet year-round. Annual precipitation is 3,065.9 mm across 211.0 rain days. The relatively drier months are February (162.9 mm, 12.0 rain days) and March (143.4 mm, 13.0 rain days), while October through January each exceed 310 mm and peak in December at 358.9 mm across 22.0 rain days. Average highs stay between 33.0 °C in January and 35.1 °C in August, with average lows of 22.1 °C to 22.8 °C. Sunshine totals 2,422.2 hours a year. No month passes our month-list rule (average high 20–30 °C and under 100 mm), because every month exceeds both thresholds."
+  ],
+  "season": [],
+  "climate": {
+    "caption": "Reference station: Brunei Meteorological Observation Station, WMO 96315, at 43 m. The table is this station's, not a national average.",
+    "stationName": "Brunei Meteorological Observation Station",
+    "stationId": "WMO 96315",
+    "period": "1991-2020",
+    "elevation": "43 m",
+    "latitude": "04|57|00|N",
+    "longitude": "114|56|00|E",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "33.0",
+        "low": "22.1",
+        "rain": "320.6",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "33.4",
+        "low": "22.4",
+        "rain": "162.9",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "34.3",
+        "low": "22.7",
+        "rain": "143.4",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "34.5",
+        "low": "22.8",
+        "rain": "241.8",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "34.8",
+        "low": "22.8",
+        "rain": "260.3",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "34.5",
+        "low": "22.6",
+        "rain": "237.7",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "34.7",
+        "low": "22.4",
+        "rain": "241.8",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "35.1",
+        "low": "22.4",
+        "rain": "231.5",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "34.6",
+        "low": "22.3",
+        "rain": "235.1",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "33.9",
+        "low": "22.3",
+        "rain": "313.6",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "33.6",
+        "low": "22.6",
+        "rain": "322.9",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "33.5",
+        "low": "22.5",
+        "rain": "358.9",
+        "precip": null
+      }
+    ],
+    "note": "World Meteorological Organization 1991–2020 climatological standard normals, distributed by NOAA NCEI. Monthly values are copied as printed. Precipitation, rain days (211.0 per year), daily maximum temperature, daily minimum temperature, and sunshine duration (2,422.2 hours per year) each report 30 years in every month.",
+    "sourceTitle": "WMO climate normals 1991-2020, Brunei Meteorological Observation Station (96315)",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-5-WMO-Normals-9120/BruneiDarussalam/CSV/BRUNEI_96315.csv",
+    "asOf": "2026-12-24"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Type G, 240 V, 50 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026 under Brunei Darussalam, gives 240 V, 50 Hz, with plug type G. Read on 24 December 2026.",
+    "asOf": "2026-12-24",
+    "sources": [
+      {
+        "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+        "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs",
+        "asOf": "2026-12-24"
+      }
+    ]
+  },
+  "driving": {
+    "label": "Driving side",
+    "value": "Left",
+    "detail": "Brunei's Land Transport Department (Jabatan Pengangkutan Darat), on its Driving Regulation page, states: \"Brunei traffic rules require all to drive on the left side of the road and overtake on the right.\" Read on 24 December 2026.",
+    "asOf": "2026-12-24",
+    "sourceTitle": "Land Transport Department (JPD), Brunei Darussalam, Driving Regulation",
+    "sourceUrl": "https://www.jpd.gov.bn/driving-regulation/"
+  },
+  "tipping": null,
+  "water": null,
+  "currency": {
+    "label": "Currency",
+    "value": "Brunei Dollar (BND)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives Brunei Darussalam the currency name Brunei Dollar and the code BND, with 2 decimal places.",
+    "asOf": "2026-12-24",
+    "sources": [
+      {
+        "sourceTitle": "ISO 4217 currency list (SIX)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2026-12-24"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "Asia/Brunei",
+    "detail": "IANA's zone.tab gives Brunei one row, Asia/Brunei. zone1970.tab places Brunei on the Asia/Kuching row shared with Sabah and Sarawak in Malaysia. The sheet prints the zone.tab name. Read on 24 December 2026.",
+    "asOf": "2026-12-24",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-24"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-24"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Ministry of Foreign Affairs, Brunei Darussalam",
+    "url": "https://www.mfa.gov.bn/Pages/VisaInformation.aspx",
+    "note": "Official Ministry of Foreign Affairs visa information page for Brunei Darussalam. We do not restate who needs a visa, which depends on your passport; check the ministry page before travel.",
+    "asOf": "2026-12-24"
+  },
+  "bestTime": {
+    "summary": "No month passes our month-list rule (average high 20–30 °C and under 100 mm) at Brunei Meteorological Observation Station (WMO 96315): every month averages 33.0 °C to 35.1 °C by day and receives at least 143.4 mm of precipitation. February (162.9 mm, 12.0 rain days) and March (143.4 mm, 13.0 rain days) are the driest months; October through January are the wettest, peaking in December at 358.9 mm.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 33.0 °C, low 22.1 °C, 320.6 mm across 18.0 rain days. Fails our month-list rule on both temperature (above 30 °C) and precipitation (above 100 mm)."
+      },
+      {
+        "month": "February",
+        "note": "Average high 33.4 °C, low 22.4 °C, 162.9 mm across 12.0 rain days (fewest rain days). Fails our month-list rule on both temperature and precipitation."
+      },
+      {
+        "month": "March",
+        "note": "Average high 34.3 °C, low 22.7 °C, 143.4 mm (driest month) across 13.0 rain days. Fails our month-list rule on both temperature and precipitation."
+      },
+      {
+        "month": "April",
+        "note": "Average high 34.5 °C, low 22.8 °C, 241.8 mm across 16.0 rain days. Fails our month-list rule on both temperature and precipitation."
+      },
+      {
+        "month": "May",
+        "note": "Average high 34.8 °C, low 22.8 °C, 260.3 mm across 18.0 rain days. Fails our month-list rule on both temperature and precipitation."
+      },
+      {
+        "month": "June",
+        "note": "Average high 34.5 °C, low 22.6 °C, 237.7 mm across 17.0 rain days. Fails our month-list rule on both temperature and precipitation."
+      },
+      {
+        "month": "July",
+        "note": "Average high 34.7 °C, low 22.4 °C, 241.8 mm across 17.0 rain days. Fails our month-list rule on both temperature and precipitation."
+      },
+      {
+        "month": "August",
+        "note": "Average high 35.1 °C (warmest month), low 22.4 °C, 231.5 mm across 17.0 rain days. Fails our month-list rule on both temperature and precipitation."
+      },
+      {
+        "month": "September",
+        "note": "Average high 34.6 °C, low 22.3 °C, 235.1 mm across 18.0 rain days. Fails our month-list rule on both temperature and precipitation."
+      },
+      {
+        "month": "October",
+        "note": "Average high 33.9 °C, low 22.3 °C, 313.6 mm across 21.0 rain days. Fails our month-list rule on both temperature and precipitation."
+      },
+      {
+        "month": "November",
+        "note": "Average high 33.6 °C, low 22.6 °C, 322.9 mm across 22.0 rain days. Fails our month-list rule on both temperature and precipitation."
+      },
+      {
+        "month": "December",
+        "note": "Average high 33.5 °C, low 22.5 °C, 358.9 mm (wettest month) across 22.0 rain days. Fails our month-list rule on both temperature and precipitation."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Brunei Meteorological Observation Station (96315)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-5-WMO-Normals-9120/BruneiDarussalam/CSV/BRUNEI_96315.csv",
+        "asOf": "2026-12-24"
+      }
+    ],
+    "asOf": "2026-12-24"
+  }
+}

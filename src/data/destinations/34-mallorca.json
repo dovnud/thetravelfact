@@ -176,5 +176,66 @@
     "url": "https://www.exteriores.gob.es/Consulados/londres/en/ServiciosConsulares/Paginas/Consular/Condiciones-de-entrada-en-Espana.aspx",
     "note": "The foreign ministry's consular page on conditions for entry into Spain, dated 26 February 2026 on that page. We do not restate a visa rule.",
     "asOf": "2026-11-15"
+  },
+  "bestTime": {
+    "summary": "7 months pass our month-list rule (average high 20–30 °C and under 100 mm) at Palma-Puerto (WMO 8301): April, May, June, July, September, October, November. No month reaches 100 mm of precipitation. August fail on heat (average high above 30 °C), and the remaining months are cooler than 20 °C.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 16.5 °C, low 8.9 °C, 44.4 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "February",
+        "note": "Average high 16.5 °C, low 8.7 °C, 36.7 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "March",
+        "note": "Average high 18.3 °C, low 10.2 °C, 29.1 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "April",
+        "note": "Average high 20.3 °C, low 12.4 °C, 37.5 mm. Passes our month-list rule."
+      },
+      {
+        "month": "May",
+        "note": "Average high 23.5 °C, low 15.5 °C, 31.6 mm. Passes our month-list rule."
+      },
+      {
+        "month": "June",
+        "note": "Average high 27.3 °C, low 19.3 °C, 13.9 mm. Passes our month-list rule."
+      },
+      {
+        "month": "July",
+        "note": "Average high 29.9 °C, low 22.1 °C, 5.1 mm. Passes our month-list rule."
+      },
+      {
+        "month": "August",
+        "note": "Average high 30.4 °C, low 22.7 °C, 21.7 mm. Fails our month-list rule on temperature (above 30 °C)."
+      },
+      {
+        "month": "September",
+        "note": "Average high 27.7 °C, low 20.0 °C, 58.2 mm. Passes our month-list rule."
+      },
+      {
+        "month": "October",
+        "note": "Average high 24.4 °C, low 16.8 °C, 72.6 mm. Passes our month-list rule."
+      },
+      {
+        "month": "November",
+        "note": "Average high 20.1 °C, low 12.6 °C, 67.8 mm. Passes our month-list rule."
+      },
+      {
+        "month": "December",
+        "note": "Average high 17.5 °C, low 10.1 °C, 49.3 mm. Fails our month-list rule on temperature (below 20 °C)."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Palma-Puerto (8301)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-6-WMO-Normals-9120/Spain/CSV/PALMAPUERTO_8301.csv",
+        "asOf": "2026-11-15"
+      }
+    ],
+    "asOf": "2026-12-24"
   }
 }

@@ -2822,5 +2822,57 @@
    "sourceTitle": "GOV.UK FCDO travel advice, Luxembourg: Getting help",
    "sourceUrl": "https://www.gov.uk/foreign-travel-advice/luxembourg/getting-help"
   }
+ },
+ "moldova": {
+  "advisory": {
+   "label": "Travel advisory",
+   "value": "Level 2: Exercise Increased Caution",
+   "detail": "The U.S. Department of State's travel advisory for Moldova is Level 2, \"Exercise Increased Caution\" (dated 7 July 2026 in the State Department feed), citing unexploded ordnance (UXO), ongoing security threats related to Russia's war against Ukraine, and increased risk in some areas. Levels run from 1 (exercise normal precautions) to 4 (do not travel). This summary is taken from the State Department's RSS feed on 24 December 2026.",
+   "asOf": "2026-12-24",
+   "sourceTitle": "U.S. Department of State, Moldova Travel Advisory",
+   "sourceUrl": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.mda.html"
+  },
+  "health": {
+   "label": "Health and vaccines",
+   "value": "Routine shots, plus Hepatitis A, Hepatitis B; Tick-borne Encephalitis for rural/outdoor exposure",
+   "detail": "CDC recommends hepatitis A vaccine for unvaccinated travelers aged 1 year or older and hepatitis B vaccine for unvaccinated travelers of all ages going to Moldova, plus tick-borne encephalitis vaccine for travelers with extensive outdoor tick exposure. Rabies is sometimes found in dogs and some terrestrial wildlife. Yellow fever vaccine is not recommended and not required. The page lists no typhoid line. Short summary of CDC's traveler page, last reviewed August 25, 2026, not medical advice; CDC advises seeing a doctor at least a month before travel.",
+   "asOf": "2026-12-24",
+   "sourceTitle": "CDC Travelers' Health, Moldova",
+   "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/moldova"
+  },
+  "emergency": {
+   "label": "Emergency numbers",
+   "value": "112 (ambulance, fire, police)",
+   "detail": "The UK Foreign, Commonwealth & Development Office's travel advice for Moldova, under Emergency services, lists 112 for ambulance, fire, and police. Read on 24 December 2026.",
+   "asOf": "2026-12-24",
+   "sourceTitle": "GOV.UK FCDO travel advice, Moldova: Getting help",
+   "sourceUrl": "https://www.gov.uk/foreign-travel-advice/moldova/getting-help"
+  }
+ },
+ "brunei": {
+  "advisory": {
+   "label": "Travel advisory",
+   "value": "Level 1: Exercise Normal Precautions",
+   "detail": "The U.S. Department of State's travel advisory for Brunei is Level 1, \"Exercise Normal Precautions\" (dated 14 May 2026 in the State Department feed), stating that Brunei is generally a safe destination for travelers while noting that emergency medical response times may be limited in rural areas. Levels run from 1 (exercise normal precautions) to 4 (do not travel). This summary is taken from the State Department's RSS feed on 24 December 2026.",
+   "asOf": "2026-12-24",
+   "sourceTitle": "U.S. Department of State, Brunei Travel Advisory",
+   "sourceUrl": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.brn.html"
+  },
+  "health": {
+   "label": "Health and vaccines",
+   "value": "Routine shots, plus Hepatitis A (consider), Hepatitis B; Typhoid & Japanese Encephalitis for longer/rural stays",
+   "detail": "CDC says to consider hepatitis A vaccine for most travelers (recommended for rural areas or street food) and recommends hepatitis B vaccine for unvaccinated travelers of all ages going to Brunei. CDC recommends Japanese encephalitis vaccine for stays of a month or more or frequent travel to risk areas, and says to consider typhoid vaccine for rural areas, longer stays, or visiting friends and relatives. Yellow fever vaccine is not recommended for Brunei itself, but proof is required for travelers aged 9 months or older arriving from (or transiting >12 hours in) a yellow-fever risk country. Dogs infected with rabies are not commonly found in Brunei. Short summary of CDC's traveler page, last reviewed August 25, 2026, not medical advice; CDC advises seeing a doctor at least a month before travel.",
+   "asOf": "2026-12-24",
+   "sourceTitle": "CDC Travelers' Health, Brunei",
+   "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/brunei"
+  },
+  "emergency": {
+   "label": "Emergency numbers",
+   "value": "Ambulance 991 · Fire 995 · Police 993 · Search and rescue 998",
+   "detail": "The UK Foreign, Commonwealth & Development Office's travel advice for Brunei, under Emergency services, lists ambulance 991, fire 995, police 993, and search and rescue 998. Read on 24 December 2026.",
+   "asOf": "2026-12-24",
+   "sourceTitle": "GOV.UK FCDO travel advice, Brunei: Getting help",
+   "sourceUrl": "https://www.gov.uk/foreign-travel-advice/brunei/getting-help"
+  }
  }
 }

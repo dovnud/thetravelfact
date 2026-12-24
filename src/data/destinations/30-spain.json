@@ -171,5 +171,66 @@
     "url": "https://www.exteriores.gob.es/Consulados/londres/en/ServiciosConsulares/Paginas/Consular/Condiciones-de-entrada-en-Espana.aspx",
     "note": "The foreign ministry's consular page on conditions for entry into Spain, dated 26 February 2026 on that page. We do not restate a visa rule.",
     "asOf": "2026-11-15"
+  },
+  "bestTime": {
+    "summary": "4 months pass our month-list rule (average high 20–30 °C and under 100 mm) at Madrid Retiro (WMO 8222): May, June, September, October. No month reaches 100 mm of precipitation. July, August fail on heat (average high above 30 °C), and the remaining months are cooler than 20 °C.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 10.2 °C, low 3.0 °C, 32.0 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "February",
+        "note": "Average high 12.3 °C, low 3.7 °C, 33.5 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "March",
+        "note": "Average high 16.4 °C, low 6.3 °C, 35.3 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "April",
+        "note": "Average high 19.1 °C, low 8.2 °C, 46.1 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "May",
+        "note": "Average high 23.5 °C, low 11.9 °C, 48.3 mm. Passes our month-list rule."
+      },
+      {
+        "month": "June",
+        "note": "Average high 29.4 °C, low 16.5 °C, 19.6 mm. Passes our month-list rule."
+      },
+      {
+        "month": "July",
+        "note": "Average high 33.3 °C, low 19.5 °C, 9.2 mm. Fails our month-list rule on temperature (above 30 °C)."
+      },
+      {
+        "month": "August",
+        "note": "Average high 32.6 °C, low 19.3 °C, 10.4 mm. Fails our month-list rule on temperature (above 30 °C)."
+      },
+      {
+        "month": "September",
+        "note": "Average high 26.9 °C, low 15.5 °C, 23.6 mm. Passes our month-list rule."
+      },
+      {
+        "month": "October",
+        "note": "Average high 20.0 °C, low 11.1 °C, 64.2 mm. Passes our month-list rule."
+      },
+      {
+        "month": "November",
+        "note": "Average high 13.7 °C, low 6.4 °C, 52.2 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "December",
+        "note": "Average high 10.4 °C, low 3.7 °C, 42.4 mm. Fails our month-list rule on temperature (below 20 °C)."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Madrid Retiro (8222)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-6-WMO-Normals-9120/Spain/CSV/MADRIDRETIRO_8222.csv",
+        "asOf": "2026-11-15"
+      }
+    ],
+    "asOf": "2026-12-24"
   }
 }

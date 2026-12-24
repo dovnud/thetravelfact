@@ -1,0 +1,237 @@
+{
+  "order": 166,
+  "id": "moldova",
+  "kind": "country",
+  "name": "Moldova",
+  "countrySlug": "moldova",
+  "countryName": "Moldova",
+  "path": "/moldova/",
+  "dek": "Chisinau, WMO 33815, at 168 m. Dry continental climate (554 mm a year, 31–67 mm per month), warm summers (22.4–28.5 °C May–September), freezing winters, right-hand traffic, and the Moldovan leu.",
+  "paragraphs": [
+    "The reference station is Chisinau, WMO 33815, height 168 m, at 46|97|15|N, 28|84|84|E, as the file prints it. Precipitation, rain days of 1 mm or more, daily maximum temperature, and daily minimum temperature each report 30 years of observations in every month; sunshine duration reports 30 years in eleven months and 29 years in April. The other sixteen Moldova files in the WMO 1991–2020 collection were not averaged in.",
+    "Rainfall in Chișinău stays low all year. Total precipitation is 554 mm across 75 rain days, ranging from 31 mm in February to 67 mm in July; no month reaches 100 mm. Average highs run from 1.1 °C in January to 28.5 °C in July, and average lows from -4.2 °C in January to 17.9 °C in July. Sunshine totals 2,277 hours a year, from 65 hours in December to 326 hours in July. Under our month-list rule (average high 20–30 °C and precipitation under 100 mm), five months pass: May, June, July, August, and September."
+  ],
+  "season": [],
+  "climate": {
+    "caption": "Reference station: Chisinau, WMO 33815, at 168 m. The table is this station's, not a national average.",
+    "stationName": "Chisinau",
+    "stationId": "WMO 33815",
+    "period": "1991-2020",
+    "elevation": "168 m",
+    "latitude": "46|97|15|N",
+    "longitude": "28|84|84|E",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "1.1",
+        "low": "-4.2",
+        "rain": "36",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "3.4",
+        "low": "-3",
+        "rain": "31",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "9.2",
+        "low": "0.8",
+        "rain": "36",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "16.5",
+        "low": "6.4",
+        "rain": "38",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "22.4",
+        "low": "11.8",
+        "rain": "53",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "26.2",
+        "low": "15.8",
+        "rain": "65",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "28.5",
+        "low": "17.9",
+        "rain": "67",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "28.3",
+        "low": "17.5",
+        "rain": "49",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "22.4",
+        "low": "12.5",
+        "rain": "49",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "15.5",
+        "low": "7.1",
+        "rain": "46",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "8.1",
+        "low": "2.2",
+        "rain": "42",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "2.6",
+        "low": "-2.6",
+        "rain": "40",
+        "precip": null
+      }
+    ],
+    "note": "World Meteorological Organization 1991–2020 climatological standard normals, distributed by NOAA NCEI. Monthly values are copied as printed (precipitation is reported to whole millimetres). Precipitation, rain days (75 per year), daily maximum temperature, and daily minimum temperature each report 30 years in every month; sunshine duration (2,277 hours per year) reports 30 years in eleven months and 29 years in April.",
+    "sourceTitle": "WMO climate normals 1991-2020, Chisinau (33815)",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-6-WMO-Normals-9120/Moldova/CSV/Chisinau_33815.csv",
+    "asOf": "2026-12-24"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Types C and F, 220 V, 50 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026 under Republic of Moldova, gives 220 V, 50 Hz, with plug types C and F. Read on 24 December 2026.",
+    "asOf": "2026-12-24",
+    "sources": [
+      {
+        "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+        "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs",
+        "asOf": "2026-12-24"
+      }
+    ]
+  },
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "Point 2 of Moldova's Road Traffic Regulations (Regulamentul circulației rutiere, approved by Government Decision HG nr. 357/2009) states: \"În Republica Moldova vehiculele se conduc pe partea dreaptă a părții carosabile în sensul de mers\" (in the Republic of Moldova, vehicles are driven on the right side of the carriageway in the direction of travel). Read on the official State Register of Legal Acts (legis.md) on 24 December 2026.",
+    "asOf": "2026-12-24",
+    "sourceTitle": "Legis.md, Regulamentul circulației rutiere (HG nr. 357/2009), point 2",
+    "sourceUrl": "https://www.legis.md/cautare/getResults?doc_id=144346&lang=ro"
+  },
+  "tipping": null,
+  "water": null,
+  "currency": {
+    "label": "Currency",
+    "value": "Moldovan Leu (MDL)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives Moldova (the Republic of) the currency name Moldovan Leu and the code MDL, with 2 decimal places.",
+    "asOf": "2026-12-24",
+    "sources": [
+      {
+        "sourceTitle": "ISO 4217 currency list (SIX)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2026-12-24"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "Europe/Chisinau",
+    "detail": "Both IANA's zone.tab and zone1970.tab give Moldova one row: Europe/Chisinau. Read on 24 December 2026.",
+    "asOf": "2026-12-24",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-24"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-24"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Ministry of Foreign Affairs of the Republic of Moldova (eVisa portal)",
+    "url": "https://www.evisa.gov.md/",
+    "note": "Official Moldovan eVisa portal listing visa-exempt nationalities, invitation requirements, and online applications. We do not restate who needs a visa, which depends on your passport; check the portal before travel.",
+    "asOf": "2026-12-24"
+  },
+  "bestTime": {
+    "summary": "Five months pass our month-list rule (average high 20–30 °C and under 100 mm) at Chisinau (WMO 33815): May, June, July, August, and September, with average highs from 22.4 °C to 28.5 °C. No month reaches 100 mm of precipitation. October through April fail on temperature (below 20 °C), with January averaging 1.1 °C by day and -4.2 °C overnight.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 1.1 °C, low -4.2 °C, 36 mm across 7 rain days. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "February",
+        "note": "Average high 3.4 °C, low -3 °C, 31 mm (driest month) across 6 rain days. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "March",
+        "note": "Average high 9.2 °C, low 0.8 °C, 36 mm across 6 rain days. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "April",
+        "note": "Average high 16.5 °C, low 6.4 °C, 38 mm across 6 rain days. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "May",
+        "note": "Average high 22.4 °C, low 11.8 °C, 53 mm across 7 rain days. Passes our month-list rule."
+      },
+      {
+        "month": "June",
+        "note": "Average high 26.2 °C, low 15.8 °C, 65 mm across 7 rain days. Passes our month-list rule."
+      },
+      {
+        "month": "July",
+        "note": "Average high 28.5 °C (warmest month), low 17.9 °C, 67 mm (wettest month) across 8 rain days. Passes our month-list rule."
+      },
+      {
+        "month": "August",
+        "note": "Average high 28.3 °C, low 17.5 °C, 49 mm across 5 rain days. Passes our month-list rule."
+      },
+      {
+        "month": "September",
+        "note": "Average high 22.4 °C, low 12.5 °C, 49 mm across 5 rain days. Passes our month-list rule."
+      },
+      {
+        "month": "October",
+        "note": "Average high 15.5 °C, low 7.1 °C, 46 mm across 5 rain days. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "November",
+        "note": "Average high 8.1 °C, low 2.2 °C, 42 mm across 6 rain days. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "December",
+        "note": "Average high 2.6 °C, low -2.6 °C, 40 mm across 7 rain days. Fails our month-list rule on temperature (below 20 °C)."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Chisinau (33815)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-6-WMO-Normals-9120/Moldova/CSV/Chisinau_33815.csv",
+        "asOf": "2026-12-24"
+      }
+    ],
+    "asOf": "2026-12-24"
+  }
+}

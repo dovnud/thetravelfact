@@ -171,5 +171,66 @@
     "url": "https://www.exteriores.gob.es/Consulados/londres/en/ServiciosConsulares/Paginas/Consular/Condiciones-de-entrada-en-Espana.aspx",
     "note": "The foreign ministry's consular page on conditions for entry into Spain, dated 26 February 2026 on that page. We do not restate a visa rule.",
     "asOf": "2026-11-15"
+  },
+  "bestTime": {
+    "summary": "7 months pass our month-list rule (average high 20–30 °C and under 100 mm) at Valencia (WMO 8285): April, May, June, July, September, October, November. No month reaches 100 mm of precipitation. August fail on heat (average high above 30 °C), and the remaining months are cooler than 20 °C.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 16.7 °C, low 7.7 °C, 38.6 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "February",
+        "note": "Average high 17.4 °C, low 8.2 °C, 29.8 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "March",
+        "note": "Average high 19.3 °C, low 10.0 °C, 39.5 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "April",
+        "note": "Average high 21.1 °C, low 12.0 °C, 32.7 mm. Passes our month-list rule."
+      },
+      {
+        "month": "May",
+        "note": "Average high 23.9 °C, low 15.1 °C, 36.2 mm. Passes our month-list rule."
+      },
+      {
+        "month": "June",
+        "note": "Average high 27.3 °C, low 18.8 °C, 26.3 mm. Passes our month-list rule."
+      },
+      {
+        "month": "July",
+        "note": "Average high 29.7 °C, low 21.7 °C, 6.7 mm. Passes our month-list rule."
+      },
+      {
+        "month": "August",
+        "note": "Average high 30.3 °C, low 22.2 °C, 14.7 mm. Fails our month-list rule on temperature (above 30 °C)."
+      },
+      {
+        "month": "September",
+        "note": "Average high 27.8 °C, low 19.2 °C, 72.2 mm. Passes our month-list rule."
+      },
+      {
+        "month": "October",
+        "note": "Average high 24.5 °C, low 15.6 °C, 63.4 mm. Passes our month-list rule."
+      },
+      {
+        "month": "November",
+        "note": "Average high 20.1 °C, low 11.1 °C, 51.6 mm. Passes our month-list rule."
+      },
+      {
+        "month": "December",
+        "note": "Average high 17.3 °C, low 8.5 °C, 46.2 mm. Fails our month-list rule on temperature (below 20 °C)."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Valencia (8285)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-6-WMO-Normals-9120/Spain/CSV/VALENCIA_8285.csv",
+        "asOf": "2026-11-15"
+      }
+    ],
+    "asOf": "2026-12-24"
   }
 }
