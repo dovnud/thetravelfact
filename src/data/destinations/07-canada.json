@@ -163,5 +163,66 @@
     "publisher": "Immigration, Refugees and Citizenship Canada",
     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/check-visa-eta.html",
     "note": "IRCC's own check for a visa or an eTA. We do not restate the result."
+  },
+  "bestTime": {
+    "summary": "4 months pass our month-list rule (average high 20–30 °C and under 100 mm) at OTTAWA (CITY): June, July, August, September. No month reaches 100 mm of rainfall. The remaining months fail on temperature (average high below 20 °C).",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high -5.2 °C, low -14.0 °C, 27.0 mm rainfall (65.2 mm total precipitation). Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "February",
+        "note": "Average high -3.3 °C, low -12.9 °C, 17.0 mm rainfall (52.4 mm total precipitation). Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "March",
+        "note": "Average high 2.5 °C, low -6.9 °C, 32.5 mm rainfall (61.6 mm total precipitation). Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "April",
+        "note": "Average high 11.2 °C, low 1.1 °C, 72.2 mm rainfall (81.3 mm total precipitation). Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "May",
+        "note": "Average high 19.4 °C, low 8.0 °C, 80.0 mm rainfall (80.1 mm total precipitation). Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "June",
+        "note": "Average high 24.2 °C, low 13.3 °C, 95.1 mm rainfall. Passes our month-list rule."
+      },
+      {
+        "month": "July",
+        "note": "Average high 26.7 °C, low 15.8 °C, 92.3 mm rainfall. Passes our month-list rule."
+      },
+      {
+        "month": "August",
+        "note": "Average high 25.6 °C, low 14.6 °C, 87.4 mm rainfall. Passes our month-list rule."
+      },
+      {
+        "month": "September",
+        "note": "Average high 21.1 °C, low 10.1 °C, 87.0 mm rainfall. Passes our month-list rule."
+      },
+      {
+        "month": "October",
+        "note": "Average high 13.3 °C, low 4.1 °C, 88.6 mm rainfall (90.2 mm total precipitation). Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "November",
+        "note": "Average high 5.8 °C, low -1.8 °C, 57.1 mm rainfall (72.0 mm total precipitation). Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "December",
+        "note": "Average high -1.5 °C, low -8.7 °C, 35.3 mm rainfall (73.6 mm total precipitation). Fails our month-list rule on temperature (below 20 °C)."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "ECCC Canadian Climate Normals 1991–2020, OTTAWA (CITY)",
+        "sourceUrl": "https://climate.weather.gc.ca/climate_normals/index_e.html",
+        "asOf": "2026-12-25"
+      }
+    ],
+    "asOf": "2026-12-25"
   }
 }

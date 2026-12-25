@@ -170,5 +170,66 @@
     "publisher": "Immigration, Refugees and Citizenship Canada",
     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/check-visa-eta.html",
     "note": "IRCC's own check for a visa or an eTA. We do not restate the result."
+  },
+  "bestTime": {
+    "summary": "4 months pass our month-list rule (average high 20–30 °C and under 100 mm) at MONTREAL TRUDEAU (AIRPORT): June, July, August, September. October reach 100 mm or more of rainfall. The remaining months fail on temperature (average high below 20 °C).",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high -5.0 °C, low -13.5 °C, 32.8 mm rainfall (85.8 mm total precipitation). Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "February",
+        "note": "Average high -3.4 °C, low -12.4 °C, 16.9 mm rainfall (65.5 mm total precipitation). Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "March",
+        "note": "Average high 2.4 °C, low -6.5 °C, 37.3 mm rainfall (77.2 mm total precipitation). Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "April",
+        "note": "Average high 11.3 °C, low 1.1 °C, 74.9 mm rainfall (90.0 mm total precipitation). Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "May",
+        "note": "Average high 19.4 °C, low 8.3 °C, 85.6 mm rainfall. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "June",
+        "note": "Average high 24.2 °C, low 13.8 °C, 83.6 mm rainfall. Passes our month-list rule."
+      },
+      {
+        "month": "July",
+        "note": "Average high 26.7 °C, low 16.7 °C, 91.2 mm rainfall (91.1 mm total precipitation). Passes our month-list rule."
+      },
+      {
+        "month": "August",
+        "note": "Average high 25.7 °C, low 15.6 °C, 93.6 mm rainfall. Passes our month-list rule."
+      },
+      {
+        "month": "September",
+        "note": "Average high 21.1 °C, low 10.9 °C, 89.2 mm rainfall. Passes our month-list rule."
+      },
+      {
+        "month": "October",
+        "note": "Average high 13.2 °C, low 4.5 °C, 101.6 mm rainfall (103.1 mm total precipitation). Fails our month-list rule on both temperature (below 20 °C) and rainfall (100 mm or more)."
+      },
+      {
+        "month": "November",
+        "note": "Average high 6.1 °C, low -1.7 °C, 67.4 mm rainfall (84.2 mm total precipitation). Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "December",
+        "note": "Average high -1.2 °C, low -8.7 °C, 44.2 mm rainfall (91.9 mm total precipitation). Fails our month-list rule on temperature (below 20 °C)."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "ECCC Canadian Climate Normals 1991–2020, MONTREAL TRUDEAU (AIRPORT)",
+        "sourceUrl": "https://climate.weather.gc.ca/climate_normals/index_e.html",
+        "asOf": "2026-12-25"
+      }
+    ],
+    "asOf": "2026-12-25"
   }
 }

@@ -163,5 +163,66 @@
     "publisher": "Immigration, Refugees and Citizenship Canada",
     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/check-visa-eta.html",
     "note": "IRCC's own check for a visa or an eTA. We do not restate the result."
+  },
+  "bestTime": {
+    "summary": "3 months pass our month-list rule (average high 20–30 °C and under 100 mm) at VANCOUVER (HARBOUR): June, July, August. January, February, March, April, October, November, December reach 100 mm or more of precipitation. The remaining months fail on temperature (average high below 20 °C).",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 7.4 °C, low 3.3 °C, 236.6 mm precipitation. Fails our month-list rule on both temperature (below 20 °C) and precipitation (100 mm or more)."
+      },
+      {
+        "month": "February",
+        "note": "Average high 8.4 °C, low 3.3 °C, 117.0 mm precipitation. Fails our month-list rule on both temperature (below 20 °C) and precipitation (100 mm or more)."
+      },
+      {
+        "month": "March",
+        "note": "Average high 10.5 °C, low 4.6 °C, 162.5 mm precipitation. Fails our month-list rule on both temperature (below 20 °C) and precipitation (100 mm or more)."
+      },
+      {
+        "month": "April",
+        "note": "Average high 13.9 °C, low 6.9 °C, 117.7 mm precipitation. Fails our month-list rule on both temperature (below 20 °C) and precipitation (100 mm or more)."
+      },
+      {
+        "month": "May",
+        "note": "Average high 17.8 °C, low 10.2 °C, 72.6 mm precipitation. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "June",
+        "note": "Average high 20.2 °C, low 12.8 °C, 65.7 mm precipitation. Passes our month-list rule."
+      },
+      {
+        "month": "July",
+        "note": "Average high 23.0 °C, low 14.9 °C, 43.5 mm precipitation. Passes our month-list rule."
+      },
+      {
+        "month": "August",
+        "note": "Average high 23.0 °C, low 14.8 °C, 48.6 mm precipitation. Passes our month-list rule."
+      },
+      {
+        "month": "September",
+        "note": "Average high 19.4 °C, low 12.1 °C, 71.4 mm precipitation. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "October",
+        "note": "Average high 13.9 °C, low 8.6 °C, 156.8 mm precipitation. Fails our month-list rule on both temperature (below 20 °C) and precipitation (100 mm or more)."
+      },
+      {
+        "month": "November",
+        "note": "Average high 9.7 °C, low 5.3 °C, 245.2 mm precipitation. Fails our month-list rule on both temperature (below 20 °C) and precipitation (100 mm or more)."
+      },
+      {
+        "month": "December",
+        "note": "Average high 7.1 °C, low 3.2 °C, 199.9 mm precipitation. Fails our month-list rule on both temperature (below 20 °C) and precipitation (100 mm or more)."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "ECCC Canadian Climate Normals 1991–2020, VANCOUVER (HARBOUR)",
+        "sourceUrl": "https://climate.weather.gc.ca/climate_normals/index_e.html",
+        "asOf": "2026-12-25"
+      }
+    ],
+    "asOf": "2026-12-25"
   }
 }

@@ -163,5 +163,66 @@
     "publisher": "Immigration, Refugees and Citizenship Canada",
     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/check-visa-eta.html",
     "note": "IRCC's own check for a visa or an eTA. We do not restate the result."
+  },
+  "bestTime": {
+    "summary": "4 months pass our month-list rule (average high 20–30 °C and under 100 mm) at TORONTO (CITY): June, July, August, September. No month reaches 100 mm of precipitation. The remaining months fail on temperature (average high below 20 °C).",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high -0.3 °C, low -6.7 °C, 64.6 mm precipitation. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "February",
+        "note": "Average high 0.6 °C, low -6.0 °C, 53.9 mm precipitation. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "March",
+        "note": "Average high 5.1 °C, low -1.8 °C, 52.8 mm precipitation. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "April",
+        "note": "Average high 11.7 °C, low 3.9 °C, 78.0 mm precipitation. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "May",
+        "note": "Average high 18.8 °C, low 10.0 °C, 76.4 mm precipitation. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "June",
+        "note": "Average high 24.2 °C, low 15.3 °C, 81.6 mm precipitation. Passes our month-list rule."
+      },
+      {
+        "month": "July",
+        "note": "Average high 27.0 °C, low 18.1 °C, 76.5 mm precipitation. Passes our month-list rule."
+      },
+      {
+        "month": "August",
+        "note": "Average high 26.1 °C, low 17.7 °C, 71.9 mm precipitation. Passes our month-list rule."
+      },
+      {
+        "month": "September",
+        "note": "Average high 22.0 °C, low 13.8 °C, 69.4 mm precipitation. Passes our month-list rule."
+      },
+      {
+        "month": "October",
+        "note": "Average high 14.6 °C, low 7.7 °C, 69.1 mm precipitation. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "November",
+        "note": "Average high 8.1 °C, low 2.3 °C, 70.8 mm precipitation. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "December",
+        "note": "Average high 2.6 °C, low -2.7 °C, 57.8 mm precipitation. Fails our month-list rule on temperature (below 20 °C)."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "ECCC Canadian Climate Normals 1991–2020, TORONTO (CITY)",
+        "sourceUrl": "https://climate.weather.gc.ca/climate_normals/index_e.html",
+        "asOf": "2026-12-25"
+      }
+    ],
+    "asOf": "2026-12-25"
   }
 }

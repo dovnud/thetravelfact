@@ -935,3 +935,23 @@ Why: massive low-KD informational cluster (21,870+/mo) that does not cannibalize
 ### Site unit, 24 December 2026
 
 Added sourced month-by-month `bestTime` sections to all 6 Spain sheets (**Spain, Barcelona, Madrid, Seville, Mallorca, Valencia**), derived from each sheet's existing 1991–2020 WMO climate table.
+
+### Country candidates & story pull, 25 December 2026
+
+Pulled 25 December 2026 from DataForSEO Labs google/keyword_overview/live (US, English, 44 keywords, cost $0.01716).
+
+- Country demand checked (unbuilt): jordan 1,000,000 (no NOAA WMO 9120 folder), cuba 823,000 (no folder), ukraine 823,000 (Kyiv 33345 complete 30/30 yrs), lebanon 550,000 (no folder), albania 450,000 (no folder), ecuador 450,000 (Salcedo 84143 lacks temp rows), armenia 301,000 (Yerevan files have blank Tmax/Tmin), belarus 201,000 (Minsk 26850 complete), oman 165,000 (Muscat 41256 has blank Tmax/Tmin), kenya 165,000 (no folder), rwanda 110,000 (Kigali lacks Tmax/Tmin), zambia 74,000 (best time to visit zambia 110 KD 0, zambia weather 480; Lusaka City Airport 67666 complete).
+
+**Picks: Ukraine and Zambia.** Highest unbuilt demand with complete 1991–2020 NOAA NCEI station files (Kyiv WMO 33345 and Lusaka City Airport WMO 67666). Next verified complete WMO candidates on deck: Belarus (Minsk 26850), Samoa (Apia 76200), Dominica (Canefield 78906), St Kitts and Nevis (R.L. Bradshaw 78858), The Gambia (Banjul 61711).
+
+### Story pick, 25 December 2026
+
+29. **rainy season in japan** — 2,400, KD 9, informational. URL: /journal/rainy-season-in-japan/.
+
+Cluster (US English, 25 December 2026): rainy season in japan 2,400 (KD 9), japan rainy season 2,400 (KD 11), when is rainy season in japan 1,000 (KD 10), tokyo rainy season 320 (KD 0), okinawa rainy season 170 (KD 2), tsuyu japan 30 (KD 9), kyoto rainy season 20 (KD 0), osaka rainy season 20, hokkaido rainy season 10. Total cluster volume: 6,370+/mo, KD 0–11.
+
+Why: strong low-KD informational cluster that does not cannibalize /japan/, /japan/tokyo/, /japan/kyoto/, or /japan/osaka/, answered with JMA's official 1991–2020 tsuyu onset/end CSV across 12 regions and 9 official 1991–2020 WMO/JMA stations from Naha (Okinawa) to Sapporo (Hokkaido).
+
+### Site unit, 25 December 2026
+
+Added sourced month-by-month `bestTime` sections to all 6 Canada sheets (**Canada, Toronto, Vancouver, Montreal, Calgary, Banff**), derived from each sheet's existing 1991–2020 ECCC Canadian Climate Normals table.

@@ -1,0 +1,230 @@
+{
+  "order": 168,
+  "id": "ukraine",
+  "kind": "country",
+  "name": "Ukraine",
+  "countrySlug": "ukraine",
+  "countryName": "Ukraine",
+  "path": "/ukraine/",
+  "dek": "Kyiv, WMO 33345, at 167 m. Continental climate (618.0 mm a year, 37.0–74.0 mm per month), warm summers (20.0–26.6 °C May–September), sub-freezing winters, plugs C and F (220 V), and the Ukrainian hryvnia.",
+  "paragraphs": [
+    "The reference station is Kyiv, WMO 33345, height 167 m, at 50|23|30|N, 030|32|08|E, as the file prints it. Precipitation, rain days of 1 mm or more, daily maximum temperature, and daily minimum temperature each report 30 years of observations in every month. The other forty-six Ukraine files in the WMO 1991–2020 collection were not averaged in.",
+    "Precipitation in Kyiv stays moderate year-round, totalling 618.0 mm across 96.0 rain days, from 37.0 mm in January to 74.0 mm in June; no month reaches 100 mm. Average highs run from -0.7 °C in January to 26.6 °C in July, and average lows from -5.5 °C in January to 16.6 °C in July. Under our month-list rule (average high 20–30 °C and precipitation under 100 mm), five months pass: May, June, July, August, and September."
+  ],
+  "season": [],
+  "climate": {
+    "caption": "Reference station: Kyiv, WMO 33345, at 167 m. The table is this station's, not a national average.",
+    "stationName": "Kyiv",
+    "stationId": "WMO 33345",
+    "period": "1991-2020",
+    "elevation": "167 m",
+    "latitude": "50|23|30|N",
+    "longitude": "030|32|08|E",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "-0.7",
+        "low": "-5.5",
+        "rain": "37.0",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "0.8",
+        "low": "-5.0",
+        "rain": "39.0",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "6.5",
+        "low": "-0.8",
+        "rain": "40.0",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "15.1",
+        "low": "5.7",
+        "rain": "42.0",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "21.1",
+        "low": "10.9",
+        "rain": "65.0",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "24.6",
+        "low": "14.8",
+        "rain": "74.0",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "26.6",
+        "low": "16.6",
+        "rain": "68.0",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "25.9",
+        "low": "15.7",
+        "rain": "56.0",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "20.0",
+        "low": "10.6",
+        "rain": "58.0",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "12.9",
+        "low": "5.1",
+        "rain": "46.0",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "5.3",
+        "low": "0.3",
+        "rain": "46.0",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "0.5",
+        "low": "-3.5",
+        "rain": "47.0",
+        "precip": null
+      }
+    ],
+    "note": "World Meteorological Organization 1991–2020 climatological standard normals, distributed by NOAA NCEI. Monthly values are copied as printed. Precipitation (618.0 mm per year), rain days of 1 mm or more (96.0 per year), daily maximum temperature, and daily minimum temperature each report 30 years in every month.",
+    "sourceTitle": "WMO climate normals 1991-2020, Kyiv (33345)",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-6-WMO-Normals-9120/Ukraine/CSV/Kyiv_33345.csv",
+    "asOf": "2026-12-25"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Types C and F, 220 V, 50 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026 under Ukraine, gives 220 V, 50 Hz, with plug types C and F. Read on 25 December 2026.",
+    "asOf": "2026-12-25",
+    "sources": [
+      {
+        "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+        "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs",
+        "asOf": "2026-12-25"
+      }
+    ]
+  },
+  "driving": null,
+  "tipping": null,
+  "water": null,
+  "currency": {
+    "label": "Currency",
+    "value": "Hryvnia (UAH)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives Ukraine the currency name Hryvnia and the code UAH, with 2 decimal places.",
+    "asOf": "2026-12-25",
+    "sources": [
+      {
+        "sourceTitle": "ISO 4217 currency list (SIX)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2026-12-25"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "Europe/Kyiv (most of Ukraine); Europe/Simferopol (Crimea)",
+    "detail": "Both IANA's zone.tab and zone1970.tab list Europe/Kyiv for most of Ukraine and Europe/Simferopol for Crimea. Read on 25 December 2026.",
+    "asOf": "2026-12-25",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-25"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-25"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Ministry of Foreign Affairs of Ukraine",
+    "url": "https://uk.mfa.gov.ua/en/consular-issues/4409-visa-requirements-for-foreigners-entering-ukraine",
+    "note": "Official Ministry of Foreign Affairs consular page on visa and entry requirements for foreigners entering Ukraine. We do not restate who needs a visa, which depends on your passport; check official guidance and the Level 4 travel advisory before travel.",
+    "asOf": "2026-12-25"
+  },
+  "bestTime": {
+    "summary": "Five months pass our month-list rule (average high 20–30 °C and under 100 mm) at Kyiv (WMO 33345): May, June, July, August, and September, with average highs from 20.0 °C to 26.6 °C. No month reaches 100 mm of precipitation. October through April fail on temperature (below 20 °C), with January averaging -0.7 °C by day and -5.5 °C overnight.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high -0.7 °C (coolest month), low -5.5 °C, 37.0 mm (driest month) across 8.5 rain days. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "February",
+        "note": "Average high 0.8 °C, low -5.0 °C, 39.0 mm across 8.0 rain days. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "March",
+        "note": "Average high 6.5 °C, low -0.8 °C, 40.0 mm across 8.8 rain days. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "April",
+        "note": "Average high 15.1 °C, low 5.7 °C, 42.0 mm across 7.0 rain days. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "May",
+        "note": "Average high 21.1 °C, low 10.9 °C, 65.0 mm across 9.1 rain days. Passes our month-list rule."
+      },
+      {
+        "month": "June",
+        "note": "Average high 24.6 °C, low 14.8 °C, 74.0 mm (wettest month) across 9.0 rain days. Passes our month-list rule."
+      },
+      {
+        "month": "July",
+        "note": "Average high 26.6 °C (warmest month), low 16.6 °C, 68.0 mm across 8.7 rain days. Passes our month-list rule."
+      },
+      {
+        "month": "August",
+        "note": "Average high 25.9 °C, low 15.7 °C, 56.0 mm across 6.5 rain days. Passes our month-list rule."
+      },
+      {
+        "month": "September",
+        "note": "Average high 20.0 °C, low 10.6 °C, 58.0 mm across 6.9 rain days. Passes our month-list rule."
+      },
+      {
+        "month": "October",
+        "note": "Average high 12.9 °C, low 5.1 °C, 46.0 mm across 7.0 rain days. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "November",
+        "note": "Average high 5.3 °C, low 0.3 °C, 46.0 mm across 7.7 rain days. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "December",
+        "note": "Average high 0.5 °C, low -3.5 °C, 47.0 mm across 8.8 rain days. Fails our month-list rule on temperature (below 20 °C)."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Kyiv (33345)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-6-WMO-Normals-9120/Ukraine/CSV/Kyiv_33345.csv",
+        "asOf": "2026-12-25"
+      }
+    ],
+    "asOf": "2026-12-25"
+  }
+}

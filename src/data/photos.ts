@@ -1408,4 +1408,28 @@ export const photos: Record<string, PhotoCredit> = {
     licenseUrl: "https://creativecommons.org/licenses/by/3.0",
     page: "https://commons.wikimedia.org/wiki/File:NaPali_overlook_Kalalau_Valley.jpg",
   },
+  "ukraine": {
+    src: "/photos/ukraine.jpg",
+    alt: "Bohdan Khmelnytsky Monument and Saint Sophia Cathedral bell tower on Sophia Square in Kyiv, Ukraine",
+    credit: "Rbrechko",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    page: "https://commons.wikimedia.org/wiki/File:80-391-1247_Kyiv_Khmelnytsky_Monument_RB_18.jpg",
+  },
+  "zambia": {
+    src: "/photos/zambia.jpg",
+    alt: "Panoramic view of Victoria Falls on the Zambezi River along the Zambia-Zimbabwe border",
+    credit: "Diego Delso",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    page: "https://commons.wikimedia.org/wiki/File:Cataratas_Victoria,_Zambia-Zimbabue,_2018-07-27,_DD_16-20_PAN.jpg",
+  },
+  "japan-rainy-season": {
+    src: "/photos/japan-rainy-season.jpg",
+    alt: "Main temple complex and forested hillside at Kencho-ji in Kamakura, Japan",
+    credit: "Tarourashima",
+    license: "Public domain",
+    licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
+    page: "https://commons.wikimedia.org/wiki/File:Kenchoji_Main_Complex.jpg",
+  },
 };

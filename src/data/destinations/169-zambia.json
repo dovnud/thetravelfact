@@ -1,0 +1,230 @@
+{
+  "order": 169,
+  "id": "zambia",
+  "kind": "country",
+  "name": "Zambia",
+  "countrySlug": "zambia",
+  "countryName": "Zambia",
+  "path": "/zambia/",
+  "dek": "Lusaka City Airport, WMO 67666, at 1,252 m. Dry highland winter (0.0–2.7 mm May–September), heavy summer rain (168.7–209.7 mm December–February), plugs C, D and G (230 V), and the Zambian kwacha.",
+  "paragraphs": [
+    "The reference station is Lusaka City Airport, WMO 67666, height 1,252 m, at 15|25|S, 28|19|E, as the file prints it. Precipitation reports 30 years of observations in every month; daily maximum temperature reports 26 to 28 years per month, and daily minimum temperature reports 22 to 28 years per month. The other twenty-nine Zambia files in the WMO 1991–2020 collection, including Lusaka-KKIA (67665) and Livingstone (67743), were not averaged in.",
+    "Lusaka splits sharply into a wet summer and a bone-dry winter. Annual precipitation totals 757.5 mm, with 557.0 mm falling in December, January, and February alone (peaking at 209.7 mm in January), while July and August average 0.0 mm. Average highs range from 23.6 °C in June to 31.5 °C in September and October, and average lows from 10.5 °C in July to 18.3 °C in November. Under our month-list rule (average high 20–30 °C and precipitation under 100 mm), six months pass: March, April, May, June, July, and August."
+  ],
+  "season": [],
+  "climate": {
+    "caption": "Reference station: Lusaka City Airport, WMO 67666, at 1,252 m. The table is this station's, not a national average.",
+    "stationName": "Lusaka City Airport",
+    "stationId": "WMO 67666",
+    "period": "1991-2020",
+    "elevation": "1,252 m",
+    "latitude": "15|25|S",
+    "longitude": "28|19|E",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "26.9",
+        "low": "17.3",
+        "rain": "209.7",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "26.8",
+        "low": "17",
+        "rain": "168.7",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "27.2",
+        "low": "16.9",
+        "rain": "87.6",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "26.7",
+        "low": "15.3",
+        "rain": "20.7",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "25.4",
+        "low": "13",
+        "rain": "2.7",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "23.6",
+        "low": "10.9",
+        "rain": "0.2",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "26.1",
+        "low": "10.5",
+        "rain": "0.0",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "29.8",
+        "low": "12.7",
+        "rain": "0.0",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "31.5",
+        "low": "15.8",
+        "rain": "0.3",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "31.5",
+        "low": "18.1",
+        "rain": "10.9",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "30.4",
+        "low": "18.3",
+        "rain": "78.0",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "27.6",
+        "low": "17.5",
+        "rain": "178.6",
+        "precip": null
+      }
+    ],
+    "note": "World Meteorological Organization 1991–2020 climatological standard normals, distributed by NOAA NCEI. Monthly values are copied as printed. Precipitation (757.5 mm per year) reports 30 years in every month; daily maximum temperature reports 26 to 28 years per month, and daily minimum temperature reports 22 to 28 years per month. Rain-day counts are not reported in this file.",
+    "sourceTitle": "WMO climate normals 1991-2020, Lusaka City Airport (67666)",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-1-WMO-Normals-9120/Zambia/CSV/LusakaCity_67666.csv",
+    "asOf": "2026-12-25"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Types C, D, and G, 230 V, 50 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026 under Zambia, gives 230 V, 50 Hz, with plug types C, D, and G. Read on 25 December 2026.",
+    "asOf": "2026-12-25",
+    "sources": [
+      {
+        "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+        "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs",
+        "asOf": "2026-12-25"
+      }
+    ]
+  },
+  "driving": null,
+  "tipping": null,
+  "water": null,
+  "currency": {
+    "label": "Currency",
+    "value": "Zambian Kwacha (ZMW)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives Zambia the currency name Zambian Kwacha and the code ZMW, with 2 decimal places.",
+    "asOf": "2026-12-25",
+    "sources": [
+      {
+        "sourceTitle": "ISO 4217 currency list (SIX)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2026-12-25"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "Africa/Lusaka",
+    "detail": "IANA's zone.tab gives Zambia Africa/Lusaka; zone1970.tab groups Zambia with Central Africa Time under Africa/Maputo. Read on 25 December 2026.",
+    "asOf": "2026-12-25",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-25"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-25"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Zambia Department of Immigration",
+    "url": "https://www.zambiaimmigration.gov.zm/for-visitors/visa-requirements-by-purpose-of-visit/",
+    "note": "Official Zambia Department of Immigration visitor page covering visa requirements, visa-exempt nationalities, the KAZA UniVisa, and e-Services applications. We do not restate who needs a visa, which depends on your passport; check the portal before travel.",
+    "asOf": "2026-12-25"
+  },
+  "bestTime": {
+    "summary": "Six months pass our month-list rule (average high 20–30 °C and under 100 mm) at Lusaka City Airport (WMO 67666): March, April, May, June, July, and August, with dry winter days averaging 23.6–29.8 °C. December, January, and February fail on rain (168.7–209.7 mm). September, October, and November fail on heat (average high above 30 °C, peaking at 31.5 °C).",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 26.9 °C, low 17.3 °C, 209.7 mm (wettest month). Fails our month-list rule on rain (100 mm or more)."
+      },
+      {
+        "month": "February",
+        "note": "Average high 26.8 °C, low 17 °C, 168.7 mm. Fails our month-list rule on rain (100 mm or more)."
+      },
+      {
+        "month": "March",
+        "note": "Average high 27.2 °C, low 16.9 °C, 87.6 mm. Passes our month-list rule."
+      },
+      {
+        "month": "April",
+        "note": "Average high 26.7 °C, low 15.3 °C, 20.7 mm. Passes our month-list rule."
+      },
+      {
+        "month": "May",
+        "note": "Average high 25.4 °C, low 13 °C, 2.7 mm. Passes our month-list rule."
+      },
+      {
+        "month": "June",
+        "note": "Average high 23.6 °C (coolest month), low 10.9 °C, 0.2 mm. Passes our month-list rule."
+      },
+      {
+        "month": "July",
+        "note": "Average high 26.1 °C, low 10.5 °C, 0.0 mm (driest month, tied with August). Passes our month-list rule."
+      },
+      {
+        "month": "August",
+        "note": "Average high 29.8 °C, low 12.7 °C, 0.0 mm (driest month, tied with July). Passes our month-list rule."
+      },
+      {
+        "month": "September",
+        "note": "Average high 31.5 °C (warmest month, tied with October), low 15.8 °C, 0.3 mm. Fails our month-list rule on heat (above 30 °C)."
+      },
+      {
+        "month": "October",
+        "note": "Average high 31.5 °C (warmest month, tied with September), low 18.1 °C, 10.9 mm. Fails our month-list rule on heat (above 30 °C)."
+      },
+      {
+        "month": "November",
+        "note": "Average high 30.4 °C, low 18.3 °C, 78.0 mm. Fails our month-list rule on heat (above 30 °C)."
+      },
+      {
+        "month": "December",
+        "note": "Average high 27.6 °C, low 17.5 °C, 178.6 mm. Fails our month-list rule on rain (100 mm or more)."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Lusaka City Airport (67666)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-1-WMO-Normals-9120/Zambia/CSV/LusakaCity_67666.csv",
+        "asOf": "2026-12-25"
+      }
+    ],
+    "asOf": "2026-12-25"
+  }
+}
