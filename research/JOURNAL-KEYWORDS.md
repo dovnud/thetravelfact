@@ -955,3 +955,25 @@ Why: strong low-KD informational cluster that does not cannibalize /japan/, /jap
 ### Site unit, 25 December 2026
 
 Added sourced month-by-month `bestTime` sections to all 6 Canada sheets (**Canada, Toronto, Vancouver, Montreal, Calgary, Banff**), derived from each sheet's existing 1991–2020 ECCC Canadian Climate Normals table.
+
+### Country candidates & story pull, 26 December 2026
+
+Pulled 26 December 2026 from DataForSEO Labs google/keyword_overview/live (US, English, 34 keywords, cost $0.01596).
+
+- Country demand checked (unbuilt with verified WMO 1991–2020 files): belarus 201,000 (belarus weather 390 KD 0, best time to visit belarus 10; Minsk 26850 complete 29–30 yrs + sunshine), samoa 201,000 (samoa weather 590 KD 4, best time to visit samoa 140 KD 0; Apia Observatory 91762 complete), dominica 110,000 (dominica weather 1,300 KD 2, best time to visit dominica 260 KD 0), the gambia 74,000 (gambia weather 590 KD 0, best time 30 KD 0), st kitts and nevis 40,500 (st kitts weather 4,400 KD 0, best time to visit st kitts 320 KD 0).
+
+**Picks: Belarus and Samoa.** Highest remaining unbuilt country demand with complete 1991–2020 NOAA NCEI station files (Minsk WMO 26850 and Apia Observatory WMO 91762). Next verified WMO candidates on deck: Dominica (Canefield 78906), St Kitts and Nevis (R.L. Bradshaw 78858), The Gambia (Banjul 61711).
+
+### Story pick, 26 December 2026
+
+30. **rainy season in vietnam** — 2,400, KD 6, informational. URL: /journal/rainy-season-in-vietnam/.
+
+Cluster (US English, 26 December 2026): rainy season in vietnam 2,400 (KD 6), vietnam rainy season 2,400 (KD 6), monsoon season in vietnam 2,400 (KD 10), wet season in vietnam 2,400 (KD 12), when is rainy season in vietnam 390 (KD 18), da nang rainy season 110 (KD 7), hanoi rainy season 90 (KD 8), phu quoc rainy season 30 (KD 0), ho chi minh city rainy season 20. Total cluster volume: 10,240+/mo, KD 0–18.
+
+Other story candidates verified in same pull: rainy season in bali 1,600 (KD 0) / bali rainy season 1,600 (KD 0) / wet season in bali 1,600 (KD 0) / when is rainy season in bali 880 (KD 3) — strong next candidate (5,790+/mo, KD 0–3); rainy season in india 1,900 (KD 9) / monsoon season in india 1,900 (KD 33).
+
+Why: large low-KD informational cluster (10,240+/mo) that does not cannibalize /vietnam/ (single Da Nang station), answered with ten official 1991–2020 JMA ClimatView stations showing Vietnam's two opposite rainy seasons (May–October in North & South vs September–December on the Central Coast).
+
+### Site unit, 26 December 2026
+
+Added sourced month-by-month `bestTime` sections to all 5 Italy city sheets (**Rome, Florence, Venice, Milan, Naples**), derived from each sheet's existing 1991–2020 WMO climate table, completing `bestTime` coverage across all 6 Italy sheets.

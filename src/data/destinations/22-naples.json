@@ -171,5 +171,66 @@
     "url": "https://www.esteri.it/en/ministero/sportello_info/domandefrequenti/sezione_visti_entrare_in_italia/",
     "note": "The foreign ministry's entry page, which sends you to the Visa for Italy database. We do not restate a visa rule.",
     "asOf": "2026-11-14"
+  },
+  "bestTime": {
+    "summary": "Three months with complete data pass our month-list rule (average high 20–30 °C and under 100 mm) at Napoli Capodichino (WMO 16289): June, September, and October. May and July have blank temperature normals in the WMO file and are not evaluated. August (31.26 °C) fails on heat, November and December fail on both rain and temperature, and January through April fail on temperature (below 20 °C).",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 13.47 °C, low 4.82 °C, 81.62 mm precipitation. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "February",
+        "note": "Average high 14.07 °C, low 4.95 °C, 59.39 mm precipitation. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "March",
+        "note": "Average high 16.51 °C, low 7.33 °C, 77.03 mm precipitation. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "April",
+        "note": "Average high 19.56 °C, low 9.94 °C, 74.45 mm precipitation. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "May",
+        "note": "Average high blank in the WMO file, 49.62 mm precipitation. Not evaluated under our month-list rule because of missing source normals."
+      },
+      {
+        "month": "June",
+        "note": "Average high 27.92 °C, low 17.92 °C, 28.98 mm precipitation. Passes our month-list rule."
+      },
+      {
+        "month": "July",
+        "note": "Average high blank in the WMO file, precipitation blank in the WMO file. Not evaluated under our month-list rule because of missing source normals."
+      },
+      {
+        "month": "August",
+        "note": "Average high 31.26 °C, low 21.02 °C, 13.82 mm precipitation. Fails our month-list rule on heat (above 30 °C)."
+      },
+      {
+        "month": "September",
+        "note": "Average high 27.13 °C, low 17.35 °C, 77.94 mm precipitation. Passes our month-list rule."
+      },
+      {
+        "month": "October",
+        "note": "Average high 23.04 °C, low 13.37 °C, 78.23 mm precipitation. Passes our month-list rule."
+      },
+      {
+        "month": "November",
+        "note": "Average high 18.41 °C, low 9.34 °C, 115.52 mm precipitation. Fails our month-list rule on temperature (below 20 °C) and rain (100 mm or more)."
+      },
+      {
+        "month": "December",
+        "note": "Average high 14.42 °C, low 5.74 °C, 100.08 mm precipitation. Fails our month-list rule on temperature (below 20 °C) and rain (100 mm or more)."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Napoli Capodichino (16289)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-6-WMO-Normals-9120/Italy/CSV/Napoli_Capodichino_16289.csv",
+        "asOf": "2026-12-26"
+      }
+    ],
+    "asOf": "2026-12-26"
   }
 }

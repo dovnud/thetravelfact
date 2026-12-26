@@ -2926,5 +2926,57 @@
       "sourceTitle": "GOV.UK FCDO travel advice, Zambia: Getting help",
       "sourceUrl": "https://www.gov.uk/foreign-travel-advice/zambia/getting-help"
     }
+  },
+  "belarus": {
+    "advisory": {
+      "label": "Travel advisory",
+      "value": "Level 4: Do Not Travel",
+      "detail": "The U.S. Department of State's travel advisory for Belarus is Level 4, \"Do Not Travel\" (dated 29 December 2025 in the State Department feed), advising against travel to Belarus for any reason due to unrest, arbitrary detention risks, and the suspension of operations at U.S. Embassy Minsk. Levels run from 1 (exercise normal precautions) to 4 (do not travel). This summary is taken from the State Department's RSS feed on 26 December 2026.",
+      "asOf": "2026-12-26",
+      "sourceTitle": "U.S. Department of State, Belarus Travel Advisory",
+      "sourceUrl": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.blr.html"
+    },
+    "health": {
+      "label": "Health and vaccines",
+      "value": "Routine shots, plus Hepatitis A, Hepatitis B; Tick-borne Encephalitis for outdoor exposure",
+      "detail": "CDC recommends hepatitis A vaccine for unvaccinated travelers aged 1 year or older and hepatitis B vaccine for unvaccinated travelers younger than 60 going to Belarus, plus tick-borne encephalitis vaccine for travelers with extensive outdoor tick exposure, and typhoid for rural areas with poor sanitation. Dogs infected with rabies are sometimes found in Belarus. Yellow fever vaccine is not recommended and not required. Short summary of CDC's traveler page, last reviewed August 25, 2026, not medical advice; CDC advises seeing a doctor at least a month before travel.",
+      "asOf": "2026-12-26",
+      "sourceTitle": "CDC Travelers' Health, Belarus",
+      "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/belarus"
+    },
+    "emergency": {
+      "label": "Emergency numbers",
+      "value": "Ambulance 103 · Fire 101 · Police 102",
+      "detail": "The UK Foreign, Commonwealth & Development Office's travel advice for Belarus, under Emergency services, lists ambulance 103, fire 101, and police 102. Read on 26 December 2026.",
+      "asOf": "2026-12-26",
+      "sourceTitle": "GOV.UK FCDO travel advice, Belarus: Getting help",
+      "sourceUrl": "https://www.gov.uk/foreign-travel-advice/belarus/getting-help"
+    }
+  },
+  "samoa": {
+    "advisory": {
+      "label": "Travel advisory",
+      "value": "Level 1: Exercise Normal Precautions",
+      "detail": "The U.S. Department of State's travel advisory for Samoa is Level 1, \"Exercise Normal Precautions\" (dated 7 July 2026 in the State Department feed). Levels run from 1 (exercise normal precautions) to 4 (do not travel). This summary is taken from the State Department's RSS feed on 26 December 2026.",
+      "asOf": "2026-12-26",
+      "sourceTitle": "U.S. Department of State, Samoa Travel Advisory",
+      "sourceUrl": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.wsm.html"
+    },
+    "health": {
+      "label": "Health and vaccines",
+      "value": "Routine shots, plus Hepatitis A, Hepatitis B, Typhoid; dengue mosquito precautions",
+      "detail": "CDC recommends hepatitis A vaccine for unvaccinated travelers aged 1 year or older, hepatitis B vaccine for unvaccinated travelers younger than 60, and typhoid vaccine for most travelers going to Samoa, plus mosquito-bite precautions for dengue. Yellow fever vaccine is not recommended, though entry requires proof if arriving from a country with yellow fever transmission risk. Short summary of CDC's traveler page, last reviewed August 25, 2026, not medical advice; CDC advises seeing a doctor at least a month before travel.",
+      "asOf": "2026-12-26",
+      "sourceTitle": "CDC Travelers' Health, Samoa",
+      "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/samoa"
+    },
+    "emergency": {
+      "label": "Emergency numbers",
+      "value": "911 (ambulance, fire, police)",
+      "detail": "The UK Foreign, Commonwealth & Development Office's travel advice for Samoa, under Emergency services, lists 911 for ambulance, fire, and police. Read on 26 December 2026.",
+      "asOf": "2026-12-26",
+      "sourceTitle": "GOV.UK FCDO travel advice, Samoa: Getting help",
+      "sourceUrl": "https://www.gov.uk/foreign-travel-advice/samoa/getting-help"
+    }
   }
 }

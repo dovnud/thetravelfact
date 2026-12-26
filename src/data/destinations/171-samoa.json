@@ -1,0 +1,242 @@
+{
+  "order": 171,
+  "id": "samoa",
+  "kind": "country",
+  "name": "Samoa",
+  "countrySlug": "samoa",
+  "countryName": "Samoa",
+  "path": "/samoa/",
+  "dek": "Apia Observatory, WMO 91762, at 2 m. Tropical climate (3,090.0 mm across twelve monthly normals), driest June–September (112.3–143.3 mm), wettest December–February (406.3–482.8 mm), drive on the left, plug type I (230 V), and the Samoan tala.",
+  "paragraphs": [
+    "The reference station is Apia Observatory, WMO 91762 (file Samoa_Apia_76200.csv), height 2 m, at 13|48|56|S, 171|46|49|W, as the file prints it. Monthly precipitation normals report 24–29 years per month, rain days of 1 mm or more report 29–30 years, daily maximum temperatures report 26–28 years, and daily minimum temperatures report 27–30 years. The upland Afiamalu station in the WMO 1991–2020 collection was not averaged in.",
+    "Apia is warm and wet year-round. Average highs stay in a narrow band from 29.8 °C in July and August to 31.1 °C in April, and average lows run from 23.4 °C in August to 24.6 °C in February. Rainfall peaks during the southern wet season from December to March (302.0–482.8 mm per month) and eases from June to September (112.3–143.3 mm, lowest in August at 112.3 mm across 9.9 rain days). No month passes our month-list rule (average high 20–30 °C and precipitation under 100 mm) because every month exceeds 100 mm of rainfall."
+  ],
+  "season": [],
+  "climate": {
+    "caption": "Reference station: Apia Observatory, WMO 91762, at 2 m. The table is this station's, not a national average.",
+    "stationName": "Apia Observatory",
+    "stationId": "WMO 91762",
+    "period": "1991-2020",
+    "elevation": "2 m",
+    "latitude": "13|48|56|S",
+    "longitude": "171|46|49|W",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "30.6",
+        "low": "24.5",
+        "rain": "482.8",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "30.8",
+        "low": "24.6",
+        "rain": "406.3",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "30.9",
+        "low": "24.5",
+        "rain": "302.0",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "31.1",
+        "low": "24.5",
+        "rain": "231.8",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "30.6",
+        "low": "24.0",
+        "rain": "244.6",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "30.2",
+        "low": "23.9",
+        "rain": "139.2",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "29.8",
+        "low": "23.5",
+        "rain": "132.8",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "29.8",
+        "low": "23.4",
+        "rain": "112.3",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "30.0",
+        "low": "23.6",
+        "rain": "143.3",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "30.2",
+        "low": "23.9",
+        "rain": "220.7",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "30.5",
+        "low": "24.2",
+        "rain": "260.5",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "30.7",
+        "low": "24.4",
+        "rain": "413.7",
+        "precip": null
+      }
+    ],
+    "note": "World Meteorological Organization 1991–2020 climatological standard normals, distributed by NOAA NCEI (file Samoa_Apia_76200.csv, WMO station 91762). Monthly values are copied as printed; the annual precipitation total is blank in the source file (the twelve monthly normals sum to 3,090.0 mm across 173.2 rain days of 1 mm or more).",
+    "sourceTitle": "WMO climate normals 1991-2020, Apia Observatory (91762)",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-5-WMO-Normals-9120/Samoa/CSV/Samoa_Apia_76200.csv",
+    "asOf": "2026-12-26"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Type I, 230 V, 50 Hz",
+    "detail": "WorldStandards (updated 12 July 2025) lists plug type I as the official standard in Samoa, with mains electricity at 230 V and 50 Hz. Read on 26 December 2026.",
+    "asOf": "2026-12-26",
+    "sources": [
+      {
+        "sourceTitle": "WorldStandards, Power plug, socket & mains voltage in Samoa",
+        "sourceUrl": "https://www.worldstandards.eu/electricity/plug-voltage-by-country/samoa/",
+        "asOf": "2026-12-26"
+      }
+    ]
+  },
+  "driving": {
+    "label": "Driving side",
+    "value": "Left",
+    "detail": "The Samoa Land Transport Authority's Samoa National Road Code states under \"Driving on the Left Side of the Road\": \"It is essential to keep left, because if you don't you are likely to cause a head-on-crash.\" Read on 26 December 2026.",
+    "asOf": "2026-12-26",
+    "sources": [
+      {
+        "sourceTitle": "Samoa Land Transport Authority, Samoa National Road Code",
+        "sourceUrl": "https://lta.gov.ws/wp-content/uploads/2023/12/SAMOA-NATIONAL-ROAD-CODE.pdf",
+        "asOf": "2026-12-26"
+      }
+    ]
+  },
+  "tipping": null,
+  "water": null,
+  "currency": {
+    "label": "Currency",
+    "value": "Tala (WST)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives Samoa the currency name Tala and the code WST, with 2 decimal places.",
+    "asOf": "2026-12-26",
+    "sources": [
+      {
+        "sourceTitle": "ISO 4217 currency list (SIX)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2026-12-26"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "Pacific/Apia",
+    "detail": "Both IANA's zone.tab and zone1970.tab list Pacific/Apia for Samoa. Read on 26 December 2026.",
+    "asOf": "2026-12-26",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-26"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-26"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Samoa Immigration, Ministry of the Prime Minister and Cabinet",
+    "url": "https://mpmc.gov.ws/divisions/immigration/",
+    "note": "Official Samoa Immigration page covering visitor entry permits and requirements. We do not restate who needs a visa, which depends on your passport.",
+    "asOf": "2026-12-26"
+  },
+  "bestTime": {
+    "summary": "No month passes our month-list rule (average high 20–30 °C and under 100 mm) at Apia Observatory (WMO 91762) because every month exceeds 100 mm of rainfall. The driest and slightly coolest stretch is June through September (112.3–143.3 mm per month, highs 29.8–30.2 °C), with August the driest month at 112.3 mm. December through March is the wettest stretch (302.0–482.8 mm per month).",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 30.6 °C, low 24.5 °C, 482.8 mm (wettest month) across 20.5 rain days. Fails our month-list rule on both rain (above 100 mm) and heat (above 30 °C)."
+      },
+      {
+        "month": "February",
+        "note": "Average high 30.8 °C, low 24.6 °C, 406.3 mm across 18.4 rain days. Fails our month-list rule on both rain (above 100 mm) and heat (above 30 °C)."
+      },
+      {
+        "month": "March",
+        "note": "Average high 30.9 °C, low 24.5 °C, 302.0 mm across 18.1 rain days. Fails our month-list rule on both rain (above 100 mm) and heat (above 30 °C)."
+      },
+      {
+        "month": "April",
+        "note": "Average high 31.1 °C (warmest month), low 24.5 °C, 231.8 mm across 13.9 rain days. Fails our month-list rule on both rain (above 100 mm) and heat (above 30 °C)."
+      },
+      {
+        "month": "May",
+        "note": "Average high 30.6 °C, low 24.0 °C, 244.6 mm across 13.2 rain days. Fails our month-list rule on both rain (above 100 mm) and heat (above 30 °C)."
+      },
+      {
+        "month": "June",
+        "note": "Average high 30.2 °C, low 23.9 °C, 139.2 mm across 10.1 rain days. Fails our month-list rule on both rain (above 100 mm) and heat (above 30 °C)."
+      },
+      {
+        "month": "July",
+        "note": "Average high 29.8 °C, low 23.5 °C, 132.8 mm across 10.7 rain days. Fails our month-list rule on rain (above 100 mm)."
+      },
+      {
+        "month": "August",
+        "note": "Average high 29.8 °C (coolest tie), low 23.4 °C, 112.3 mm (driest month) across 9.9 rain days. Fails our month-list rule on rain (above 100 mm)."
+      },
+      {
+        "month": "September",
+        "note": "Average high 30.0 °C, low 23.6 °C, 143.3 mm across 12.0 rain days. Fails our month-list rule on rain (above 100 mm)."
+      },
+      {
+        "month": "October",
+        "note": "Average high 30.2 °C, low 23.9 °C, 220.7 mm across 13.1 rain days. Fails our month-list rule on both rain (above 100 mm) and heat (above 30 °C)."
+      },
+      {
+        "month": "November",
+        "note": "Average high 30.5 °C, low 24.2 °C, 260.5 mm across 15.5 rain days. Fails our month-list rule on both rain (above 100 mm) and heat (above 30 °C)."
+      },
+      {
+        "month": "December",
+        "note": "Average high 30.7 °C, low 24.4 °C, 413.7 mm across 17.8 rain days. Fails our month-list rule on both rain (above 100 mm) and heat (above 30 °C)."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Apia Observatory (91762)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-5-WMO-Normals-9120/Samoa/CSV/Samoa_Apia_76200.csv",
+        "asOf": "2026-12-26"
+      }
+    ],
+    "asOf": "2026-12-26"
+  }
+}

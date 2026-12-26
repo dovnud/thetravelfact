@@ -170,5 +170,66 @@
     "publisher": "Ministero degli Affari Esteri",
     "url": "https://www.esteri.it/en/ministero/sportello_info/domandefrequenti/sezione_visti_entrare_in_italia/",
     "note": "The foreign ministry's entry page, which sends you to the Visa for Italy database. We do not restate a visa rule."
+  },
+  "bestTime": {
+    "summary": "Four months pass our month-list rule (average high 20–30 °C and under 100 mm) at Firenze Peretola (WMO 16170): April, May, June, and September. July (32.27 °C) and August (32.42 °C) fail on heat, October (105.10 mm) fails on rain, November fails on both rain and temperature, and December through March fail on temperature (below 20 °C).",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 11.19 °C, low 2.06 °C, 58.06 mm precipitation. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "February",
+        "note": "Average high 12.68 °C, low 2.54 °C, 63.78 mm precipitation. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "March",
+        "note": "Average high 16.20 °C, low 5.07 °C, 61.42 mm precipitation. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "April",
+        "note": "Average high 20.00 °C, low 8.05 °C, 67.17 mm precipitation. Passes our month-list rule."
+      },
+      {
+        "month": "May",
+        "note": "Average high 24.34 °C, low 11.90 °C, 63.01 mm precipitation. Passes our month-list rule."
+      },
+      {
+        "month": "June",
+        "note": "Average high 29.05 °C, low 16.01 °C, 44.80 mm precipitation. Passes our month-list rule."
+      },
+      {
+        "month": "July",
+        "note": "Average high 32.27 °C, low 18.44 °C, 24.62 mm precipitation. Fails our month-list rule on heat (above 30 °C)."
+      },
+      {
+        "month": "August",
+        "note": "Average high 32.42 °C, low 18.45 °C, 36.46 mm precipitation. Fails our month-list rule on heat (above 30 °C)."
+      },
+      {
+        "month": "September",
+        "note": "Average high 27.32 °C, low 14.98 °C, 66.76 mm precipitation. Passes our month-list rule."
+      },
+      {
+        "month": "October",
+        "note": "Average high 21.53 °C, low 10.90 °C, 105.10 mm precipitation. Fails our month-list rule on rain (100 mm or more)."
+      },
+      {
+        "month": "November",
+        "note": "Average high 15.60 °C, low 6.43 °C, 115.25 mm precipitation. Fails our month-list rule on temperature (below 20 °C) and rain (100 mm or more)."
+      },
+      {
+        "month": "December",
+        "note": "Average high 11.38 °C, low 2.61 °C, 81.36 mm precipitation. Fails our month-list rule on temperature (below 20 °C)."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Firenze Peretola (16170)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-6-WMO-Normals-9120/Italy/CSV/Firenze_Peretola_16170.csv",
+        "asOf": "2026-12-26"
+      }
+    ],
+    "asOf": "2026-12-26"
   }
 }

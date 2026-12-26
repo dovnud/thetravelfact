@@ -170,5 +170,66 @@
     "publisher": "Ministero degli Affari Esteri",
     "url": "https://www.esteri.it/en/ministero/sportello_info/domandefrequenti/sezione_visti_entrare_in_italia/",
     "note": "The foreign ministry's entry page, which sends you to the Visa for Italy database. We do not restate a visa rule."
+  },
+  "bestTime": {
+    "summary": "Five months pass our month-list rule (average high 20–30 °C and under 100 mm) at Roma Fiumicino (WMO 16242): May, June, July, September, and October. No month reaches 100 mm of precipitation. August fails just above the heat cap (30.02 °C), and November through April fail on temperature (below 20 °C).",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 13.23 °C, low 3.43 °C, 53.84 mm precipitation. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "February",
+        "note": "Average high 13.93 °C, low 3.71 °C, 57.90 mm precipitation. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "March",
+        "note": "Average high 16.10 °C, low 5.71 °C, 51.50 mm precipitation. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "April",
+        "note": "Average high 18.89 °C, low 8.20 °C, 46.72 mm precipitation. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "May",
+        "note": "Average high 22.98 °C, low 11.80 °C, 37.09 mm precipitation. Passes our month-list rule."
+      },
+      {
+        "month": "June",
+        "note": "Average high 27.09 °C, low 15.86 °C, 18.66 mm precipitation. Passes our month-list rule."
+      },
+      {
+        "month": "July",
+        "note": "Average high 29.56 °C, low 18.42 °C, 12.31 mm precipitation. Passes our month-list rule."
+      },
+      {
+        "month": "August",
+        "note": "Average high 30.02 °C, low 18.89 °C, 23.33 mm precipitation. Fails our month-list rule on heat (above 30 °C)."
+      },
+      {
+        "month": "September",
+        "note": "Average high 26.43 °C, low 15.99 °C, 59.79 mm precipitation. Passes our month-list rule."
+      },
+      {
+        "month": "October",
+        "note": "Average high 22.43 °C, low 12.33 °C, 89.97 mm precipitation. Passes our month-list rule."
+      },
+      {
+        "month": "November",
+        "note": "Average high 17.83 °C, low 8.52 °C, 98.93 mm precipitation. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "December",
+        "note": "Average high 14.11 °C, low 4.85 °C, 72.61 mm precipitation. Fails our month-list rule on temperature (below 20 °C)."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Roma Fiumicino (16242)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-6-WMO-Normals-9120/Italy/CSV/Roma_Fiumicino_16242.csv",
+        "asOf": "2026-12-26"
+      }
+    ],
+    "asOf": "2026-12-26"
   }
 }

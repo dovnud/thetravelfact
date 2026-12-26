@@ -1432,4 +1432,28 @@ export const photos: Record<string, PhotoCredit> = {
     licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
     page: "https://commons.wikimedia.org/wiki/File:Kenchoji_Main_Complex.jpg",
   },
+  "belarus": {
+    src: "/photos/belarus.jpg",
+    alt: "Aerial view of central Minsk along the Svislach River in Belarus",
+    credit: "Homoatrox",
+    license: "CC BY-SA 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
+    page: "https://commons.wikimedia.org/wiki/File:View_of_Minsk_(180819)_09.jpg",
+  },
+  "samoa": {
+    src: "/photos/samoa.jpg",
+    alt: "Traditional open-sided fale along the shoreline of Manono Island in Samoa",
+    credit: "Sonja Pieper",
+    license: "CC BY-SA 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0",
+    page: "https://commons.wikimedia.org/wiki/File:Fale_on_Manono_Island.jpg",
+  },
+  "vietnam-rainy-season": {
+    src: "/photos/vietnam-rainy-season.jpg",
+    alt: "Aerial view of Hue and the Perfume River under cloud cover in central Vietnam",
+    credit: "Lê Huy Hoàng Hải",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    page: "https://commons.wikimedia.org/wiki/File:Th%C3%A0nh_ph%E1%BB%91_Hu%E1%BA%BF_nh%C3%ACn_t%E1%BB%AB_tr%C3%AAn_cao_(2).jpg",
+  },
 };

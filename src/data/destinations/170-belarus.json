@@ -1,0 +1,230 @@
+{
+  "order": 170,
+  "id": "belarus",
+  "kind": "country",
+  "name": "Belarus",
+  "countrySlug": "belarus",
+  "countryName": "Belarus",
+  "path": "/belarus/",
+  "dek": "Minsk, WMO 26850, at 156 m. Continental climate (687.5 mm a year, 40.0–97.5 mm per month), three warm summer months (June–August, 22.4–24.3 °C), sub-freezing winters, plugs C and F (230 V), and the Belarusian ruble.",
+  "paragraphs": [
+    "The reference station is Minsk, WMO 26850, height 156 m, at 53|55|43|N, 027|38|07|E, as the file prints it. Precipitation, rain days of 1 mm or more, and sunshine duration each report 30 years of observations in every month; daily maximum and daily minimum temperatures each report 29 years in every month. Other Belarus stations in the WMO 1991–2020 collection were not averaged in.",
+    "Precipitation in Minsk totals 687.5 mm across 115.2 rain days per year, from 40.0 mm in February to 97.5 mm in July; no month reaches 100 mm. Average highs run from -1.9 °C in January to 24.3 °C in July, and average lows from -6.6 °C in January to 12.9 °C in July, with 1,793.9 hours of sunshine annually (275.4 hours in June against 24.2 hours in December). Under our month-list rule (average high 20–30 °C and precipitation under 100 mm), three months pass: June, July, and August."
+  ],
+  "season": [],
+  "climate": {
+    "caption": "Reference station: Minsk, WMO 26850, at 156 m. The table is this station's, not a national average.",
+    "stationName": "Minsk",
+    "stationId": "WMO 26850",
+    "period": "1991-2020",
+    "elevation": "156 m",
+    "latitude": "53|55|43|N",
+    "longitude": "027|38|07|E",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "-1.9",
+        "low": "-6.6",
+        "rain": "46.8",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "-0.8",
+        "low": "-6.3",
+        "rain": "40.0",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "4.5",
+        "low": "-3.1",
+        "rain": "41.3",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "12.8",
+        "low": "2.1",
+        "rain": "43.1",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "18.9",
+        "low": "7.2",
+        "rain": "65.8",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "22.4",
+        "low": "10.9",
+        "rain": "79.2",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "24.3",
+        "low": "12.9",
+        "rain": "97.5",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "23.6",
+        "low": "12.0",
+        "rain": "71.0",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "17.5",
+        "low": "7.6",
+        "rain": "51.6",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "10.3",
+        "low": "3.0",
+        "rain": "55.3",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "3.6",
+        "low": "-1.1",
+        "rain": "49.1",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "-0.6",
+        "low": "-4.9",
+        "rain": "46.8",
+        "precip": null
+      }
+    ],
+    "note": "World Meteorological Organization 1991–2020 climatological standard normals, distributed by NOAA NCEI. Monthly values are copied as printed. Precipitation (687.5 mm per year), rain days of 1 mm or more (115.2 per year), and sunshine duration (1,793.9 hours per year) each report 30 years in every month; daily maximum and daily minimum temperatures each report 29 years in every month.",
+    "sourceTitle": "WMO climate normals 1991-2020, Minsk (26850)",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-6-WMO-Normals-9120/Belarus/CSV/MINSK_26850.csv",
+    "asOf": "2026-12-26"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Types C and F, 230 V, 50 Hz",
+    "detail": "WorldStandards (updated 12 July 2025) lists plug types C and F as the official standards in Belarus, with mains electricity at 230 V and 50 Hz. Read on 26 December 2026.",
+    "asOf": "2026-12-26",
+    "sources": [
+      {
+        "sourceTitle": "WorldStandards, Power plug, socket & mains voltage in Belarus",
+        "sourceUrl": "https://www.worldstandards.eu/electricity/plug-voltage-by-country/belarus/",
+        "asOf": "2026-12-26"
+      }
+    ]
+  },
+  "driving": null,
+  "tipping": null,
+  "water": null,
+  "currency": {
+    "label": "Currency",
+    "value": "Belarusian Ruble (BYN)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives Belarus the currency name Belarusian Ruble and the code BYN, with 2 decimal places.",
+    "asOf": "2026-12-26",
+    "sources": [
+      {
+        "sourceTitle": "ISO 4217 currency list (SIX)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2026-12-26"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "Europe/Minsk",
+    "detail": "Both IANA's zone.tab and zone1970.tab list Europe/Minsk for Belarus. Read on 26 December 2026.",
+    "asOf": "2026-12-26",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-26"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-26"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Ministry of Foreign Affairs of the Republic of Belarus",
+    "url": "https://mfa.gov.by/en/visa/oformlenie/",
+    "note": "Official Ministry of Foreign Affairs page on entry visas and application procedures for Belarus. We do not restate who needs a visa, which depends on your passport; check official guidance and the Level 4 travel advisory before travel.",
+    "asOf": "2026-12-26"
+  },
+  "bestTime": {
+    "summary": "Three months pass our month-list rule (average high 20–30 °C and under 100 mm) at Minsk (WMO 26850): June, July, and August, with average highs from 22.4 °C to 24.3 °C. No month reaches 100 mm of precipitation. September through May fail on temperature (below 20 °C), with January averaging -1.9 °C by day and -6.6 °C overnight.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high -1.9 °C (coolest month), low -6.6 °C, 46.8 mm across 11.3 rain days. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "February",
+        "note": "Average high -0.8 °C, low -6.3 °C, 40.0 mm (driest month) across 10.1 rain days. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "March",
+        "note": "Average high 4.5 °C, low -3.1 °C, 41.3 mm across 9.0 rain days. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "April",
+        "note": "Average high 12.8 °C, low 2.1 °C, 43.1 mm across 7.4 rain days. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "May",
+        "note": "Average high 18.9 °C, low 7.2 °C, 65.8 mm across 9.5 rain days. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "June",
+        "note": "Average high 22.4 °C, low 10.9 °C, 79.2 mm across 10.0 rain days (275.4 sunshine hours, sunniest month). Passes our month-list rule."
+      },
+      {
+        "month": "July",
+        "note": "Average high 24.3 °C (warmest month), low 12.9 °C, 97.5 mm (wettest month) across 10.7 rain days. Passes our month-list rule."
+      },
+      {
+        "month": "August",
+        "note": "Average high 23.6 °C, low 12.0 °C, 71.0 mm across 8.4 rain days. Passes our month-list rule."
+      },
+      {
+        "month": "September",
+        "note": "Average high 17.5 °C, low 7.6 °C, 51.6 mm across 8.4 rain days. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "October",
+        "note": "Average high 10.3 °C, low 3.0 °C, 55.3 mm across 9.4 rain days. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "November",
+        "note": "Average high 3.6 °C, low -1.1 °C, 49.1 mm across 10.1 rain days. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "December",
+        "note": "Average high -0.6 °C, low -4.9 °C, 46.8 mm across 10.9 rain days (24.2 sunshine hours). Fails our month-list rule on temperature (below 20 °C)."
+      }
+    ],
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Minsk (26850)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-6-WMO-Normals-9120/Belarus/CSV/MINSK_26850.csv",
+        "asOf": "2026-12-26"
+      }
+    ],
+    "asOf": "2026-12-26"
+  }
+}
