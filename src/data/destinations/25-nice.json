@@ -171,5 +171,66 @@
     "url": "https://france-visas.gouv.fr/",
     "note": "The government's visa portal. We do not restate a visa rule.",
     "asOf": "2026-11-15"
+  },
+  "bestTime": {
+    "summary": "Five months pass our month-list rule (average high 20–30 °C and under 100 mm) at Nice (WMO 07690): May, June, July, August, and September, with average highs from 21.0 °C to 27.9 °C and a dry summer trough (13.6 mm in July, 17.2 mm in August). October stays warm (21.0 °C) but fails on rainfall (127.9 mm); November fails on both temperature and rainfall (138.4 mm, wettest month); December through April fail on temperature (below 20 °C).",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 13.3 °C (coolest month), low 5.8 °C, 73.5 mm of precipitation. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "February",
+        "note": "Average high 13.5 °C, low 6.1 °C, 53.6 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "March",
+        "note": "Average high 15.4 °C, low 8.3 °C, 51.0 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "April",
+        "note": "Average high 17.4 °C, low 10.8 °C, 68.8 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "May",
+        "note": "Average high 21.0 °C, low 14.5 °C, 40.3 mm. Passes our month-list rule."
+      },
+      {
+        "month": "June",
+        "note": "Average high 24.7 °C, low 18.1 °C, 35.7 mm. Passes our month-list rule."
+      },
+      {
+        "month": "July",
+        "note": "Average high 27.5 °C, low 20.8 °C, 13.6 mm (driest month). Passes our month-list rule."
+      },
+      {
+        "month": "August",
+        "note": "Average high 27.9 °C (warmest month), low 21.1 °C, 17.2 mm. Passes our month-list rule."
+      },
+      {
+        "month": "September",
+        "note": "Average high 24.8 °C, low 17.7 °C, 81.0 mm. Passes our month-list rule."
+      },
+      {
+        "month": "October",
+        "note": "Average high 21.0 °C, low 14.0 °C, 127.9 mm. Warm enough, but fails our month-list rule on rainfall (100 mm or more)."
+      },
+      {
+        "month": "November",
+        "note": "Average high 17.0 °C, low 9.7 °C, 138.4 mm (wettest month). Fails our month-list rule on both temperature and rainfall."
+      },
+      {
+        "month": "December",
+        "note": "Average high 14.1 °C, low 6.6 °C, 90.3 mm. Fails our month-list rule on temperature (below 20 °C)."
+      }
+    ],
+    "asOf": "2026-12-27",
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Nice (07690)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-6-WMO-Normals-9120/France/CSV/NICE_07690.csv",
+        "asOf": "2026-12-27"
+      }
+    ]
   }
 }

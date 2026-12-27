@@ -2978,5 +2978,57 @@
       "sourceTitle": "GOV.UK FCDO travel advice, Samoa: Getting help",
       "sourceUrl": "https://www.gov.uk/foreign-travel-advice/samoa/getting-help"
     }
+  },
+  "dominica": {
+    "advisory": {
+      "label": "Travel advisory",
+      "value": "Level 1: Exercise Normal Precautions",
+      "detail": "The U.S. Department of State's travel advisory for Dominica is Level 1, \"Exercise Normal Precautions\" (dated 20 May 2026 in the State Department feed). Levels run from 1 (exercise normal precautions) to 4 (do not travel). This summary is taken from the State Department's RSS feed on 27 December 2026.",
+      "asOf": "2026-12-27",
+      "sourceTitle": "U.S. Department of State, Dominica Travel Advisory",
+      "sourceUrl": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.dma.html"
+    },
+    "health": {
+      "label": "Health and vaccines",
+      "value": "Routine shots, plus Hepatitis A, Hepatitis B; Typhoid for rural exposure; dengue and Zika mosquito precautions",
+      "detail": "CDC recommends hepatitis A vaccine for unvaccinated travelers aged 1 year or older and hepatitis B vaccine for unvaccinated travelers of all ages going to Dominica, plus typhoid for travelers visiting rural areas or staying long-term, and mosquito-bite precautions for dengue and Zika. Dogs infected with rabies are not commonly found in Dominica. Yellow fever vaccine is not recommended for direct travel from the United States. Short summary of CDC's traveler page, last reviewed August 25, 2026, not medical advice; CDC advises seeing a doctor at least a month before travel.",
+      "asOf": "2026-12-27",
+      "sourceTitle": "CDC Travelers' Health, Dominica",
+      "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/dominica"
+    },
+    "emergency": {
+      "label": "Emergency numbers",
+      "value": "999 (ambulance, fire, police)",
+      "detail": "The UK Foreign, Commonwealth & Development Office's travel advice for Dominica, under Emergency services, lists 999 for ambulance, fire, and police. Read on 27 December 2026.",
+      "asOf": "2026-12-27",
+      "sourceTitle": "GOV.UK FCDO travel advice, Dominica: Getting help",
+      "sourceUrl": "https://www.gov.uk/foreign-travel-advice/dominica/getting-help"
+    }
+  },
+  "st-kitts-and-nevis": {
+    "advisory": {
+      "label": "Travel advisory",
+      "value": "Level 1: Exercise Normal Precautions",
+      "detail": "The U.S. Department of State's travel advisory for Saint Kitts and Nevis is Level 1, \"Exercise Normal Precautions\" (dated 7 July 2026 in the State Department feed), noting that the country regularly experiences hurricanes. Levels run from 1 (exercise normal precautions) to 4 (do not travel). This summary is taken from the State Department's RSS feed on 27 December 2026.",
+      "asOf": "2026-12-27",
+      "sourceTitle": "U.S. Department of State, Saint Kitts and Nevis Travel Advisory",
+      "sourceUrl": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.kna.html"
+    },
+    "health": {
+      "label": "Health and vaccines",
+      "value": "Routine shots, plus Hepatitis A, Hepatitis B; Typhoid for rural exposure; dengue mosquito precautions",
+      "detail": "CDC recommends hepatitis A vaccine for unvaccinated travelers aged 1 year or older and hepatitis B vaccine for unvaccinated travelers of all ages going to Saint Kitts and Nevis, plus typhoid for travelers visiting rural areas or staying long-term, and mosquito-bite precautions for dengue. Dogs infected with rabies are not commonly found in Saint Kitts and Nevis. Yellow fever vaccine is not recommended for direct travel from the United States. Short summary of CDC's traveler page, last reviewed August 25, 2026, not medical advice; CDC advises seeing a doctor at least a month before travel.",
+      "asOf": "2026-12-27",
+      "sourceTitle": "CDC Travelers' Health, Saint Kitts and Nevis",
+      "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/st-kitts-and-nevis"
+    },
+    "emergency": {
+      "label": "Emergency numbers",
+      "value": "Ambulance 911 · Fire 333 · Police 911",
+      "detail": "The UK Foreign, Commonwealth & Development Office's travel advice for St Kitts and Nevis, under Emergency services, lists ambulance 911, fire 333, and police 911 (plus Coastguard 465 8484 or 466 9280). Read on 27 December 2026.",
+      "asOf": "2026-12-27",
+      "sourceTitle": "GOV.UK FCDO travel advice, St Kitts and Nevis: Getting help",
+      "sourceUrl": "https://www.gov.uk/foreign-travel-advice/st-kitts-and-nevis/getting-help"
+    }
   }
 }

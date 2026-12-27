@@ -171,5 +171,66 @@
     "url": "https://france-visas.gouv.fr/",
     "note": "The government's visa portal. We do not restate a visa rule.",
     "asOf": "2026-11-15"
+  },
+  "bestTime": {
+    "summary": "Five months pass our month-list rule (average high 20–30 °C and under 100 mm) at Paris-Montsouris (WMO 07156): May, June, July, August, and September, with average highs from 20.2 °C to 25.7 °C. No month reaches 100 mm of precipitation (ranging from 41.8 mm in February to 69.0 mm in May). October through April fail on temperature (below 20 °C), with January averaging 7.6 °C by day and 3.2 °C overnight.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 7.6 °C (coolest month), low 3.2 °C, 47.6 mm of precipitation. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "February",
+        "note": "Average high 8.8 °C, low 3.3 °C, 41.8 mm (driest month). Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "March",
+        "note": "Average high 12.8 °C, low 5.6 °C, 45.2 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "April",
+        "note": "Average high 16.6 °C, low 7.9 °C, 45.8 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "May",
+        "note": "Average high 20.2 °C, low 11.1 °C, 69.0 mm (wettest month). Passes our month-list rule."
+      },
+      {
+        "month": "June",
+        "note": "Average high 23.4 °C, low 14.2 °C, 51.3 mm. Passes our month-list rule."
+      },
+      {
+        "month": "July",
+        "note": "Average high 25.7 °C (warmest month), low 16.2 °C, 59.4 mm. Passes our month-list rule."
+      },
+      {
+        "month": "August",
+        "note": "Average high 25.6 °C, low 16.0 °C, 58.0 mm. Passes our month-list rule."
+      },
+      {
+        "month": "September",
+        "note": "Average high 21.5 °C, low 13.0 °C, 44.7 mm. Passes our month-list rule."
+      },
+      {
+        "month": "October",
+        "note": "Average high 16.5 °C, low 9.9 °C, 55.2 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "November",
+        "note": "Average high 11.1 °C, low 6.2 °C, 54.3 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "December",
+        "note": "Average high 8.0 °C, low 3.8 °C, 62.0 mm. Fails our month-list rule on temperature (below 20 °C)."
+      }
+    ],
+    "asOf": "2026-12-27",
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Paris-Montsouris (07156)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-6-WMO-Normals-9120/France/CSV/PARIS_MONTSOURIS_07156.csv",
+        "asOf": "2026-12-27"
+      }
+    ]
   }
 }

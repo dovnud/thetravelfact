@@ -977,3 +977,23 @@ Why: large low-KD informational cluster (10,240+/mo) that does not cannibalize /
 ### Site unit, 26 December 2026
 
 Added sourced month-by-month `bestTime` sections to all 5 Italy city sheets (**Rome, Florence, Venice, Milan, Naples**), derived from each sheet's existing 1991–2020 WMO climate table, completing `bestTime` coverage across all 6 Italy sheets.
+
+### Country candidates & story pull, 27 December 2026
+
+Pulled 27 December 2026 from DataForSEO Labs `google/keyword_overview/live` (US, English, 35 keywords, cost $0.01596).
+
+- Country demand checked (unbuilt): saint lucia 301,000 (st lucia weather 9,900 KD 2, best time to visit st lucia 4,400 KD 0 — **blocked**: both NOAA NCEI WMO 1991–2020 CSVs, George F L Charles 78947 and Hewanorra 78948, contain precipitation only and no temperature rows), bhutan 165,000, papua new guinea 135,000, dominica 110,000 (dominica weather 1,300 KD 2, best time to visit dominica 260 KD 0 — Douglas Charles Airport 78905 complete), namibia 110,000 (best time to visit namibia 720 KD 0, namibia weather 320 KD 10), botswana 90,500 (botswana weather 720 KD 0, best time to visit botswana 390 KD 0), tonga 90,500, vanuatu 90,500, the gambia 74,000 (gambia weather 590 KD 0, best time to visit gambia 30 KD 0), st kitts and nevis 40,500 (st kitts weather 4,400 KD 0, best time to visit st kitts 320 KD 0 — R.L. Bradshaw 78858 complete), saint vincent and the grenadines 40,500.
+
+**Picks: Dominica and St Kitts and Nevis.** Highest remaining unbuilt travel demand with verified, internally consistent 1991–2020 NOAA NCEI station files (Douglas Charles Airport WMO 78905 and Robert L. Bradshaw International Airport WMO 78858). Next candidates to verify in WMO 1991–2020: Namibia, Botswana, Papua New Guinea, Bhutan, Tonga, Vanuatu, The Gambia (Banjul 61711 already verified).
+
+### Story pick, 27 December 2026
+
+31. **rainy season in bali** — 1,600, KD 0, informational. URL: /journal/rainy-season-in-bali/.
+
+Cluster (US English, 27 December 2026): rainy season in bali 1,600 (KD 0), bali rainy season 1,600 (KD 0), wet season in bali 1,600 (KD 0), when is rainy season in bali 880 (KD 3), bali weather by month 720 (KD 2), rainy season in indonesia 480 (KD 6), bali dry season 320 (KD 4), bali monsoon season 110 (KD 0), ubud rainy season 10, wettest month in bali 10. Total cluster volume: 7,330+/mo, KD 0–6.
+
+Why: strong zero-to-low-KD informational cluster (7,330+/mo) that does not cannibalize /indonesia/bali/ (single-station sheet), answered cleanly with 1991–2020 JMA ClimatView & NOAA NCEI WMO normals across Denpasar (97230), Banyuwangi (96987), Lombok (97240), Java, and the Lesser Sunda Islands.
+
+### Site unit, 27 December 2026
+
+Added sourced month-by-month `bestTime` sections to all 4 France sheets (**France, Paris, Nice, Lyon**), derived from each sheet's existing 1991–2020 WMO climate table.

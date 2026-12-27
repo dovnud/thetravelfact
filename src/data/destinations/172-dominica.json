@@ -1,0 +1,242 @@
+{
+  "order": 172,
+  "id": "dominica",
+  "kind": "country",
+  "name": "Dominica",
+  "countrySlug": "dominica",
+  "countryName": "Dominica",
+  "path": "/dominica/",
+  "dek": "Douglas Charles Airport, WMO 78905, at 12 m. Wet tropical climate (2,569.2 mm a year across 221.7 rain days), warm year-round (28.5–31.1 °C highs), plug type G (230 V, 50 Hz), drives on the left, and the East Caribbean dollar.",
+  "paragraphs": [
+    "The reference station is Douglas Charles Airport, WMO 78905, height 12 m, at 15|32|00|N, 61|18|00|W, as the WMO 1991–2020 file prints it. Dominica's other station in the collection, Canefield Airport (WMO 78906), prints daily minimum temperatures higher than daily mean temperatures in every month (25.7 °C vs 21.7 °C in January) and was not used or averaged in.",
+    "Precipitation at Douglas Charles Airport totals 2,569.2 mm across 221.7 rain days of 1 mm or more per year, peaking from July through November (235.3 to 347.1 mm a month) and dipping to 85.1 mm in February. Average highs stay in a narrow band from 28.5 °C in January and February to 31.1 °C in September, with overnight lows between 22.1 °C and 25.0 °C and 2,721.0 hours of sunshine a year. Under our month-list rule (average high 20–30 °C and precipitation under 100 mm), only February passes."
+  ],
+  "season": [],
+  "climate": {
+    "caption": "Reference station: Douglas Charles Airport, WMO 78905, at 12 m. The table is this station's, not a national average.",
+    "stationName": "Douglas Charles Airport",
+    "stationId": "WMO 78905",
+    "period": "1991-2020",
+    "elevation": "12 m",
+    "latitude": "15|32|00|N",
+    "longitude": "61|18|00|W",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "28.5",
+        "low": "22.3",
+        "rain": "142.6",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "28.5",
+        "low": "22.1",
+        "rain": "85.1",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "28.8",
+        "low": "22.1",
+        "rain": "110.5",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "29.5",
+        "low": "22.9",
+        "rain": "179.3",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "30.1",
+        "low": "24.0",
+        "rain": "203.3",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "30.5",
+        "low": "25.0",
+        "rain": "189.9",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "30.7",
+        "low": "24.9",
+        "rain": "235.3",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "31.0",
+        "low": "24.7",
+        "rain": "267.9",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "31.1",
+        "low": "24.0",
+        "rain": "298.4",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "30.8",
+        "low": "23.7",
+        "rain": "322.5",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "29.9",
+        "low": "23.3",
+        "rain": "347.1",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "29.0",
+        "low": "22.7",
+        "rain": "206.9",
+        "precip": null
+      }
+    ],
+    "note": "World Meteorological Organization 1991–2020 climatological standard normals, distributed by NOAA NCEI. Monthly values are copied as printed. Annual precipitation is 2,569.2 mm across 221.7 rain days of 1 mm or more, with 2,721.0 sunshine hours per year.",
+    "sourceTitle": "WMO climate normals 1991-2020, Douglas Charles Airport (78905)",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-4-WMO-Normals-9120/Dominica/CSV/DouglasCharlesAP_78905.csv",
+    "asOf": "2026-12-27"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Type G, 230 V, 50 Hz",
+    "detail": "WorldStandards (updated 11 July 2025) lists plug type G as the official standard in Dominica, with mains electricity at 230 V and 50 Hz. Read on 27 December 2026.",
+    "asOf": "2026-12-27",
+    "sources": [
+      {
+        "sourceTitle": "WorldStandards, Power plug, socket & mains voltage in Dominica",
+        "sourceUrl": "https://www.worldstandards.eu/electricity/plug-voltage-by-country/dominica/",
+        "asOf": "2026-12-27"
+      }
+    ]
+  },
+  "driving": {
+    "label": "Driving side",
+    "value": "Left",
+    "detail": "Discover Dominica Authority's Getting Around Dominica guide states: \"Drive on the left and allow extra time for winding mountain roads.\" Read on 27 December 2026.",
+    "asOf": "2026-12-27",
+    "sources": [
+      {
+        "sourceTitle": "Discover Dominica Authority, Getting Around Dominica",
+        "sourceUrl": "https://discoverdominica.com/en/getting-around-dominica",
+        "asOf": "2026-12-27"
+      }
+    ]
+  },
+  "tipping": null,
+  "water": null,
+  "currency": {
+    "label": "Currency",
+    "value": "East Caribbean Dollar (XCD)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives Dominica the currency name East Caribbean Dollar and the code XCD, with 2 decimal places.",
+    "asOf": "2026-12-27",
+    "sources": [
+      {
+        "sourceTitle": "ISO 4217 currency list (SIX)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2026-12-27"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "America/Dominica",
+    "detail": "IANA's zone.tab lists America/Dominica for Dominica; zone1970.tab links DM to America/Puerto_Rico (Atlantic Standard Time, UTC-4, no daylight saving time). Read on 27 December 2026.",
+    "asOf": "2026-12-27",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-27"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-27"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Discover Dominica Authority",
+    "url": "https://discoverdominica.com/travel-dominica-entry-requirements/",
+    "note": "Official tourism authority page on entry requirements, passport validity, and online immigration forms for Dominica. We do not restate who needs a visa, which depends on your passport.",
+    "asOf": "2026-12-27"
+  },
+  "bestTime": {
+    "summary": "Only February passes our month-list rule (average high 20–30 °C and under 100 mm) at Douglas Charles Airport (WMO 78905), with a 28.5 °C high and 85.1 mm of rain. January, March, April, November, and December fail on rainfall (110.5 to 347.1 mm); May through October fail on both rainfall (189.9 to 322.5 mm) and daytime highs above 30 °C.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 28.5 °C, low 22.3 °C, 142.6 mm across 19.0 rain days. Fails our month-list rule on rainfall (100 mm or more)."
+      },
+      {
+        "month": "February",
+        "note": "Average high 28.5 °C, low 22.1 °C, 85.1 mm (driest month) across 14.8 rain days. Passes our month-list rule."
+      },
+      {
+        "month": "March",
+        "note": "Average high 28.8 °C, low 22.1 °C, 110.5 mm across 14.4 rain days. Fails our month-list rule on rainfall (100 mm or more)."
+      },
+      {
+        "month": "April",
+        "note": "Average high 29.5 °C, low 22.9 °C, 179.3 mm across 16.2 rain days. Fails our month-list rule on rainfall (100 mm or more)."
+      },
+      {
+        "month": "May",
+        "note": "Average high 30.1 °C, low 24.0 °C, 203.3 mm across 16.5 rain days. Fails our month-list rule on both temperature (above 30 °C) and rainfall."
+      },
+      {
+        "month": "June",
+        "note": "Average high 30.5 °C, low 25.0 °C, 189.9 mm across 17.3 rain days. Fails our month-list rule on both temperature and rainfall."
+      },
+      {
+        "month": "July",
+        "note": "Average high 30.7 °C, low 24.9 °C, 235.3 mm across 20.8 rain days. Fails our month-list rule on both temperature and rainfall."
+      },
+      {
+        "month": "August",
+        "note": "Average high 31.0 °C, low 24.7 °C, 267.9 mm across 21.7 rain days (252.9 sunshine hours, sunniest month). Fails on both temperature and rainfall."
+      },
+      {
+        "month": "September",
+        "note": "Average high 31.1 °C (warmest month), low 24.0 °C, 298.4 mm across 19.0 rain days. Fails on both temperature and rainfall."
+      },
+      {
+        "month": "October",
+        "note": "Average high 30.8 °C, low 23.7 °C, 322.5 mm across 21.6 rain days. Fails on both temperature and rainfall."
+      },
+      {
+        "month": "November",
+        "note": "Average high 29.9 °C, low 23.3 °C, 347.1 mm (wettest month) across 20.6 rain days. Fails our month-list rule on rainfall (100 mm or more)."
+      },
+      {
+        "month": "December",
+        "note": "Average high 29.0 °C, low 22.7 °C, 206.9 mm across 19.8 rain days. Fails our month-list rule on rainfall (100 mm or more)."
+      }
+    ],
+    "asOf": "2026-12-27",
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Douglas Charles Airport (78905)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-4-WMO-Normals-9120/Dominica/CSV/DouglasCharlesAP_78905.csv",
+        "asOf": "2026-12-27"
+      }
+    ]
+  }
+}

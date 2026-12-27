@@ -171,5 +171,66 @@
     "url": "https://france-visas.gouv.fr/",
     "note": "The government's visa portal. We do not restate a visa rule.",
     "asOf": "2026-11-15"
+  },
+  "bestTime": {
+    "summary": "Five months pass our month-list rule (average high 20–30 °C and under 100 mm) at Lyon-Bron (WMO 07480): May, June, July, August, and September, with average highs from 21.5 °C to 28.2 °C and 65.5 to 82.5 mm of precipitation. No month reaches 100 mm, though October sits at 99.8 mm. October through April fail on temperature (below 20 °C), with January averaging 7.1 °C by day and 1.1 °C overnight.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 7.1 °C (coolest month), low 1.1 °C, 49.8 mm of precipitation. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "February",
+        "note": "Average high 9.0 °C, low 1.4 °C, 41.6 mm (driest month). Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "March",
+        "note": "Average high 13.8 °C, low 4.2 °C, 49.4 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "April",
+        "note": "Average high 17.4 °C, low 7.2 °C, 68.9 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "May",
+        "note": "Average high 21.5 °C, low 11.2 °C, 80.9 mm. Passes our month-list rule."
+      },
+      {
+        "month": "June",
+        "note": "Average high 25.6 °C, low 15.0 °C, 74.1 mm. Passes our month-list rule."
+      },
+      {
+        "month": "July",
+        "note": "Average high 28.2 °C (warmest month), low 17.0 °C, 67.4 mm. Passes our month-list rule."
+      },
+      {
+        "month": "August",
+        "note": "Average high 28.0 °C, low 16.6 °C, 65.5 mm. Passes our month-list rule."
+      },
+      {
+        "month": "September",
+        "note": "Average high 23.1 °C, low 12.8 °C, 82.5 mm. Passes our month-list rule."
+      },
+      {
+        "month": "October",
+        "note": "Average high 17.7 °C, low 9.6 °C, 99.8 mm (wettest month). Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "November",
+        "note": "Average high 11.4 °C, low 4.9 °C, 87.2 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "December",
+        "note": "Average high 7.7 °C, low 2.0 °C, 53.7 mm. Fails our month-list rule on temperature (below 20 °C)."
+      }
+    ],
+    "asOf": "2026-12-27",
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Lyon-Bron (07480)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-6-WMO-Normals-9120/France/CSV/LYON_BRON_07480.csv",
+        "asOf": "2026-12-27"
+      }
+    ]
   }
 }

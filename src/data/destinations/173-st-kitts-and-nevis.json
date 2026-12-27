@@ -1,0 +1,230 @@
+{
+  "order": 173,
+  "id": "st-kitts-and-nevis",
+  "kind": "country",
+  "name": "St Kitts and Nevis",
+  "countrySlug": "st-kitts-and-nevis",
+  "countryName": "St Kitts and Nevis",
+  "path": "/st-kitts-and-nevis/",
+  "dek": "Robert L. Bradshaw International Airport, WMO 78858, at 51 m. Tropical maritime climate (1,139.5 mm a year), four dry-season months passing our rule (Jan–Mar and May), plugs A, B, and G (230 V, 60 Hz), and the East Caribbean dollar.",
+  "paragraphs": [
+    "The reference station is Robert L. Bradshaw International Airport near Basseterre on St Kitts, WMO 78858, height 51 m, at 17|18|13|N, 62|42|10|W, as the WMO 1991–2020 file prints it. Officially the Federation of Saint Kitts and Nevis, the two-island country has this single station in the WMO 1991–2020 collection.",
+    "Precipitation at Bradshaw totals 1,139.5 mm across 133.5 rain days of 1 mm or more per year, from 45.5 mm in March to 187.8 mm in October, with 2,866.1 hours of sunshine annually. Average highs run from 28.7 °C in January to 31.2 °C in August and October, and lows from 22.8 °C in February to 25.7 °C in August. Under our month-list rule (average high 20–30 °C and precipitation under 100 mm), four months pass: January, February, March, and May."
+  ],
+  "season": [],
+  "climate": {
+    "caption": "Reference station: Robert L. Bradshaw International Airport, WMO 78858, at 51 m. The table is this station's, not a national average.",
+    "stationName": "Robert L. Bradshaw International Airport",
+    "stationId": "WMO 78858",
+    "period": "1991-2020",
+    "elevation": "51 m",
+    "latitude": "17|18|13|N",
+    "longitude": "62|42|10|W",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "28.7",
+        "low": "22.9",
+        "rain": "61.5",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "28.8",
+        "low": "22.8",
+        "rain": "51.2",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "29.1",
+        "low": "22.9",
+        "rain": "45.5",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "30.1",
+        "low": "23.6",
+        "rain": "65.5",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "30.0",
+        "low": "24.5",
+        "rain": "84.1",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "31.0",
+        "low": "25.6",
+        "rain": "69.5",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "31.0",
+        "low": "25.5",
+        "rain": "101.5",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "31.2",
+        "low": "25.7",
+        "rain": "106.5",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "31.1",
+        "low": "25.3",
+        "rain": "116.8",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "31.2",
+        "low": "25.0",
+        "rain": "187.8",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "30.3",
+        "low": "24.5",
+        "rain": "139.5",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "29.3",
+        "low": "23.7",
+        "rain": "110.1",
+        "precip": null
+      }
+    ],
+    "note": "World Meteorological Organization 1991–2020 climatological standard normals, distributed by NOAA NCEI. Monthly values are copied as printed. Annual precipitation is 1,139.5 mm across 133.5 rain days of 1 mm or more, with 2,866.1 sunshine hours per year.",
+    "sourceTitle": "WMO climate normals 1991-2020, Robert L. Bradshaw International Airport (78858)",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-4-WMO-Normals-9120/StKittsAndNevis/CSV/RLBradshawIntAirport_78858.csv",
+    "asOf": "2026-12-27"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Types A, B, and G, 230 V, 60 Hz",
+    "detail": "WorldStandards (updated 12 July 2025) lists plug types A, B, and G in Saint Kitts and Nevis, with mains electricity at 230 V and 60 Hz. Read on 27 December 2026.",
+    "asOf": "2026-12-27",
+    "sources": [
+      {
+        "sourceTitle": "WorldStandards, Power plug, socket & mains voltage in Saint Christopher and Nevis",
+        "sourceUrl": "https://www.worldstandards.eu/electricity/plug-voltage-by-country/saint-kitts-and-nevis/",
+        "asOf": "2026-12-27"
+      }
+    ]
+  },
+  "driving": null,
+  "tipping": null,
+  "water": null,
+  "currency": {
+    "label": "Currency",
+    "value": "East Caribbean Dollar (XCD)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives Saint Kitts and Nevis the currency name East Caribbean Dollar and the code XCD, with 2 decimal places.",
+    "asOf": "2026-12-27",
+    "sources": [
+      {
+        "sourceTitle": "ISO 4217 currency list (SIX)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2026-12-27"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "America/St_Kitts",
+    "detail": "IANA's zone.tab lists America/St_Kitts for Saint Kitts and Nevis; zone1970.tab links KN to America/Puerto_Rico (Atlantic Standard Time, UTC-4, no daylight saving time). Read on 27 December 2026.",
+    "asOf": "2026-12-27",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-27"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-27"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Government of Saint Kitts and Nevis — Online Immigration & Customs ED Card / eTA",
+    "url": "https://www.knatravelform.kn/",
+    "note": "Official Government of Saint Kitts and Nevis portal for the mandatory online Immigration & Customs ED Card and Electronic Travel Authorization (eTA). We do not restate who needs a visa, which depends on your passport.",
+    "asOf": "2026-12-27"
+  },
+  "bestTime": {
+    "summary": "Four months pass our month-list rule (average high 20–30 °C and under 100 mm) at Robert L. Bradshaw International Airport (WMO 78858): January, February, March, and May, with average highs from 28.7 °C to 30.0 °C and 45.5 to 84.1 mm of rain. April (30.1 °C) and June (31.0 °C) stay dry but edge above 30 °C; July through November fail on both temperature and rainfall; December fails on rainfall (110.1 mm).",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 28.7 °C (coolest month), low 22.9 °C, 61.5 mm across 12.0 rain days. Passes our month-list rule."
+      },
+      {
+        "month": "February",
+        "note": "Average high 28.8 °C, low 22.8 °C, 51.2 mm across 10.0 rain days. Passes our month-list rule."
+      },
+      {
+        "month": "March",
+        "note": "Average high 29.1 °C, low 22.9 °C, 45.5 mm (driest month) across 8.0 rain days (260.0 sunshine hours, sunniest month). Passes our month-list rule."
+      },
+      {
+        "month": "April",
+        "note": "Average high 30.1 °C, low 23.6 °C, 65.5 mm across 9.0 rain days. Dry, but fails our month-list rule on temperature (above 30 °C)."
+      },
+      {
+        "month": "May",
+        "note": "Average high 30.0 °C, low 24.5 °C, 84.1 mm across 9.5 rain days. Passes our month-list rule."
+      },
+      {
+        "month": "June",
+        "note": "Average high 31.0 °C, low 25.6 °C, 69.5 mm across 8.0 rain days. Dry, but fails our month-list rule on temperature (above 30 °C)."
+      },
+      {
+        "month": "July",
+        "note": "Average high 31.0 °C, low 25.5 °C, 101.5 mm across 10.0 rain days. Fails our month-list rule on both temperature and rainfall."
+      },
+      {
+        "month": "August",
+        "note": "Average high 31.2 °C (tied warmest month), low 25.7 °C, 106.5 mm across 13.0 rain days. Fails on both temperature and rainfall."
+      },
+      {
+        "month": "September",
+        "note": "Average high 31.1 °C, low 25.3 °C, 116.8 mm across 12.5 rain days. Fails on both temperature and rainfall."
+      },
+      {
+        "month": "October",
+        "note": "Average high 31.2 °C (tied warmest month), low 25.0 °C, 187.8 mm (wettest month) across 14.0 rain days. Fails on both temperature and rainfall."
+      },
+      {
+        "month": "November",
+        "note": "Average high 30.3 °C, low 24.5 °C, 139.5 mm across 13.5 rain days. Fails on both temperature and rainfall."
+      },
+      {
+        "month": "December",
+        "note": "Average high 29.3 °C, low 23.7 °C, 110.1 mm across 14.0 rain days. Fails our month-list rule on rainfall (100 mm or more)."
+      }
+    ],
+    "asOf": "2026-12-27",
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Robert L. Bradshaw International Airport (78858)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-4-WMO-Normals-9120/StKittsAndNevis/CSV/RLBradshawIntAirport_78858.csv",
+        "asOf": "2026-12-27"
+      }
+    ]
+  }
+}

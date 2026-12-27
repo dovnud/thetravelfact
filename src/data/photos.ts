@@ -1456,4 +1456,28 @@ export const photos: Record<string, PhotoCredit> = {
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
     page: "https://commons.wikimedia.org/wiki/File:Th%C3%A0nh_ph%E1%BB%91_Hu%E1%BA%BF_nh%C3%ACn_t%E1%BB%AB_tr%C3%AAn_cao_(2).jpg",
   },
+  "dominica": {
+    src: "/photos/dominica.jpg",
+    alt: "Coastline and volcanic hills around Soufrière Bay in southern Dominica",
+    credit: "Postdlf",
+    license: "CC BY-SA 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
+    page: "https://commons.wikimedia.org/wiki/File:Soufri%C3%A8re_Bay,_Dominica_001.jpg",
+  },
+  "st-kitts-and-nevis": {
+    src: "/photos/st-kitts-and-nevis.jpg",
+    alt: "Charlestown ferry pier and waterfront on Nevis in St Kitts and Nevis",
+    credit: "Dr. Thomas Liptak",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    page: "https://commons.wikimedia.org/wiki/File:Nevis_Charlestown_Ferry_Pier_1.jpg",
+  },
+  "bali-rainy-season": {
+    src: "/photos/bali-rainy-season.jpg",
+    alt: "Pura Ulun Danu Beratan temple on Lake Beratan in the central highlands of Bali",
+    credit: "Anandajoti",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    page: "https://commons.wikimedia.org/wiki/File:012_The_3-Tiered_Temple,_Pura_Ulun_Danu_Beratan,_Bali,_photograph_by_Anandajoti_Bhikkhu.jpg",
+  },
 };
