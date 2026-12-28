@@ -50,7 +50,8 @@ export interface EntryLink {
 }
 
 export interface BestTime {
-  intro: string;
+  intro?: string;
+  summary?: string;
   months: { month: string; note: string }[];
   sources: SourceRef[];
   asOf: string;

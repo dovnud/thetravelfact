@@ -1,7 +1,8 @@
 export interface PhotoCredit {
   src: string;
   alt: string;
-  artist: string;
+  artist?: string;
+  credit?: string;
   license: string;
   licenseUrl: string;
   page: string;
@@ -1479,5 +1480,29 @@ export const photos: Record<string, PhotoCredit> = {
     license: "CC BY-SA 4.0",
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
     page: "https://commons.wikimedia.org/wiki/File:012_The_3-Tiered_Temple,_Pura_Ulun_Danu_Beratan,_Bali,_photograph_by_Anandajoti_Bhikkhu.jpg",
+  },
+  "armenia": {
+    src: "/photos/armenia.jpg",
+    alt: "Mount Ararat and the Yerevan skyline in spring, with the Opera house in the foreground",
+    artist: "Serouj Ourishian",
+    license: "CC BY 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/4.0",
+    page: "https://commons.wikimedia.org/wiki/File:Mount_Ararat_and_the_Yerevan_skyline_in_spring_(50mm).jpg",
+  },
+  "oman": {
+    src: "/photos/oman.jpg",
+    alt: "Wadi Ash Shab canyon and pools in Oman",
+    artist: "Christoph Strässler",
+    license: "CC BY-SA 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0",
+    page: "https://commons.wikimedia.org/wiki/File:Wadi_Ash_Shab,_Oman.jpg",
+  },
+  "india-rainy-season": {
+    src: "/photos/india-rainy-season.jpg",
+    alt: "A rain-kissed sunrise over the Pullu Padam fields in Thrissur district, Kerala",
+    artist: "Jan J George",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    page: "https://commons.wikimedia.org/wiki/File:Sunrise_over_the_Pullu_Padam_with_a_Morning_drizzle.jpg",
   },
 };

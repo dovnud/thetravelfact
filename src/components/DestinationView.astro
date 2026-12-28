@@ -143,7 +143,7 @@ const jsonLd = {
     <figcaption>
       <span>{photo.alt}</span>
       <span>
-        Photograph: {photo.artist}, <a href={photo.licenseUrl}>{photo.license}</a>, via <a href={photo.page}>Wikimedia Commons</a>
+        Photograph: {photo.artist ?? photo.credit}, <a href={photo.licenseUrl}>{photo.license}</a>, via <a href={photo.page}>Wikimedia Commons</a>
       </span>
     </figcaption>
   </figure>
@@ -183,7 +183,7 @@ const jsonLd = {
     {destination.bestTime && (
       <section class="prose best-time" id="best-time">
         <h2>Best time to visit {destination.name}, month by month</h2>
-        <p>{destination.bestTime.intro}</p>
+        <p>{destination.bestTime.intro ?? destination.bestTime.summary}</p>
         <dl class="month-notes">
           {destination.bestTime.months.map((m) => (
             <>
@@ -270,7 +270,7 @@ const jsonLd = {
         ))}
         <li><a href={destination.entry.url}>{destination.entry.publisher}</a>. As of {entryChecked}.</li>
         <li>
-          Photograph: {photo.artist}, <a href={photo.licenseUrl}>{photo.license}</a>, <a href={photo.page}>Wikimedia Commons</a>.
+          Photograph: {photo.artist ?? photo.credit}, <a href={photo.licenseUrl}>{photo.license}</a>, <a href={photo.page}>Wikimedia Commons</a>.
         </li>
       </ul>
     </section>
