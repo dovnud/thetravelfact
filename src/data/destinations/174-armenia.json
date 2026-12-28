@@ -1,0 +1,271 @@
+{
+  "order": 174,
+  "id": "armenia",
+  "kind": "country",
+  "name": "Armenia",
+  "countrySlug": "armenia",
+  "countryName": "Armenia",
+  "path": "/armenia/",
+  "dek": "Yerevan/Arabkir, WMO 37789, at 1113.393 m. Precipitation 340.6 mm a year; daily maximum and minimum temperatures are blank in the 1991–2020 file. Plugs C and F (230 V, 50 Hz), drives on the right, Armenian dram.",
+  "paragraphs": [
+    "The reference station is Yerevan/Arabkir, WMO 37789, height 1113.393 m, at 40|11|43N, 44|30|44E, as the WMO 1991–2020 file prints it. The other Yerevan file, Yerevan /Agro (WMO 37783), also leaves daily maximum and daily minimum temperatures blank; it prints 2,675.0 sunshine hours and was not averaged in. The collection also holds Amasia, Amberd, Ananun Pass, Aparan, Aragats HM, Ararat, Armavir, Artashat, Ashtarak, Bagratashen, Dilijan, Fantan, Gavar, Goris, Gyumri, Hrazdan, Ijevan, Jermuk, Martuni, Masrik, Meghri, Odzun, Pushlkini Pass, Sevan Lake, Shorja, Sisian, Stepanavan, Talin, Tashir, Tsaghkahovit, Urtsadzor, Vanadzor, and Vorortani Pass. Those files were not averaged in.",
+    "Precipitation at Yerevan/Arabkir totals 340.6 mm across 61.1 rain days of 1 mm or more per year, peaking in April (53.5 mm) and May (51.6 mm) and dipping to 8.1 mm in August. Daily mean temperature runs from -2.4 °C in January to 25.7 °C in August. Daily maximum and daily minimum rows are blank in every month, so the high and low cells stay blank and our month-list rule cannot be applied."
+  ],
+  "season": [],
+  "climate": {
+    "caption": "Reference station: Yerevan/Arabkir, WMO 37789, at 1113.393 m. Daily maximum and minimum temperatures are blank in the file. The table is this station's, not a national average.",
+    "stationName": "Yerevan/Arabkir",
+    "stationId": "WMO 37789",
+    "period": "1991-2020",
+    "elevation": "1113.393 m",
+    "latitude": "40|11|43N",
+    "longitude": "44|30|44E",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": null,
+        "low": null,
+        "rain": "27.9",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": null,
+        "low": null,
+        "rain": "26.9",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": null,
+        "low": null,
+        "rain": "35.3",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": null,
+        "low": null,
+        "rain": "53.5",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": null,
+        "low": null,
+        "rain": "51.6",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": null,
+        "low": null,
+        "rain": "22.8",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": null,
+        "low": null,
+        "rain": "19.2",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": null,
+        "low": null,
+        "rain": "8.1",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": null,
+        "low": null,
+        "rain": "13.6",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": null,
+        "low": null,
+        "rain": "27.2",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": null,
+        "low": null,
+        "rain": "28.6",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": null,
+        "low": null,
+        "rain": "25.9",
+        "precip": null
+      }
+    ],
+    "note": "World Meteorological Organization 1991–2020 climatological standard normals, distributed by NOAA NCEI. Monthly precipitation values are copied as printed. Annual precipitation is 340.6 mm across 61.1 rain days of 1 mm or more. Daily maximum and daily minimum temperature rows are blank. Daily mean temperature is printed (annual mean 12.5 °C) and is not substituted into the high or low columns. Sunshine hours are blank at this station.",
+    "sourceTitle": "WMO climate normals 1991-2020, Yerevan/Arabkir (37789)",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-6-WMO-Normals-9120/Armenia/CSV/YerevanArabkir_37789.csv",
+    "asOf": "2026-12-28"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Types C and F, 230 V, 50 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026, shows Armenia at 230 V and 50 Hz, with plug types C and F. A direct download of the live IEC page returned HTTP 202 with an empty body on 28 December 2026, so the archive is the copy that was read.",
+    "asOf": "2026-12-28",
+    "sources": [
+      {
+        "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+        "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs",
+        "asOf": "2026-12-28"
+      }
+    ]
+  },
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "Article 7(1) of the Law of the Republic of Armenia on Ensuring Road Traffic Safety, on the official legal database ARLIS, states: \"Հայաստանի Հանրապետության ճանապարհներին սահմանվում է տրանսպորտային միջոցների աջակողմյան երթևեկություն։\" That sentence sets right-hand traffic on the roads of the Republic of Armenia. Read on 28 December 2026.",
+    "asOf": "2026-12-28",
+    "sources": [
+      {
+        "sourceTitle": "ARLIS, Law of the Republic of Armenia on Ensuring Road Traffic Safety",
+        "sourceUrl": "https://www.arlis.am/hy/acts/230020",
+        "asOf": "2026-12-28"
+      }
+    ]
+  },
+  "tipping": {
+    "label": "Tipping",
+    "value": "Customary 10% while dining",
+    "detail": "Armenia Travel's Travel Tips page says: \"It is customary to leave a 10% tip while dining. So if you liked the service, tip generously!\" The page gives no hotel or taxi figure. Read on 28 December 2026.",
+    "asOf": "2026-12-28",
+    "sources": [
+      {
+        "sourceTitle": "Armenia Travel, Travel Tips",
+        "sourceUrl": "https://armenia.travel/plan-your-trip/travel-tips/",
+        "asOf": "2026-12-28"
+      }
+    ]
+  },
+  "water": {
+    "label": "Tap water",
+    "value": "No yes-or-no line from CDC",
+    "detail": "CDC's traveler page for Armenia, last reviewed 25 August 2026, does not say whether tap water is safe or unsafe. It says food and water standards around the world vary based on the destination, that standards may also differ within a country, and that risk may change depending on activity type. Armenia Travel's practical-information page lists a Drinking Water heading; the copy opened on 28 December 2026 did not print a sentence on whether tap water is safe to drink. This page does not turn that into medical advice.",
+    "asOf": "2026-12-28",
+    "sources": [
+      {
+        "sourceTitle": "CDC Travelers' Health, Armenia",
+        "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/armenia",
+        "asOf": "2026-12-28"
+      },
+      {
+        "sourceTitle": "Armenia Travel, Practical Information",
+        "sourceUrl": "https://armenia.travel/plan-your-trip/practical-information/",
+        "asOf": "2026-12-28"
+      }
+    ]
+  },
+  "currency": {
+    "label": "Currency",
+    "value": "Armenian Dram (AMD)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives Armenia the currency name Armenian Dram and the code AMD, with 2 decimal places.",
+    "asOf": "2026-12-28",
+    "sources": [
+      {
+        "sourceTitle": "ISO 4217 currency list (SIX)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2026-12-28"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "Asia/Yerevan",
+    "detail": "IANA's zone.tab lists Asia/Yerevan for Armenia; zone1970.tab also lists Asia/Yerevan for AM. Read on 28 December 2026.",
+    "asOf": "2026-12-28",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-28"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-28"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Ministry of Foreign Affairs of the Republic of Armenia",
+    "url": "https://www.mfa.am/en/visa",
+    "note": "The foreign ministry's visa page, which also points to the e-visa portal. We do not restate who needs a visa, which depends on your passport.",
+    "asOf": "2026-12-28"
+  },
+  "bestTime": {
+    "summary": "No month can be scored under our month-list rule at Yerevan/Arabkir (WMO 37789), because the WMO file leaves every average high blank. Precipitation stays under 100 mm in every month, from 8.1 mm in August to 53.5 mm in April, so rain would not fail the rule if highs were printed. Daily mean temperature runs from -2.4 °C in January to 25.7 °C in August.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high and low blank in the WMO file. Daily mean -2.4 °C, 27.9 mm across 5.5 rain days. Coolest mean month. Not evaluated under our month-list rule because the average high is missing."
+      },
+      {
+        "month": "February",
+        "note": "Average high and low blank in the WMO file. Daily mean 0.5 °C, 26.9 mm across 4.8 rain days. Not evaluated under our month-list rule because the average high is missing."
+      },
+      {
+        "month": "March",
+        "note": "Average high and low blank in the WMO file. Daily mean 6.6 °C, 35.3 mm across 6.3 rain days. Not evaluated under our month-list rule because the average high is missing."
+      },
+      {
+        "month": "April",
+        "note": "Average high and low blank in the WMO file. Daily mean 12.3 °C, 53.5 mm across 8.7 rain days. Wettest month. Not evaluated under our month-list rule because the average high is missing."
+      },
+      {
+        "month": "May",
+        "note": "Average high and low blank in the WMO file. Daily mean 17.0 °C, 51.6 mm across 8.8 rain days. Tied with April for the most rain days. Not evaluated under our month-list rule because the average high is missing."
+      },
+      {
+        "month": "June",
+        "note": "Average high and low blank in the WMO file. Daily mean 22.2 °C, 22.8 mm across 4.9 rain days. Not evaluated under our month-list rule because the average high is missing."
+      },
+      {
+        "month": "July",
+        "note": "Average high and low blank in the WMO file. Daily mean 25.6 °C, 19.2 mm across 2.8 rain days. Not evaluated under our month-list rule because the average high is missing."
+      },
+      {
+        "month": "August",
+        "note": "Average high and low blank in the WMO file. Daily mean 25.7 °C, 8.1 mm across 1.9 rain days. Driest month, fewest rain days, and warmest mean month. Not evaluated under our month-list rule because the average high is missing."
+      },
+      {
+        "month": "September",
+        "note": "Average high and low blank in the WMO file. Daily mean 21.2 °C, 13.6 mm across 2.4 rain days. Not evaluated under our month-list rule because the average high is missing."
+      },
+      {
+        "month": "October",
+        "note": "Average high and low blank in the WMO file. Daily mean 14.5 °C, 27.2 mm across 4.5 rain days. Not evaluated under our month-list rule because the average high is missing."
+      },
+      {
+        "month": "November",
+        "note": "Average high and low blank in the WMO file. Daily mean 6.7 °C, 28.6 mm across 4.7 rain days. Not evaluated under our month-list rule because the average high is missing."
+      },
+      {
+        "month": "December",
+        "note": "Average high and low blank in the WMO file. Daily mean 0.2 °C, 25.9 mm across 6.0 rain days. Not evaluated under our month-list rule because the average high is missing."
+      }
+    ],
+    "asOf": "2026-12-28",
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Yerevan/Arabkir (37789)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-6-WMO-Normals-9120/Armenia/CSV/YerevanArabkir_37789.csv",
+        "asOf": "2026-12-28"
+      }
+    ]
+  }
+}

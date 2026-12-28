@@ -3030,5 +3030,57 @@
       "sourceTitle": "GOV.UK FCDO travel advice, St Kitts and Nevis: Getting help",
       "sourceUrl": "https://www.gov.uk/foreign-travel-advice/st-kitts-and-nevis/getting-help"
     }
+  },
+  "armenia": {
+    "advisory": {
+      "label": "Travel advisory",
+      "value": "Level 2: Exercise Increased Caution",
+      "detail": "The U.S. Department of State's travel advisory for Armenia is Level 2, \"Exercise Increased Caution\" (dated 5 September 2025 in the State Department feed). Its summary opens: \"Exercise increased caution in Armenia due to areas of potential armed conflict.\" The advisory says some areas have increased risk, including a do-not-travel line for the border region with Azerbaijan. Levels run from 1 (exercise normal precautions) to 4 (do not travel). This summary is taken from the State Department's RSS feed on 28 December 2026.",
+      "asOf": "2026-12-28",
+      "sourceTitle": "U.S. Department of State, Armenia Travel Advisory",
+      "sourceUrl": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.arm.html"
+    },
+    "health": {
+      "label": "Health and vaccines",
+      "value": "Routine shots, plus Hepatitis A and Hepatitis B",
+      "detail": "CDC recommends hepatitis A vaccine for unvaccinated travelers one year old or older going to Armenia, and hepatitis B vaccine for unvaccinated travelers younger than 60. CDC does not recommend yellow fever vaccine; the page says the vaccine is not required for entry. Dogs infected with rabies are commonly found in Armenia. Travel health notices on the page: Global Measles (Level 1, May 28, 2025). The Armenia destination page opened on 28 December 2026 does not list a typhoid or malaria recommendation. Short summary of CDC's traveler page, last reviewed August 25, 2026, not medical advice; CDC advises seeing a doctor at least a month before travel.",
+      "asOf": "2026-12-28",
+      "sourceTitle": "CDC Travelers' Health, Armenia",
+      "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/armenia"
+    },
+    "emergency": {
+      "label": "Emergency numbers",
+      "value": "911",
+      "detail": "The UK Foreign, Commonwealth & Development Office's travel advice for Armenia, under Emergency services, lists Telephone: 911. Armenia Travel's practical-information page separately lists Fire Department 101, Police 102, Ambulance 103, and Emergency Situations Crisis Management Center 911. Read on 28 December 2026.",
+      "asOf": "2026-12-28",
+      "sourceTitle": "GOV.UK FCDO travel advice, Armenia: Getting help",
+      "sourceUrl": "https://www.gov.uk/foreign-travel-advice/armenia/getting-help"
+    }
+  },
+  "oman": {
+    "advisory": {
+      "label": "Travel advisory",
+      "value": "Level 3: Reconsider Travel",
+      "detail": "The U.S. Department of State's travel advisory for Oman is Level 3, \"Reconsider Travel\" (dated 11 December 2026 in the State Department feed). Its summary opens: \"Reconsider travel to Oman due to risk of armed conflict and terrorism.\" The advisory says some areas have increased risk, including restrictions on U.S. government employee travel within 20 miles of the Yemen border and to Duqm city or Musandam province without special authorization. Levels run from 1 (exercise normal precautions) to 4 (do not travel). This summary is taken from the State Department's RSS feed on 28 December 2026.",
+      "asOf": "2026-12-28",
+      "sourceTitle": "U.S. Department of State, Oman Travel Advisory",
+      "sourceUrl": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.omn.html"
+    },
+    "health": {
+      "label": "Health and vaccines",
+      "value": "Routine shots, plus Hepatitis A, Hepatitis B, and Typhoid",
+      "detail": "CDC recommends hepatitis A vaccine for unvaccinated travelers one year old or older going to Oman, hepatitis B vaccine for unvaccinated travelers younger than 60, and typhoid vaccine for most travelers. CDC does not recommend yellow fever vaccine for direct travel from the United States. Dogs infected with rabies are sometimes found in Oman. Travel health notices on the page: Global Measles (Level 1, May 28, 2025). The destination page opened on 28 December 2026 does not print a country-specific malaria prophylaxis recommendation. Short summary of CDC's traveler page, last reviewed August 25, 2026, not medical advice; CDC advises seeing a doctor at least a month before travel.",
+      "asOf": "2026-12-28",
+      "sourceTitle": "CDC Travelers' Health, Oman",
+      "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/oman"
+    },
+    "emergency": {
+      "label": "Emergency numbers",
+      "value": "9999 (ambulance, fire, police)",
+      "detail": "The UK Foreign, Commonwealth & Development Office's travel advice for Oman, under Emergency services, lists Telephone: 9999 (ambulance, fire, police). Visit Oman's travel-tips page also says to call 9999 for general emergencies. Read on 28 December 2026.",
+      "asOf": "2026-12-28",
+      "sourceTitle": "GOV.UK FCDO travel advice, Oman: Getting help",
+      "sourceUrl": "https://www.gov.uk/foreign-travel-advice/oman/getting-help"
+    }
   }
 }

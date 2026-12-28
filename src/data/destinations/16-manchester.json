@@ -170,5 +170,66 @@
     "publisher": "GOV.UK",
     "url": "https://www.gov.uk/check-uk-visa",
     "note": "The UK government's visa check. We do not restate the result."
+  },
+  "bestTime": {
+    "summary": "Two months pass our month-list rule (average high 20–30 °C and under 100 mm) at Woodford: July and August, with average highs of 20.66 °C and 20.24 °C. No month reaches 100 mm of rainfall (from 52.53 mm in March to 96.98 mm in December). The other ten months fail on temperature (below 20 °C), with January averaging 7.11 °C by day and 1.07 °C overnight.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 7.11 °C (coolest month), low 1.07 °C, 77.00 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "February",
+        "note": "Average high 7.92 °C, low 1.40 °C, 60.48 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "March",
+        "note": "Average high 10.13 °C, low 2.42 °C, 52.53 mm (driest month). Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "April",
+        "note": "Average high 13.01 °C, low 4.13 °C, 55.81 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "May",
+        "note": "Average high 16.25 °C, low 7.05 °C, 56.21 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "June",
+        "note": "Average high 18.93 °C, low 9.55 °C, 64.61 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "July",
+        "note": "Average high 20.66 °C (warmest month), low 11.81 °C, 80.19 mm. Passes our month-list rule."
+      },
+      {
+        "month": "August",
+        "note": "Average high 20.24 °C, low 11.64 °C, 79.73 mm. Passes our month-list rule."
+      },
+      {
+        "month": "September",
+        "note": "Average high 17.56 °C, low 9.51 °C, 76.09 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "October",
+        "note": "Average high 13.84 °C, low 6.78 °C, 91.69 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "November",
+        "note": "Average high 9.96 °C, low 3.35 °C, 77.08 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "December",
+        "note": "Average high 7.47 °C, low 1.15 °C, 96.98 mm (wettest month). Fails our month-list rule on temperature (below 20 °C)."
+      }
+    ],
+    "asOf": "2026-12-28",
+    "sources": [
+      {
+        "sourceTitle": "Station: Woodford, 1991–2020. Nearest published Met Office climate station to Manchester Airport, not the city centre.",
+        "sourceUrl": "https://www.metoffice.gov.uk/research/climate/maps-and-data/location-specific-long-term-averages/gcqrrn04p",
+        "asOf": "2026-12-28"
+      }
+    ]
   }
 }

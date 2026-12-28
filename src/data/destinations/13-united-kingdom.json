@@ -170,5 +170,66 @@
     "publisher": "GOV.UK",
     "url": "https://www.gov.uk/check-uk-visa",
     "note": "The UK government's visa check. We do not restate the result."
+  },
+  "bestTime": {
+    "summary": "No month passes our month-list rule (average high 20–30 °C and under 100 mm) on the UK HadUK-Grid area average. Every month fails on temperature (below 20 °C). July is the warmest month, at 19.62 °C, still under the 20 °C floor. January, October, November, and December also fail on rainfall (121.48 to 127.16 mm).",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 6.66 °C (coolest month), low 1.21 °C, 121.48 mm. Fails our month-list rule on both temperature (below 20 °C) and rainfall (100 mm or more)."
+      },
+      {
+        "month": "February",
+        "note": "Average high 7.16 °C, low 1.13 °C, 96.15 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "March",
+        "note": "Average high 9.22 °C, low 2.19 °C, 85.06 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "April",
+        "note": "Average high 12.03 °C, low 3.76 °C, 71.71 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "May",
+        "note": "Average high 15.13 °C, low 6.26 °C, 70.96 mm (driest month). Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "June",
+        "note": "Average high 17.68 °C, low 9.08 °C, 77.19 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "July",
+        "note": "Average high 19.62 °C (warmest month), low 11.02 °C, 82.46 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "August",
+        "note": "Average high 19.30 °C, low 10.97 °C, 93.75 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "September",
+        "note": "Average high 16.85 °C, low 9.05 °C, 90.88 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "October",
+        "note": "Average high 13.08 °C, low 6.42 °C, 122.52 mm. Fails our month-list rule on both temperature (below 20 °C) and rainfall (100 mm or more)."
+      },
+      {
+        "month": "November",
+        "note": "Average high 9.41 °C, low 3.56 °C, 123.34 mm. Fails our month-list rule on both temperature (below 20 °C) and rainfall (100 mm or more)."
+      },
+      {
+        "month": "December",
+        "note": "Average high 7.02 °C, low 1.42 °C, 127.16 mm (wettest month). Fails our month-list rule on both temperature (below 20 °C) and rainfall (100 mm or more)."
+      }
+    ],
+    "asOf": "2026-12-28",
+    "sources": [
+      {
+        "sourceTitle": "UK area average, HadUK-Grid, 1991–2020. Not a single station.",
+        "sourceUrl": "https://www.metoffice.gov.uk/research/climate/maps-and-data/location-specific-long-term-averages/gcpsvg3nc",
+        "asOf": "2026-12-28"
+      }
+    ]
   }
 }

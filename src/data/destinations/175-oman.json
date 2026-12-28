@@ -1,0 +1,259 @@
+{
+  "order": 175,
+  "id": "oman",
+  "kind": "country",
+  "name": "Oman",
+  "countrySlug": "oman",
+  "countryName": "Oman",
+  "path": "/oman/",
+  "dek": "Muscat International Airport, WMO 41256, at 5 m. Precipitation only: 72.8 mm a year. Daily temperatures, rain days, and sunshine hours are blank in the 1991–2020 file. Plugs type G (240 V, 50 Hz), drives on the right, and the Omani rial.",
+  "paragraphs": [
+    "The reference station is Muscat International Airport, WMO 41256, height 5 m, at 23|36|30|N, 56|15|41|E, as the WMO 1991–2020 file prints it. The Oman collection also holds Fahud Airport, Khasab Port, Masirah, Mina Sultan Qaboos, Qairoon Hairiti, Saiq Airport, Salalah Airport, Salalah Port, Sohar (Majis), and Thumrait. Those files were inspected on 28 December 2026: each prints monthly precipitation and leaves rain days, daily maximum, daily minimum, daily mean, and sunshine blank. They were not averaged with Muscat.",
+    "Precipitation at Muscat International Airport totals 72.8 mm a year, from 14.3 mm in January to 0.1 mm in September. Every month is under 100 mm. Daily maximum, daily minimum, and daily mean temperature rows are blank, rain-day counts are blank, and sunshine hours are blank, so the high and low cells stay blank and our month-list rule cannot be applied. Salalah's khareef season is a different station and is not this table."
+  ],
+  "season": [],
+  "climate": {
+    "caption": "Reference station: Muscat International Airport, WMO 41256, at 5 m. Precipitation only. The table is this station's, not a national average.",
+    "stationName": "Muscat International Airport",
+    "stationId": "WMO 41256",
+    "period": "1991-2020",
+    "elevation": "5 m",
+    "latitude": "23|36|30|N",
+    "longitude": "56|15|41|E",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": null,
+        "low": null,
+        "rain": "14.3",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": null,
+        "low": null,
+        "rain": "6.5",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": null,
+        "low": null,
+        "rain": "11.5",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": null,
+        "low": null,
+        "rain": "11.4",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": null,
+        "low": null,
+        "rain": "2.5",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": null,
+        "low": null,
+        "rain": "7.0",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": null,
+        "low": null,
+        "rain": "1.7",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": null,
+        "low": null,
+        "rain": "0.7",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": null,
+        "low": null,
+        "rain": "0.1",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": null,
+        "low": null,
+        "rain": "0.9",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": null,
+        "low": null,
+        "rain": "6.9",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": null,
+        "low": null,
+        "rain": "9.8",
+        "precip": null
+      }
+    ],
+    "note": "World Meteorological Organization 1991–2020 climatological standard normals, distributed by NOAA NCEI. Monthly precipitation values are copied as printed. The file prints annual precipitation as 72.8 mm; the twelve monthly values sum to 73.3 mm. Both figures are the file's. Rain-day counts, daily maximum, daily minimum, daily mean temperature, and sunshine hours are blank in the file.",
+    "sourceTitle": "WMO climate normals 1991-2020, Muscat International Airport (41256)",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-2-WMO-Normals-9120/Oman/CSV/Muscat_Int_41256.csv",
+    "asOf": "2026-12-28"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Type G, 240 V, 50 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026, shows Oman at 240 V and 50 Hz, with plug type G. A direct download of the live IEC page returned HTTP 202 with an empty body on 28 December 2026, so the archive is the copy that was read.",
+    "asOf": "2026-12-28",
+    "sources": [
+      {
+        "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+        "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs",
+        "asOf": "2026-12-28"
+      }
+    ]
+  },
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "The Royal Oman Police traffic-offense list includes fines for \"Failure to remain on the right side of the road while negotiating a turn\" and for trucks, construction and agriculture vehicles, and cranes failing \"to keep to the right side of the road.\" The Traffic Law PDF posted by Royal Oman Police (Royal Decree 93/28) was opened on 28 December 2026; the extracted text did not yield a readable keep-right sentence, so the offense list is the official line used here. Read on 28 December 2026.",
+    "asOf": "2026-12-28",
+    "sources": [
+      {
+        "sourceTitle": "Royal Oman Police, Online Traffic Offense Payment Service",
+        "sourceUrl": "https://www.rop.gov.om/mTraffic/TOPayment/en/trafficfines.htm",
+        "asOf": "2026-12-28"
+      }
+    ]
+  },
+  "tipping": null,
+  "water": {
+    "label": "Tap water",
+    "value": "No yes-or-no line from CDC",
+    "detail": "CDC's traveler page for Oman, last reviewed 25 August 2026, does not say whether tap water is safe or unsafe. It says food and water standards around the world vary based on the destination, that standards may also differ within a country, and that risk may change depending on activity type. Visit Oman's travel-tips page, opened on 28 December 2026, has no tap-water sentence. This page does not turn that into medical advice.",
+    "asOf": "2026-12-28",
+    "sources": [
+      {
+        "sourceTitle": "CDC Travelers' Health, Oman",
+        "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/oman",
+        "asOf": "2026-12-28"
+      }
+    ]
+  },
+  "currency": {
+    "label": "Currency",
+    "value": "Rial Omani (OMR)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives Oman the currency name Rial Omani and the code OMR, with 3 decimal places.",
+    "asOf": "2026-12-28",
+    "sources": [
+      {
+        "sourceTitle": "ISO 4217 currency list (SIX)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2026-12-28"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "Asia/Muscat",
+    "detail": "IANA's zone.tab lists Asia/Muscat for Oman. zone1970.tab folds OM into the Asia/Dubai row shared with the United Arab Emirates, Réunion, Seychelles, and the French Southern Territories. The backward file links Asia/Muscat to Asia/Dubai. The sheet prints the zone.tab name. Read on 28 December 2026.",
+    "asOf": "2026-12-28",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-28"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-28"
+      },
+      {
+        "sourceTitle": "IANA tzdb backward",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/backward",
+        "asOf": "2026-12-28"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Royal Oman Police eVisa",
+    "url": "https://evisa.rop.gov.om/",
+    "note": "The Royal Oman Police eVisa portal. We do not restate who needs a visa, which depends on your passport.",
+    "asOf": "2026-12-28"
+  },
+  "bestTime": {
+    "summary": "No month can be scored under our month-list rule at Muscat International Airport (WMO 41256), because the WMO file leaves every average high blank. Precipitation stays under 100 mm in every month, from 0.1 mm in September to 14.3 mm in January, so rain would not fail the rule if highs were printed. Daily temperatures are also blank, so this table cannot say which months are cooler.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high and low blank in the WMO file. 14.3 mm of precipitation. Wettest month. Rain-day counts are blank. Not evaluated under our month-list rule because the average high is missing."
+      },
+      {
+        "month": "February",
+        "note": "Average high and low blank in the WMO file. 6.5 mm of precipitation. Rain-day counts are blank. Not evaluated under our month-list rule because the average high is missing."
+      },
+      {
+        "month": "March",
+        "note": "Average high and low blank in the WMO file. 11.5 mm of precipitation. Rain-day counts are blank. Not evaluated under our month-list rule because the average high is missing."
+      },
+      {
+        "month": "April",
+        "note": "Average high and low blank in the WMO file. 11.4 mm of precipitation. Rain-day counts are blank. Not evaluated under our month-list rule because the average high is missing."
+      },
+      {
+        "month": "May",
+        "note": "Average high and low blank in the WMO file. 2.5 mm of precipitation. Rain-day counts are blank. Not evaluated under our month-list rule because the average high is missing."
+      },
+      {
+        "month": "June",
+        "note": "Average high and low blank in the WMO file. 7.0 mm of precipitation. Rain-day counts are blank. Not evaluated under our month-list rule because the average high is missing."
+      },
+      {
+        "month": "July",
+        "note": "Average high and low blank in the WMO file. 1.7 mm of precipitation. Rain-day counts are blank. Not evaluated under our month-list rule because the average high is missing."
+      },
+      {
+        "month": "August",
+        "note": "Average high and low blank in the WMO file. 0.7 mm of precipitation. Rain-day counts are blank. Not evaluated under our month-list rule because the average high is missing."
+      },
+      {
+        "month": "September",
+        "note": "Average high and low blank in the WMO file. 0.1 mm of precipitation. Driest month. Rain-day counts are blank. Not evaluated under our month-list rule because the average high is missing."
+      },
+      {
+        "month": "October",
+        "note": "Average high and low blank in the WMO file. 0.9 mm of precipitation. Rain-day counts are blank. Not evaluated under our month-list rule because the average high is missing."
+      },
+      {
+        "month": "November",
+        "note": "Average high and low blank in the WMO file. 6.9 mm of precipitation. Rain-day counts are blank. Not evaluated under our month-list rule because the average high is missing."
+      },
+      {
+        "month": "December",
+        "note": "Average high and low blank in the WMO file. 9.8 mm of precipitation. Rain-day counts are blank. Not evaluated under our month-list rule because the average high is missing."
+      }
+    ],
+    "asOf": "2026-12-28",
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Muscat International Airport (41256)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-2-WMO-Normals-9120/Oman/CSV/Muscat_Int_41256.csv",
+        "asOf": "2026-12-28"
+      }
+    ]
+  }
+}

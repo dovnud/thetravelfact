@@ -170,5 +170,66 @@
     "publisher": "GOV.UK",
     "url": "https://www.gov.uk/check-uk-visa",
     "note": "The UK government's visa check. We do not restate the result."
+  },
+  "bestTime": {
+    "summary": "Four months pass our month-list rule (average high 20–30 °C and under 100 mm) at Heathrow: June, July, August, and September, with average highs from 20.22 °C to 23.89 °C. No month reaches 100 mm of rainfall (from 38.78 mm in March to 66.63 mm in November). October through May fail on temperature (below 20 °C), with January averaging 8.42 °C by day and 2.68 °C overnight.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 8.42 °C (coolest month), low 2.68 °C, 58.83 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "February",
+        "note": "Average high 8.98 °C, low 2.65 °C, 44.96 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "March",
+        "note": "Average high 11.73 °C, low 4.14 °C, 38.78 mm (driest month). Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "April",
+        "note": "Average high 15.00 °C, low 6.03 °C, 42.31 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "May",
+        "note": "Average high 18.37 °C, low 9.08 °C, 45.91 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "June",
+        "note": "Average high 21.57 °C, low 12.03 °C, 47.25 mm. Passes our month-list rule."
+      },
+      {
+        "month": "July",
+        "note": "Average high 23.89 °C (warmest month), low 14.18 °C, 45.80 mm. Passes our month-list rule."
+      },
+      {
+        "month": "August",
+        "note": "Average high 23.40 °C, low 14.06 °C, 52.78 mm. Passes our month-list rule."
+      },
+      {
+        "month": "September",
+        "note": "Average high 20.22 °C, low 11.62 °C, 49.61 mm. Passes our month-list rule."
+      },
+      {
+        "month": "October",
+        "note": "Average high 15.81 °C, low 8.78 °C, 65.07 mm. Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "November",
+        "note": "Average high 11.47 °C, low 5.26 °C, 66.63 mm (wettest month). Fails our month-list rule on temperature (below 20 °C)."
+      },
+      {
+        "month": "December",
+        "note": "Average high 8.79 °C, low 3.08 °C, 57.05 mm. Fails our month-list rule on temperature (below 20 °C)."
+      }
+    ],
+    "asOf": "2026-12-28",
+    "sources": [
+      {
+        "sourceTitle": "Station: Heathrow, 1991–2020.",
+        "sourceUrl": "https://www.metoffice.gov.uk/research/climate/maps-and-data/location-specific-long-term-averages/gcpsvg3nc",
+        "asOf": "2026-12-28"
+      }
+    ]
   }
 }

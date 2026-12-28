@@ -997,3 +997,23 @@ Why: strong zero-to-low-KD informational cluster (7,330+/mo) that does not canni
 ### Site unit, 27 December 2026
 
 Added sourced month-by-month `bestTime` sections to all 4 France sheets (**France, Paris, Nice, Lyon**), derived from each sheet's existing 1991–2020 WMO climate table.
+
+### Country candidates & story pull, 28 December 2026
+
+Pulled 28 December 2026 from DataForSEO Labs `google/keyword_overview/live` (US, English). Three calls: 42 keywords ($0.01704), 19 keywords ($0.01428), and 15 keywords ($0.01380). Day total: $0.04512.
+
+- Country demand checked (unbuilt): armenia 301,000 (armenia weather 3,600 KD 0, best time to visit armenia 110 KD 0), oman 165,000 (oman weather 720 KD 1, best time to visit oman 320 KD 0). Other candidates in the same day's pulls included Cameroon, Ivory Coast, Benin, Togo, Kiribati, Tuvalu, Turkmenistan, Solomon Islands, Denmark, Ecuador, and Rwanda.
+
+**Picks: Armenia and Oman.** Highest remaining unbuilt country demand named for this run. NOAA NCEI WMO 1991–2020 files were re-read on 28 December 2026: both Yerevan stations still leave daily max/min blank; Muscat International Airport 41256 still prints precipitation only. Sheets publish the printed precipitation (and Armenia rain days and daily mean) and leave high/low cells blank rather than inventing temperatures.
+
+### Story pick, 28 December 2026
+
+32. **rainy season in india** — 1,900, KD 9, informational. URL: /journal/rainy-season-in-india/.
+
+Cluster (US English, 28 December 2026): rainy season in india 1,900 (KD 9), monsoon season in india 1,900 (KD 33), india monsoon season 1,900 (KD 33), when is monsoon season in india 880 (KD 33), mumbai monsoon season 140 (KD 0), kerala monsoon season 90 (KD 0), goa rainy season 30 (KD 0). Total cluster volume: 6,840+/mo.
+
+Why: informational cluster that does not cannibalize /india/ (single New Delhi station), answered with eight official 1991–2020 NOAA NCEI stations showing the southwest monsoon on the west coast, north, and east against Chennai's October–December northeast-monsoon peak.
+
+### Site unit, 28 December 2026
+
+Added sourced month-by-month `bestTime` sections to all 4 United Kingdom sheets (**United Kingdom, London, Edinburgh, Manchester**), derived from each sheet's existing 1991–2020 Met Office climate table.

@@ -46,7 +46,7 @@ const jsonLd = {
     <img src={photo.src} alt={photo.alt} width="1600" height="900" fetchpriority="high" />
     <figcaption>
       <span>{photo.alt}</span>
-      <span>Photograph: {photo.artist}, <a href={photo.licenseUrl}>{photo.license}</a>, via <a href={photo.page}>Wikimedia Commons</a></span>
+      <span>Photograph: {photo.artist ?? photo.credit}, <a href={photo.licenseUrl}>{photo.license}</a>, via <a href={photo.page}>Wikimedia Commons</a></span>
     </figcaption>
   </figure>
   <article class="shell story" data-pagefind-body data-pagefind-meta="country:Journal">
@@ -68,7 +68,7 @@ const jsonLd = {
       <h2>Sources</h2>
       <ul>
         {fm.sources.map((s) => <li><a href={s.url}>{s.title}</a>. Read {longDate(s.asOf)}.</li>)}
-        <li>Photograph: {photo.artist}, <a href={photo.licenseUrl}>{photo.license}</a>, <a href={photo.page}>Wikimedia Commons</a>.</li>
+        <li>Photograph: {photo.artist ?? photo.credit}, <a href={photo.licenseUrl}>{photo.license}</a>, <a href={photo.page}>Wikimedia Commons</a>.</li>
       </ul>
       <p class="note">Station figures are the ones printed on each linked sheet, with that sheet's source and date. Spot an error? <a href="mailto:contact@thetravelfact.com">contact@thetravelfact.com</a>.</p>
     </section>
