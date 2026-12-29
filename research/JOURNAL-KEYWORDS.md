@@ -1017,3 +1017,22 @@ Why: informational cluster that does not cannibalize /india/ (single New Delhi s
 ### Site unit, 28 December 2026
 
 Added sourced month-by-month `bestTime` sections to all 4 United Kingdom sheets (**United Kingdom, London, Edinburgh, Manchester**), derived from each sheet's existing 1991–2020 Met Office climate table.
+### Country picks, 29 December 2026
+
+Pulled 29 December 2026 from DataForSEO Labs `google/keyword_overview/live` (US, English). Two calls: n=60 ($0.0192) and n=28 ($0.0150). Day total: $0.0342.
+
+- Country demand checked (unbuilt): malta 368,000 (malta weather 8,100 KD 18, best time to visit malta 880 KD 0), cuba 823,000 (cuba weather 6,600 KD 5, best time to visit cuba 320 KD 0).
+
+**Picks: Malta and Cuba.** Highest unbuilt sovereign country travel-weather demand selected for today's run. Both countries are absent from NOAA NCEI's 1991–2020 WMO archive, so both sheets publish official 1961–1990 normals submitted by their national meteorological services (Malta Meteorological Office for Luqa WMO 16597; INSMET for Havana / Casa Blanca WMO 78325) to WMO WWIS, with the period gap logged in GAPS.md.
+
+### Story pick, 29 December 2026
+
+33. **hurricane season in puerto rico** — 6,600, KD 0, informational. URL: /journal/puerto-rico-hurricane-season/.
+
+Cluster (US English, 29 December 2026): hurricane season in puerto rico 6,600 (KD 0), puerto rico hurricane season 6,600 (KD 1), when is hurricane season in puerto rico 4,400 (KD 0), puerto rico rainy season 1,300 (KD 10), rainy season in puerto rico 1,300 (KD 10). Total cluster volume: 20,200+/mo.
+
+Why: high-volume informational cluster with near-zero KD that complements /puerto-rico/ (single San Juan station) using seven official NOAA NCEI 1991–2020 stations across north, south, west, east, offshore island, mountain, and El Yunque regions alongside NOAA NHC Atlantic hurricane climatology.
+
+### Site unit, 29 December 2026
+
+Added sourced month-by-month `bestTime` sections to all 4 Germany sheets (**Germany, Berlin, Munich, Frankfurt**), derived from each sheet's existing 1991–2020 NOAA NCEI WMO climate table.

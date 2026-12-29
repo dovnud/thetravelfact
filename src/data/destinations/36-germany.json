@@ -171,5 +171,66 @@
     "url": "https://www.auswaertiges-amt.de/en/visa-service/231148-231148",
     "note": "The foreign office's visa overview. We do not restate a visa rule.",
     "asOf": "2026-11-15"
+  },
+  "bestTime": {
+    "summary": "Three months meet our month-list rule (average high 20–30 °C and under 100 mm) at Berlin-Tempelhof (WMO 10384): June, July, and August. Every month stays well under 100 mm, from 29.3 mm in April to 71.7 mm in July, so temperature sets the window. May (19.6 °C) and September (19.9 °C) miss the 20 °C floor by less than half a degree.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 3.6 °C, low -1.4 °C, 47.7 mm. Coldest month on the table. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "February",
+        "note": "Average high 5.1 °C, low -0.8 °C, 36.0 mm. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "March",
+        "note": "Average high 9.0 °C, low 1.4 °C, 40.5 mm. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "April",
+        "note": "Average high 15.1 °C, low 5.2 °C, 29.3 mm. Driest month on the table. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "May",
+        "note": "Average high 19.6 °C, low 9.3 °C, 52.3 mm. Misses our month-list rule by 0.4 °C on the average high."
+      },
+      {
+        "month": "June",
+        "note": "Average high 23.1 °C, low 12.8 °C, 58.2 mm. Meets our month-list rule."
+      },
+      {
+        "month": "July",
+        "note": "Average high 25.2 °C, low 15.1 °C, 71.7 mm. Warmest and wettest month, still well under 100 mm. Meets our month-list rule."
+      },
+      {
+        "month": "August",
+        "note": "Average high 24.9 °C, low 14.7 °C, 58.1 mm. Meets our month-list rule."
+      },
+      {
+        "month": "September",
+        "note": "Average high 19.9 °C, low 10.9 °C, 46.6 mm. Misses our month-list rule by 0.1 °C on the average high."
+      },
+      {
+        "month": "October",
+        "note": "Average high 14.0 °C, low 6.6 °C, 43.9 mm. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "November",
+        "note": "Average high 8.0 °C, low 2.7 °C, 41.7 mm. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "December",
+        "note": "Average high 4.4 °C, low -0.1 °C, 44.2 mm. Misses our month-list rule because the average high is under 20 °C."
+      }
+    ],
+    "asOf": "2026-12-29",
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Berlin-Tempelhof (10384)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-6-WMO-Normals-9120/Germany/CSV/Berlin-Tempelhof_10384.csv",
+        "asOf": "2026-12-29"
+      }
+    ]
   }
 }

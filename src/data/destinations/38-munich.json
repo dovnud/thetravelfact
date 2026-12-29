@@ -171,5 +171,66 @@
     "url": "https://www.auswaertiges-amt.de/en/visa-service/231148-231148",
     "note": "The foreign office's visa overview. We do not restate a visa rule.",
     "asOf": "2026-11-15"
+  },
+  "bestTime": {
+    "summary": "No month meets our month-list rule (average high 20–30 °C and under 100 mm) at München-Stadt (WMO 10865). The three months with average highs in the 20–30 °C band — June (22.9 °C), July (24.9 °C), and August (24.7 °C) — all top 100 mm of precipitation (120.9 mm, 118.9 mm, and 116.5 mm). September (19.6 °C, 78.1 mm) comes closest, missing the 20 °C floor by 0.4 °C.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 4.0 °C, low -1.8 °C, 51.9 mm. Coldest month on the table. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "February",
+        "note": "Average high 5.6 °C, low -1.4 °C, 45.5 mm. Driest month on the table. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "March",
+        "note": "Average high 10.1 °C, low 1.7 °C, 61.2 mm. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "April",
+        "note": "Average high 15.2 °C, low 5.3 °C, 56.0 mm. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "May",
+        "note": "Average high 19.4 °C, low 9.3 °C, 107.0 mm. Misses our month-list rule on both temperature and precipitation."
+      },
+      {
+        "month": "June",
+        "note": "Average high 22.9 °C, low 12.9 °C, 120.9 mm. Wettest month on the table. High is in range, but precipitation misses our month-list rule."
+      },
+      {
+        "month": "July",
+        "note": "Average high 24.9 °C, low 14.7 °C, 118.9 mm. Warmest month on the table. High is in range, but precipitation misses our month-list rule."
+      },
+      {
+        "month": "August",
+        "note": "Average high 24.7 °C, low 14.5 °C, 116.5 mm. High is in range, but precipitation misses our month-list rule."
+      },
+      {
+        "month": "September",
+        "note": "Average high 19.6 °C, low 10.4 °C, 78.1 mm. Under 100 mm, but misses our month-list rule by 0.4 °C on the average high."
+      },
+      {
+        "month": "October",
+        "note": "Average high 14.5 °C, low 6.5 °C, 66.9 mm. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "November",
+        "note": "Average high 8.2 °C, low 2.1 °C, 58.4 mm. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "December",
+        "note": "Average high 4.8 °C, low -0.8 °C, 58.5 mm. Misses our month-list rule because the average high is under 20 °C."
+      }
+    ],
+    "asOf": "2026-12-29",
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, München-Stadt (10865)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-6-WMO-Normals-9120/Germany/CSV/Muenchen-Stadt_10865.csv",
+        "asOf": "2026-12-29"
+      }
+    ]
   }
 }

@@ -1,0 +1,273 @@
+{
+  "order": 177,
+  "id": "cuba",
+  "kind": "country",
+  "name": "Cuba",
+  "countrySlug": "cuba",
+  "countryName": "Cuba",
+  "path": "/cuba/",
+  "dek": "Havana (Casa Blanca Observatory), WMO 78325, at 49 m. Official 1961–1990 WMO normals: 1,189.2 mm of precipitation a year, 46.2 mm in March, 182.3 mm in June. Seven months meet our month-list rule. Plugs types A and B (110 V, 60 Hz), drives on the right, and the Cuban peso.",
+  "paragraphs": [
+    "The reference station is Havana (Observatorio de Casa Blanca), WMO 78325, at 49 m elevation, 23°10'N, 82°21'W. Cuba is not in NOAA NCEI's 1991–2020 WMO Climate Normals archive (checked 29 December 2026), so this sheet uses the official 1961–1990 normals submitted by Cuba's national meteorological service (INSMET) to the WMO World Weather Information Service, with station elevation and coordinates confirmed from DWD's Klimatafel for Havana (78325).",
+    "Precipitation at Havana totals 1,189.2 mm a year across 80.0 rain days (1.0 mm or more). The drier half runs from November through April, bottoming out at 46.2 mm in March across 3.0 rain days. The wet season peaks in June (182.3 mm) and October (180.5 mm), with average highs reaching 31.6 °C in August. Seven months meet our month-list rule (average high 20–30 °C and under 100 mm): January, February, March, April, May, November, and December."
+  ],
+  "season": [
+    "January",
+    "February",
+    "March",
+    "April",
+    "May",
+    "November",
+    "December"
+  ],
+  "climate": {
+    "caption": "Reference station: Havana (Casa Blanca Observatory), WMO 78325, at 49 m. Official 1961–1990 normals submitted by INSMET Cuba to WMO WWIS (Cuba is absent from the NOAA NCEI 1991–2020 WMO archive). The table is this station's, not a national average.",
+    "stationName": "Havana (Casa Blanca Observatory)",
+    "stationId": "WMO 78325",
+    "period": "1961-1990",
+    "elevation": "49 m",
+    "latitude": "23°10'N",
+    "longitude": "82°21'W",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "25.8",
+        "low": "18.6",
+        "rain": "64.4",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "26.1",
+        "low": "18.6",
+        "rain": "68.6",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "27.6",
+        "low": "19.7",
+        "rain": "46.2",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "28.6",
+        "low": "20.9",
+        "rain": "53.7",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "29.8",
+        "low": "22.4",
+        "rain": "98.0",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "30.5",
+        "low": "23.4",
+        "rain": "182.3",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "31.3",
+        "low": "23.8",
+        "rain": "105.6",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "31.6",
+        "low": "24.1",
+        "rain": "99.6",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "31.0",
+        "low": "23.8",
+        "rain": "144.4",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "29.2",
+        "low": "23.0",
+        "rain": "180.5",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "27.7",
+        "low": "21.3",
+        "rain": "88.3",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "26.5",
+        "low": "19.5",
+        "rain": "57.6",
+        "precip": null
+      }
+    ],
+    "asOf": "2026-12-29",
+    "sourceTitle": "WMO World Weather Information Service, Havana, Cuba (INSMET, 1961–1990)",
+    "sourceUrl": "https://worldweather.wmo.int/en/city.html?cityId=280"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Types A and B, 110 V, 60 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026, shows Cuba at 110 V and 60 Hz, with plug types A and B. A direct download of the live IEC page returned HTTP 403 on 29 December 2026, so the archive is the copy that was read.",
+    "asOf": "2026-12-29",
+    "sources": [
+      {
+        "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+        "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs",
+        "asOf": "2026-12-29"
+      }
+    ]
+  },
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "Article 65(2) of Cuba's Law 109 (Código de Seguridad Vial), published by the Ministry of Justice, requires drivers on two-way roads to \"transitar por el lado derecho del eje central de la vía de acuerdo con el sentido en que circule\" (drive on the right side of the road's center line). Read on 29 December 2026.",
+    "asOf": "2026-12-29",
+    "sources": [
+      {
+        "sourceTitle": "Ministry of Justice of Cuba, Ley 109 Código de Seguridad Vial",
+        "sourceUrl": "https://www.minjus.gob.cu/sites/default/files/archivos/publicacion/2019-11/ley_109_codigo_seg_vial.pdf",
+        "asOf": "2026-12-29"
+      }
+    ]
+  },
+  "tipping": {
+    "label": "Tipping",
+    "value": "No official figure published",
+    "detail": "Cuba Travel's official regulations and practical pages were opened on 29 December 2026; no official tipping percentage was printed there. We leave the percentage blank rather than copying commercial guidebooks.",
+    "asOf": "2026-12-29",
+    "sources": [
+      {
+        "sourceTitle": "Cuba Travel, Regulations for traveling to Cuba",
+        "sourceUrl": "https://www.cuba.travel/en/useful-information/regulations-and-formalities/1000",
+        "asOf": "2026-12-29"
+      }
+    ]
+  },
+  "water": {
+    "label": "Tap water",
+    "value": "No yes-or-no line from CDC",
+    "detail": "CDC's traveler page for Cuba, last reviewed 16 December 2026, does not print a yes-or-no line on tap water. It says food and water standards vary by destination, may differ within a country, and depend on activity type, and advises considering a typhoid vaccine if traveling to areas with poor sanitation and unsafe water. This page does not turn that into medical advice.",
+    "asOf": "2026-12-29",
+    "sources": [
+      {
+        "sourceTitle": "CDC Travelers' Health, Cuba",
+        "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/cuba",
+        "asOf": "2026-12-29"
+      }
+    ]
+  },
+  "currency": {
+    "label": "Currency",
+    "value": "Cuban Peso (CUP)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives Cuba the currency name Cuban Peso and the code CUP, with 2 decimal places.",
+    "asOf": "2026-12-29",
+    "sources": [
+      {
+        "sourceTitle": "ISO 4217 currency list (SIX)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2026-12-29"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "America/Havana",
+    "detail": "IANA's zone.tab and zone1970.tab both list America/Havana for CU (Cuba). Read on 29 December 2026.",
+    "asOf": "2026-12-29",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-29"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-29"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Cuba Travel (Ministry of Tourism) & D'Viajeros",
+    "url": "https://www.cuba.travel/en/useful-information/regulations-and-formalities/1000",
+    "note": "Official Cuba Travel regulations page, which lists the mandatory D'Viajeros digital form (dviajeros.mitrans.gob.cu), tourist visa, and medical insurance rules. We do not restate who needs a visa, which depends on your passport.",
+    "asOf": "2026-12-29"
+  },
+  "bestTime": {
+    "summary": "Seven months meet our month-list rule (average high 20–30 °C and under 100 mm) at Havana (WMO 78325, 1961–1990): November through May. March is the driest month (46.2 mm). June through September exceed 30 °C (peaking at 31.6 °C in August), and June, July, September, and October all top 100 mm, with June (182.3 mm) and October (180.5 mm) the wettest.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 25.8 °C, low 18.6 °C, 64.4 mm across 5.0 rain days. Meets our month-list rule. Coolest month of the year."
+      },
+      {
+        "month": "February",
+        "note": "Average high 26.1 °C, low 18.6 °C, 68.6 mm across 5.0 rain days. Meets our month-list rule. Tied with January for the coolest nights."
+      },
+      {
+        "month": "March",
+        "note": "Average high 27.6 °C, low 19.7 °C, 46.2 mm across 3.0 rain days. Meets our month-list rule. Driest month on the table."
+      },
+      {
+        "month": "April",
+        "note": "Average high 28.6 °C, low 20.9 °C, 53.7 mm across 3.0 rain days. Meets our month-list rule. Tied with March for the fewest rain days."
+      },
+      {
+        "month": "May",
+        "note": "Average high 29.8 °C, low 22.4 °C, 98.0 mm across 6.0 rain days. Meets our month-list rule right under both ceilings as the wet season begins."
+      },
+      {
+        "month": "June",
+        "note": "Average high 30.5 °C, low 23.4 °C, 182.3 mm across 10.0 rain days. Wettest month on the table. Misses our month-list rule on both temperature and rainfall."
+      },
+      {
+        "month": "July",
+        "note": "Average high 31.3 °C, low 23.8 °C, 105.6 mm across 7.0 rain days. Misses our month-list rule on both temperature and rainfall."
+      },
+      {
+        "month": "August",
+        "note": "Average high 31.6 °C, low 24.1 °C, 99.6 mm across 9.0 rain days. Warmest month. Rainfall sits just under 100 mm, but the average high misses our month-list rule."
+      },
+      {
+        "month": "September",
+        "note": "Average high 31.0 °C, low 23.8 °C, 144.4 mm across 10.0 rain days. Peak Atlantic hurricane season. Misses our month-list rule on both temperature and rainfall."
+      },
+      {
+        "month": "October",
+        "note": "Average high 29.2 °C, low 23.0 °C, 180.5 mm across 11.0 rain days. Most rain days and second-wettest month. High is under 30 °C, but rainfall misses our month-list rule."
+      },
+      {
+        "month": "November",
+        "note": "Average high 27.7 °C, low 21.3 °C, 88.3 mm across 6.0 rain days. Meets our month-list rule as rainfall drops by more than half from October."
+      },
+      {
+        "month": "December",
+        "note": "Average high 26.5 °C, low 19.5 °C, 57.6 mm across 5.0 rain days. Meets our month-list rule. Mild and dry."
+      }
+    ],
+    "asOf": "2026-12-29",
+    "sources": [
+      {
+        "sourceTitle": "WMO World Weather Information Service, Havana, Cuba (INSMET, 1961–1990)",
+        "sourceUrl": "https://worldweather.wmo.int/en/city.html?cityId=280",
+        "asOf": "2026-12-29"
+      }
+    ]
+  }
+}

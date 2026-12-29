@@ -1505,4 +1505,28 @@ export const photos: Record<string, PhotoCredit> = {
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
     page: "https://commons.wikimedia.org/wiki/File:Sunrise_over_the_Pullu_Padam_with_a_Morning_drizzle.jpg",
   },
+  "malta": {
+    src: "/photos/malta.jpg",
+    alt: "Valletta's limestone bastions and Grand Harbour in Malta",
+    artist: "Silar",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    page: "https://commons.wikimedia.org/wiki/File:02005_005_Grand_Harbour.jpg",
+  },
+  "cuba": {
+    src: "/photos/cuba.jpg",
+    alt: "Havana Bay and the city skyline of La Habana, Cuba",
+    artist: "Frank Ernesto Carranza Lopez",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    page: "https://commons.wikimedia.org/wiki/File:Bahia_de_la_habana.jpg",
+  },
+  "puerto-rico-hurricane-season": {
+    src: "/photos/puerto-rico-hurricane-season.jpg",
+    alt: "Atlantic coastline and clouds seen from Castillo San Felipe del Morro in San Juan, Puerto Rico",
+    artist: "DeeFabian",
+    license: "CC BY-SA 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
+    page: "https://commons.wikimedia.org/wiki/File:A_View_From_El_Moro.jpg",
+  },
 };

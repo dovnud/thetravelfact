@@ -171,5 +171,66 @@
     "url": "https://www.auswaertiges-amt.de/en/visa-service/231148-231148",
     "note": "The foreign office's visa overview. We do not restate a visa rule.",
     "asOf": "2026-11-15"
+  },
+  "bestTime": {
+    "summary": "Five months meet our month-list rule (average high 20–30 °C and under 100 mm) at Frankfurt/Main (WMO 10637): May, June, July, August, and September. Every month stays well under 100 mm, from 36.6 mm in April to 63.5 mm in July, so temperature sets the window. October through April all average under 20 °C.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 4.9 °C, low -0.5 °C, 44.0 mm. Coldest month on the table. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "February",
+        "note": "Average high 6.6 °C, low -0.4 °C, 38.6 mm. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "March",
+        "note": "Average high 11.4 °C, low 2.2 °C, 38.7 mm. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "April",
+        "note": "Average high 16.5 °C, low 5.4 °C, 36.6 mm. Driest month on the table. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "May",
+        "note": "Average high 20.4 °C, low 9.3 °C, 60.4 mm. Meets our month-list rule."
+      },
+      {
+        "month": "June",
+        "note": "Average high 23.9 °C, low 12.8 °C, 55.4 mm. Meets our month-list rule."
+      },
+      {
+        "month": "July",
+        "note": "Average high 26.1 °C, low 14.8 °C, 63.5 mm. Warmest and wettest month, still well under 100 mm. Meets our month-list rule."
+      },
+      {
+        "month": "August",
+        "note": "Average high 25.7 °C, low 14.4 °C, 61.4 mm. Meets our month-list rule."
+      },
+      {
+        "month": "September",
+        "note": "Average high 20.8 °C, low 10.6 °C, 47.7 mm. Meets our month-list rule."
+      },
+      {
+        "month": "October",
+        "note": "Average high 14.8 °C, low 6.7 °C, 50.4 mm. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "November",
+        "note": "Average high 8.9 °C, low 3.2 °C, 47.3 mm. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "December",
+        "note": "Average high 5.5 °C, low 0.4 °C, 54.5 mm. Misses our month-list rule because the average high is under 20 °C."
+      }
+    ],
+    "asOf": "2026-12-29",
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Frankfurt/Main (10637)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-6-WMO-Normals-9120/Germany/CSV/FrankfurtMain_10637.csv",
+        "asOf": "2026-12-29"
+      }
+    ]
   }
 }
