@@ -1,0 +1,265 @@
+{
+  "order": 179,
+  "id": "ecuador",
+  "kind": "country",
+  "name": "Ecuador",
+  "countrySlug": "ecuador",
+  "countryName": "Ecuador",
+  "path": "/ecuador/",
+  "dek": "Quito Inamhi, via WMO WWIS. Official 1981–2010 normals: 1,098.2 mm of rainfall a year, 21.5 mm in July, 171.2 mm in April. Five months meet our month-list rule. Plugs types A and B (120 V, 60 Hz), drives on the right, and the US dollar.",
+  "paragraphs": [
+    "The reference station is Quito Inamhi, which the WMO World Weather Information Service lists at 0.17°S, 78.48°W (city ID 291). The data are the official 1981–2010 normals submitted by Ecuador's national meteorological service (INAMHI). NOAA NCEI's 1991–2020 WMO Climate Normals archive for Ecuador, checked on 30 December 2026, holds only Rumipamba-Salcedo (WMO 84143), a different station with precipitation data only; that file is not used in this table.",
+    "The twelve monthly rainfall values for Quito sum to 1,098.2 mm a year. April is the wettest month (171.2 mm), and July is the driest (21.5 mm). Average highs stay between 20.8 °C in March and 22.3 °C in September, while average lows stay between 9.4 °C and 10.2 °C. Five months meet our month-list rule (average high 20–30 °C and under 100 mm): January, June, July, August, and September."
+  ],
+  "season": [
+    "January",
+    "June",
+    "July",
+    "August",
+    "September"
+  ],
+  "climate": {
+    "caption": "Reference station: Quito Inamhi, WMO WWIS city 291. Official 1981–2010 normals submitted by INAMHI Ecuador to WMO WWIS. The table is this station's, not a national average.",
+    "stationName": "Quito Inamhi",
+    "stationId": null,
+    "period": "1981-2010",
+    "elevation": null,
+    "latitude": "0.17°S",
+    "longitude": "78.48°W",
+    "columnRain": "Rainfall (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "21.2",
+        "low": "9.8",
+        "rain": "82.5",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "21.0",
+        "low": "10.1",
+        "rain": "111.0",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "20.8",
+        "low": "10.1",
+        "rain": "146.6",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "20.9",
+        "low": "10.2",
+        "rain": "171.2",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "21.0",
+        "low": "10.1",
+        "rain": "105.5",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "21.1",
+        "low": "9.8",
+        "rain": "39.5",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "21.5",
+        "low": "9.4",
+        "rain": "21.5",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "22.2",
+        "low": "9.6",
+        "rain": "27.7",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "22.3",
+        "low": "9.4",
+        "rain": "68.9",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "21.8",
+        "low": "9.5",
+        "rain": "114.9",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "21.3",
+        "low": "9.6",
+        "rain": "108.5",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "21.3",
+        "low": "9.7",
+        "rain": "100.4",
+        "precip": null
+      }
+    ],
+    "note": "WMO World Weather Information Service gives the station name Quito Inamhi and city coordinates of -0.17, -78.48. It prints neither a WMO station number nor an elevation, so both stay blank. The twelve monthly rainfall values sum to 1,098.2 mm; WWIS does not print an annual total. WWIS lists rain days but does not define the rainfall threshold for counting them.",
+    "sourceTitle": "WMO World Weather Information Service, Quito, Ecuador (INAMHI, 1981–2010)",
+    "sourceUrl": "https://worldweather.wmo.int/en/city.html?cityId=291",
+    "asOf": "2026-12-30"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Types A and B, 120 V, 60 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026, shows Ecuador at 120 V and 60 Hz, with plug types A and B. A direct download of the live IEC page returned HTTP 403 on 30 December 2026, so the archive is the copy that was read.",
+    "asOf": "2026-12-30",
+    "sources": [
+      {
+        "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+        "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs",
+        "asOf": "2026-12-30"
+      }
+    ]
+  },
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "Article 197 of Ecuador's Reglamento a Ley de Transporte Terrestre Tránsito y Seguridad Vial requires a driver who is being overtaken to \"conservar su derecha\" (keep to the right). The copy cited here is published by EMOV EP on a gob.ec domain. Read on 30 December 2026.",
+    "asOf": "2026-12-30",
+    "sources": [
+      {
+        "sourceTitle": "EMOV EP, Reglamento a Ley de Transporte Terrestre Tránsito y Seguridad Vial",
+        "sourceUrl": "https://www.emov.gob.ec/wp-content/uploads/2026/juridico/RLOTTTSV.pdf",
+        "asOf": "2026-12-30"
+      }
+    ]
+  },
+  "tipping": null,
+  "water": {
+    "label": "Tap water",
+    "value": "UK FCDO advises bottled, boiled, or filtered water",
+    "detail": "The UK Foreign, Commonwealth & Development Office's health advice for Ecuador says: \"To avoid getting sick, drink boiled, filtered or bottled water and avoid ice in drinks.\" CDC's traveler page for Ecuador, last reviewed 16 December 2026, does not print a yes-or-no line on tap water. Read on 30 December 2026. This page does not turn that into medical advice.",
+    "asOf": "2026-12-30",
+    "sources": [
+      {
+        "sourceTitle": "GOV.UK FCDO travel advice, Ecuador: Health",
+        "sourceUrl": "https://www.gov.uk/foreign-travel-advice/ecuador/health",
+        "asOf": "2026-12-30"
+      },
+      {
+        "sourceTitle": "CDC Travelers' Health, Ecuador",
+        "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/ecuador",
+        "asOf": "2026-12-30"
+      }
+    ]
+  },
+  "currency": {
+    "label": "Currency",
+    "value": "US Dollar (USD)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives Ecuador the currency name US Dollar and the code USD, with 2 decimal places.",
+    "asOf": "2026-12-30",
+    "sources": [
+      {
+        "sourceTitle": "ISO 4217 currency list (SIX)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2026-12-30"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "America/Guayaquil for mainland Ecuador; Pacific/Galapagos for the Galápagos Islands",
+    "detail": "IANA's zone.tab and zone1970.tab both list two zones for EC (Ecuador): America/Guayaquil for mainland Ecuador and Pacific/Galapagos for the Galápagos Islands. Read on 30 December 2026.",
+    "asOf": "2026-12-30",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-30"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-30"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Ecuador Ministerio de Gobierno",
+    "url": "https://www.ministeriodegobierno.gob.ec/requisitos-para-ingresar-a-ecuador/",
+    "note": "Official Ministerio de Gobierno page on entry requirements for Ecuador, citing the Ley Orgánica de Movilidad Humana and listing passports, South American identity cards, and countries whose nationals need a visa. We do not restate who needs a visa, which depends on your passport.",
+    "asOf": "2026-12-30"
+  },
+  "bestTime": {
+    "summary": "Five months meet our month-list rule (average high 20–30 °C and under 100 mm) at Quito Inamhi: January, June, July, August, and September. The lowest precipitation is 21.5 mm in July, and the highest is 171.2 mm in April. Average highs range from 20.8 °C to 22.3 °C.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 21.2 °C, low 9.8 °C, 82.5 mm. Meets our month-list rule."
+      },
+      {
+        "month": "February",
+        "note": "Average high 21.0 °C, low 10.1 °C, 111.0 mm. Misses our month-list rule because precipitation is 100 mm or more."
+      },
+      {
+        "month": "March",
+        "note": "Average high 20.8 °C, low 10.1 °C, 146.6 mm. The coolest month by average high. Misses our month-list rule because precipitation is 100 mm or more."
+      },
+      {
+        "month": "April",
+        "note": "Average high 20.9 °C, low 10.2 °C, 171.2 mm. The wettest month on the table. Misses our month-list rule because precipitation is 100 mm or more."
+      },
+      {
+        "month": "May",
+        "note": "Average high 21.0 °C, low 10.1 °C, 105.5 mm. Misses our month-list rule because precipitation is 100 mm or more."
+      },
+      {
+        "month": "June",
+        "note": "Average high 21.1 °C, low 9.8 °C, 39.5 mm. Meets our month-list rule."
+      },
+      {
+        "month": "July",
+        "note": "Average high 21.5 °C, low 9.4 °C, 21.5 mm. The driest month on the table. Meets our month-list rule."
+      },
+      {
+        "month": "August",
+        "note": "Average high 22.2 °C, low 9.6 °C, 27.7 mm. Meets our month-list rule."
+      },
+      {
+        "month": "September",
+        "note": "Average high 22.3 °C, low 9.4 °C, 68.9 mm. The warmest month by average high. Meets our month-list rule."
+      },
+      {
+        "month": "October",
+        "note": "Average high 21.8 °C, low 9.5 °C, 114.9 mm. Misses our month-list rule because precipitation is 100 mm or more."
+      },
+      {
+        "month": "November",
+        "note": "Average high 21.3 °C, low 9.6 °C, 108.5 mm. Misses our month-list rule because precipitation is 100 mm or more."
+      },
+      {
+        "month": "December",
+        "note": "Average high 21.3 °C, low 9.7 °C, 100.4 mm. Misses our month-list rule because precipitation is 100 mm or more."
+      }
+    ],
+    "asOf": "2026-12-30",
+    "sources": [
+      {
+        "sourceTitle": "WMO World Weather Information Service, Quito, Ecuador (INAMHI, 1981–2010)",
+        "sourceUrl": "https://worldweather.wmo.int/en/city.html?cityId=291",
+        "asOf": "2026-12-30"
+      }
+    ]
+  }
+}

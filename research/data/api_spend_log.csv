@@ -92,3 +92,5 @@ endpoint,cost,note,local_time,utc_time,status_code
 /dataforseo_labs/google/keyword_overview/live,0.01380,"keyword_overview n=15 (Armenia/Oman/Denmark/Ecuador/Rwanda country & travel demand, US English)",2026-12-28T06:50:00-08:00,2026-12-28T14:50:00+00:00,20000
 /dataforseo_labs/google/keyword_overview/live,0.01920,"keyword_overview n=60 (unbuilt country candidates incl. Malta/Cuba + Caribbean/PR hurricane & rainy season clusters, US English)",2026-12-29T06:42:00-08:00,2026-12-29T14:42:00+00:00,20000
 /dataforseo_labs/google/keyword_overview/live,0.01500,"keyword_overview n=28 (Malta/Cuba weather & best-time demand + Puerto Rico hurricane season cluster, US English)",2026-12-29T06:44:00-08:00,2026-12-29T14:44:00+00:00,20000
+/dataforseo_labs/google/keyword_overview/live,0.05040,"keyword_overview n=328 (all unbuilt sovereign country candidates and rainy/hurricane story candidates, US English)",2026-12-30T06:39:06-08:00,2026-12-30T14:39:06+00:00,20000
+/dataforseo_labs/google/keyword_overview/live,0.02160,"keyword_overview n=87 (travel-specific monthly weather and story cluster candidates, US English)",2026-12-30T06:40:40-08:00,2026-12-30T14:40:40+00:00,20000

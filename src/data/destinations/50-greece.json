@@ -176,5 +176,66 @@
     "url": "https://www.mfa.gr/en/visas/visas-for-foreigners-traveling-to-greece/",
     "note": "The foreign ministry's visas section, for foreigners traveling to Greece. We do not restate a visa rule.",
     "asOf": "2026-11-15"
+  },
+  "bestTime": {
+    "summary": "Four months meet our month-list rule (average high 20–30 °C and under 100 mm) at Elliniko: May, June, September, and October. The lowest precipitation is 5.4 mm in June, and the highest is 62.0 mm in December. Average highs range from 13.6 °C to 32.2 °C. The table is the official HNMS record for 1955–2010.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 13.6 °C, low 7.0 °C, 47.7 mm. The coolest month by average high. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "February",
+        "note": "Average high 14.1 °C, low 7.1 °C, 38.5 mm. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "March",
+        "note": "Average high 15.9 °C, low 8.5 °C, 42.3 mm. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "April",
+        "note": "Average high 19.6 °C, low 11.5 °C, 25.5 mm. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "May",
+        "note": "Average high 24.4 °C, low 15.8 °C, 14.3 mm. Meets our month-list rule."
+      },
+      {
+        "month": "June",
+        "note": "Average high 29.2 °C, low 20.3 °C, 5.4 mm. The driest month on the table. Meets our month-list rule."
+      },
+      {
+        "month": "July",
+        "note": "Average high 32.2 °C, low 23.0 °C, 6.3 mm. Ties for the warmest month by average high. Misses our month-list rule because the average high is over 30 °C."
+      },
+      {
+        "month": "August",
+        "note": "Average high 32.2 °C, low 23.1 °C, 6.2 mm. Ties for the warmest month by average high. Misses our month-list rule because the average high is over 30 °C."
+      },
+      {
+        "month": "September",
+        "note": "Average high 28.3 °C, low 19.6 °C, 12.3 mm. Meets our month-list rule."
+      },
+      {
+        "month": "October",
+        "note": "Average high 23.4 °C, low 15.7 °C, 45.9 mm. Meets our month-list rule."
+      },
+      {
+        "month": "November",
+        "note": "Average high 18.8 °C, low 12.0 °C, 60.1 mm. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "December",
+        "note": "Average high 15.1 °C, low 8.8 °C, 62.0 mm. The wettest month on the table. Misses our month-list rule because the average high is under 20 °C."
+      }
+    ],
+    "asOf": "2026-12-30",
+    "sources": [
+      {
+        "sourceTitle": "HNMS climatic data by city, Elliniko, 1955-2010",
+        "sourceUrl": "http://oldportal.emy.gr/emy/en/climatology/climatology_city?perifereia=Attiki&poli=Athens_Hellinikon",
+        "asOf": "2026-12-30"
+      }
+    ]
   }
 }

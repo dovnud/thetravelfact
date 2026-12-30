@@ -1529,4 +1529,28 @@ export const photos: Record<string, PhotoCredit> = {
     licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     page: "https://commons.wikimedia.org/wiki/File:A_View_From_El_Moro.jpg",
   },
+  "saint-lucia": {
+    src: "/photos/saint-lucia.jpg",
+    alt: "The two Pitons, Petit Piton and Gros Piton, in the Soufriere district of Saint Lucia",
+    artist: "DavidMPyle",
+    license: "CC BY 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/4.0",
+    page: "https://commons.wikimedia.org/wiki/File:The_Pitons,_Soufriere_district,_Saint_Lucia.jpg"
+  },
+  ecuador: {
+    src: "/photos/ecuador.jpg",
+    alt: "Panoramic view of Quito, Ecuador, seen from El Panecillo",
+    artist: "Cayambe",
+    license: "CC BY-SA 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
+    page: "https://commons.wikimedia.org/wiki/File:Quito_as_from_panecillo_Basilica.jpg"
+  },
+  "bahamas-hurricane-season": {
+    src: "/photos/bahamas-hurricane-season.jpg",
+    alt: "Nassau, Bahamas, viewed from a cruise ship at dock in May 1992",
+    artist: "Infrogmation",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    page: "https://commons.wikimedia.org/wiki/File:Nassau_Bahamas,_view_from_cruise_ship,_May_1992_01.jpg"
+  },
 };

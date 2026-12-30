@@ -1,0 +1,281 @@
+{
+  "order": 178,
+  "id": "saint-lucia",
+  "kind": "country",
+  "name": "Saint Lucia",
+  "countrySlug": "saint-lucia",
+  "countryName": "Saint Lucia",
+  "path": "/saint-lucia/",
+  "dek": "Hewanorra, WMO 78948, at 2 m. Official 1991–2020 normals: 1,497.5 mm of precipitation a year, 50.7 mm in February, 217.4 mm in October. Four months meet our month-list rule. Plugs type G (240 V, 50 Hz), drives on the left, and the East Caribbean dollar.",
+  "paragraphs": [
+    "The reference station is Hewanorra, WMO 78948, at 2 m elevation, 13|45|00|N, 60|57|00|W. The Saint Lucia collection in NOAA NCEI's 1991–2020 WMO Climate Normals archive also holds George F. L. Charles (WMO 78947); that station is not averaged with Hewanorra.",
+    "Precipitation at Hewanorra totals 1,497.5 mm a year across 160.0 rain days (1.0 mm or more). January through May and December all stay under 100 mm, with the driest month in February (50.7 mm). June through November range from 136.3 mm to 217.4 mm, peaking in October. Four months meet our month-list rule (average high 20–30 °C and under 100 mm): January, February, March, and December."
+  ],
+  "season": [
+    "January",
+    "February",
+    "March",
+    "December"
+  ],
+  "climate": {
+    "caption": "Reference station: Hewanorra, WMO 78948, at 2 m. The table is this station's, not a national average.",
+    "stationName": "Hewanorra",
+    "stationId": "WMO 78948",
+    "period": "1991-2020",
+    "elevation": "2 m",
+    "latitude": "13|45|00|N",
+    "longitude": "60|57|00|W",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "29.2",
+        "low": "23.9",
+        "rain": "84.7",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "29.2",
+        "low": "23.7",
+        "rain": "50.7",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "29.6",
+        "low": "24.0",
+        "rain": "56.9",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "30.3",
+        "low": "24.8",
+        "rain": "84.4",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "30.9",
+        "low": "25.7",
+        "rain": "69.9",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "30.9",
+        "low": "25.8",
+        "rain": "136.3",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "30.9",
+        "low": "25.7",
+        "rain": "153.5",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "31.2",
+        "low": "25.6",
+        "rain": "167.1",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "31.5",
+        "low": "25.4",
+        "rain": "186.2",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "31.2",
+        "low": "25.2",
+        "rain": "217.4",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "30.5",
+        "low": "24.9",
+        "rain": "191.2",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "29.8",
+        "low": "24.4",
+        "rain": "99.2",
+        "precip": null
+      }
+    ],
+    "note": "World Meteorological Organization 1991–2020 climatological standard normals, distributed by NOAA NCEI. Monthly values are copied as printed. Annual precipitation is 1,497.5 mm across 160.0 rain days of 1 mm or more (the twelve monthly rain-day values sum to 159.9 because of rounding), with 3,225.2 sunshine hours per year. Precipitation has 30 years of data in every month; temperature has 29 years in January and September and 30 in the other months.",
+    "sourceTitle": "WMO climate normals 1991-2020, Hewanorra (78948)",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-4-WMO-Normals-9120/SaintLucia/CSV/HEWANORRA_78948.csv",
+    "asOf": "2026-12-30"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Type G, 240 V, 50 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026, shows Saint Lucia at 240 V and 50 Hz, with plug type G. A direct download of the live IEC page returned HTTP 403 on 30 December 2026, so the archive is the copy that was read.",
+    "asOf": "2026-12-30",
+    "sources": [
+      {
+        "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+        "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs",
+        "asOf": "2026-12-30"
+      }
+    ]
+  },
+  "driving": {
+    "label": "Driving side",
+    "value": "Left",
+    "detail": "The Saint Lucia Tourism Authority's traveler guide says \"If renting a car, remember that driving is on the left-hand side\". Saint Lucia's Motor Vehicles and Road Traffic Act also requires a driver being overtaken to drive as close to the left side of the road as possible. Read on 30 December 2026.",
+    "asOf": "2026-12-30",
+    "sources": [
+      {
+        "sourceTitle": "Saint Lucia Tourism Authority, Traveler Guide",
+        "sourceUrl": "https://stlucia.org/en_uk/plan-your-saint-lucia-trip/traveler-guide/",
+        "asOf": "2026-12-30"
+      },
+      {
+        "sourceTitle": "Attorney General's Chambers, Saint Lucia, Motor Vehicles and Road Traffic Act, Schedule",
+        "sourceUrl": "http://attorneygeneralchambers.com/laws-of-saint-lucia/motor-vehicles-and-road-traffic-act/schedule",
+        "asOf": "2026-12-30"
+      }
+    ]
+  },
+  "tipping": {
+    "label": "Tipping",
+    "value": "10–12% where no service charge applies",
+    "detail": "The Saint Lucia Tourism Authority says many hotel and restaurant bills include a 10% service charge, and taxes may also be added. Where no service charge appears, it says a tip of around 10 to 12% is customary. Read on 30 December 2026.",
+    "asOf": "2026-12-30",
+    "sources": [
+      {
+        "sourceTitle": "Saint Lucia Tourism Authority, What Currency Does Saint Lucia Use? Cash, Cards and Tipping",
+        "sourceUrl": "https://stlucia.org/en/blog/what-currency-does-saint-lucia-use-cash-cards-and-tipping/",
+        "asOf": "2026-12-30"
+      }
+    ]
+  },
+  "water": {
+    "label": "Tap water",
+    "value": "Tourism authority says tap water is safe to drink",
+    "detail": "The Saint Lucia Tourism Authority says \"Drinking water is safe from the tap and bottled mineral/distilled water is also available.\" CDC's traveler page for Saint Lucia, last reviewed 25 August 2026, does not print a yes-or-no line on tap water; it says food and water standards vary by destination. Read on 30 December 2026. This page does not turn that into medical advice.",
+    "asOf": "2026-12-30",
+    "sources": [
+      {
+        "sourceTitle": "Saint Lucia Tourism Authority, Traveling to St Lucia",
+        "sourceUrl": "https://stlucia.org/en_uk/plan-your-saint-lucia-trip/plan-your-trip/",
+        "asOf": "2026-12-30"
+      },
+      {
+        "sourceTitle": "CDC Travelers' Health, Saint Lucia",
+        "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/saint-lucia",
+        "asOf": "2026-12-30"
+      }
+    ]
+  },
+  "currency": {
+    "label": "Currency",
+    "value": "East Caribbean Dollar (XCD)",
+    "detail": "ISO 4217, in the list published 17 September 2026, gives Saint Lucia the currency name East Caribbean Dollar and the code XCD, with 2 decimal places.",
+    "asOf": "2026-12-30",
+    "sources": [
+      {
+        "sourceTitle": "ISO 4217 currency list (SIX)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2026-12-30"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "America/St_Lucia",
+    "detail": "IANA's zone.tab lists America/St_Lucia for LC (Saint Lucia). In zone1970.tab, LC shares the America/Puerto_Rico row with other territories. Read on 30 December 2026.",
+    "asOf": "2026-12-30",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-30"
+      },
+      {
+        "sourceTitle": "IANA tzdb zone1970.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone1970.tab",
+        "asOf": "2026-12-30"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Saint Lucia Ministry of External Affairs",
+    "url": "https://externalaffairs.gov.lc/visiting-saint-lucia/",
+    "note": "Official Ministry of External Affairs page on visiting Saint Lucia, which says visitors receive a maximum of 6 weeks and need a return ticket, and describes non-immigrant visas processed by the Immigration Department of the Royal Saint Lucia Police Force. We do not restate who needs a visa, which depends on your passport.",
+    "asOf": "2026-12-30"
+  },
+  "bestTime": {
+    "summary": "Four months meet our month-list rule (average high 20–30 °C and under 100 mm) at Hewanorra (WMO 78948): January, February, March, and December. The lowest precipitation is 50.7 mm in February, and the highest is 217.4 mm in October. Average highs range from 29.2 °C to 31.5 °C.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 29.2 °C, low 23.9 °C, 84.7 mm across 13.4 rain days. Ties for the coolest month by average high. Meets our month-list rule."
+      },
+      {
+        "month": "February",
+        "note": "Average high 29.2 °C, low 23.7 °C, 50.7 mm across 9.8 rain days. Ties for the coolest month by average high. The driest month on the table. Meets our month-list rule."
+      },
+      {
+        "month": "March",
+        "note": "Average high 29.6 °C, low 24.0 °C, 56.9 mm across 9.4 rain days. Meets our month-list rule."
+      },
+      {
+        "month": "April",
+        "note": "Average high 30.3 °C, low 24.8 °C, 84.4 mm across 8.8 rain days. Misses our month-list rule because the average high is over 30 °C."
+      },
+      {
+        "month": "May",
+        "note": "Average high 30.9 °C, low 25.7 °C, 69.9 mm across 9.7 rain days. Misses our month-list rule because the average high is over 30 °C."
+      },
+      {
+        "month": "June",
+        "note": "Average high 30.9 °C, low 25.8 °C, 136.3 mm across 14.1 rain days. Misses our month-list rule because the average high is over 30 °C and precipitation is 100 mm or more."
+      },
+      {
+        "month": "July",
+        "note": "Average high 30.9 °C, low 25.7 °C, 153.5 mm across 17.5 rain days. Misses our month-list rule because the average high is over 30 °C and precipitation is 100 mm or more."
+      },
+      {
+        "month": "August",
+        "note": "Average high 31.2 °C, low 25.6 °C, 167.1 mm across 16.7 rain days. Misses our month-list rule because the average high is over 30 °C and precipitation is 100 mm or more."
+      },
+      {
+        "month": "September",
+        "note": "Average high 31.5 °C, low 25.4 °C, 186.2 mm across 14.5 rain days. The warmest month by average high. Misses our month-list rule because the average high is over 30 °C and precipitation is 100 mm or more."
+      },
+      {
+        "month": "October",
+        "note": "Average high 31.2 °C, low 25.2 °C, 217.4 mm across 16.1 rain days. The wettest month on the table. Misses our month-list rule because the average high is over 30 °C and precipitation is 100 mm or more."
+      },
+      {
+        "month": "November",
+        "note": "Average high 30.5 °C, low 24.9 °C, 191.2 mm across 15.9 rain days. Misses our month-list rule because the average high is over 30 °C and precipitation is 100 mm or more."
+      },
+      {
+        "month": "December",
+        "note": "Average high 29.8 °C, low 24.4 °C, 99.2 mm across 14.0 rain days. Meets our month-list rule."
+      }
+    ],
+    "asOf": "2026-12-30",
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Hewanorra (78948)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-4-WMO-Normals-9120/SaintLucia/CSV/HEWANORRA_78948.csv",
+        "asOf": "2026-12-30"
+      }
+    ]
+  }
+}

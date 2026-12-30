@@ -176,5 +176,66 @@
     "url": "https://www.mfa.gr/en/visas/visas-for-foreigners-traveling-to-greece/",
     "note": "The foreign ministry's visas section, for foreigners traveling to Greece. We do not restate a visa rule.",
     "asOf": "2026-11-15"
+  },
+  "bestTime": {
+    "summary": "No month can be rated for Santorini because this sheet has no official climate figures. The table leaves every high, low, and precipitation value blank, and Athens data are not substituted.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high, low, and precipitation are blank on this sheet. Not rated under our month-list rule."
+      },
+      {
+        "month": "February",
+        "note": "Average high, low, and precipitation are blank on this sheet. Not rated under our month-list rule."
+      },
+      {
+        "month": "March",
+        "note": "Average high, low, and precipitation are blank on this sheet. Not rated under our month-list rule."
+      },
+      {
+        "month": "April",
+        "note": "Average high, low, and precipitation are blank on this sheet. Not rated under our month-list rule."
+      },
+      {
+        "month": "May",
+        "note": "Average high, low, and precipitation are blank on this sheet. Not rated under our month-list rule."
+      },
+      {
+        "month": "June",
+        "note": "Average high, low, and precipitation are blank on this sheet. Not rated under our month-list rule."
+      },
+      {
+        "month": "July",
+        "note": "Average high, low, and precipitation are blank on this sheet. Not rated under our month-list rule."
+      },
+      {
+        "month": "August",
+        "note": "Average high, low, and precipitation are blank on this sheet. Not rated under our month-list rule."
+      },
+      {
+        "month": "September",
+        "note": "Average high, low, and precipitation are blank on this sheet. Not rated under our month-list rule."
+      },
+      {
+        "month": "October",
+        "note": "Average high, low, and precipitation are blank on this sheet. Not rated under our month-list rule."
+      },
+      {
+        "month": "November",
+        "note": "Average high, low, and precipitation are blank on this sheet. Not rated under our month-list rule."
+      },
+      {
+        "month": "December",
+        "note": "Average high, low, and precipitation are blank on this sheet. Not rated under our month-list rule."
+      }
+    ],
+    "asOf": "2026-12-30",
+    "sources": [
+      {
+        "sourceTitle": "WMO 1991-2020 Region VI directory (no Greece folder)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-6-WMO-Normals-9120/",
+        "asOf": "2026-12-30"
+      }
+    ]
   }
 }

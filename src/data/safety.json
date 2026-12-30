@@ -3134,5 +3134,57 @@
       "sourceTitle": "GOV.UK FCDO travel advice, Cuba: Getting help",
       "sourceUrl": "https://www.gov.uk/foreign-travel-advice/cuba/getting-help"
     }
+  },
+  "saint-lucia": {
+    "advisory": {
+      "label": "Travel advisory",
+      "value": "Level 2: Exercise Increased Caution",
+      "detail": "The U.S. Department of State's travel advisory for Saint Lucia is Level 2, \"Exercise Increased Caution\" (dated 9 July 2026 in the State Department feed). Its summary cites crime, including violent crime, petty theft, and overcharging of tourists, and notes that Saint Lucia regularly experiences hurricanes. Levels run from 1 (exercise normal precautions) to 4 (do not travel). Taken from the State Department's travel advisory feed on 30 December 2026.",
+      "asOf": "2026-12-30",
+      "sourceTitle": "U.S. Department of State, Saint Lucia Travel Advisory",
+      "sourceUrl": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lca.html"
+    },
+    "health": {
+      "label": "Health and vaccines",
+      "value": "Routine shots, Hepatitis A, Hepatitis B (consider Typhoid)",
+      "detail": "CDC recommends hepatitis A vaccine for unvaccinated travelers 1 year or older going to Saint Lucia, and hepatitis B vaccine for unvaccinated travelers of all ages. CDC says to consider typhoid vaccine for rural travel, poor sanitation, longer stays, or visits to friends or relatives. Yellow fever vaccine is not recommended by CDC and not required for direct travel from the United States, but is required for travelers 9 months or older arriving from yellow-fever-risk countries. Dogs infected with rabies are not commonly found in Saint Lucia. Travel health notices on the page: Global Measles (Level 1, May 28, 2025). Short summary of CDC's traveler page, last reviewed August 25, 2026, not medical advice; CDC advises seeing a doctor at least a month before travel.",
+      "asOf": "2026-12-30",
+      "sourceTitle": "CDC Travelers' Health, Saint Lucia",
+      "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/saint-lucia"
+    },
+    "emergency": {
+      "label": "Emergency numbers",
+      "value": "911",
+      "detail": "The UK Foreign, Commonwealth & Development Office's travel advice for Saint Lucia, under Emergency services, lists Telephone: 911 (ambulance, fire, police). Read on 30 December 2026.",
+      "asOf": "2026-12-30",
+      "sourceTitle": "GOV.UK FCDO travel advice, Saint Lucia: Getting help",
+      "sourceUrl": "https://www.gov.uk/foreign-travel-advice/saint-lucia/getting-help"
+    }
+  },
+  "ecuador": {
+    "advisory": {
+      "label": "Travel advisory",
+      "value": "Level 2: Exercise Increased Caution",
+      "detail": "The U.S. Department of State's travel advisory for Ecuador is Level 2, \"Exercise Increased Caution\" (dated 17 August 2026 in the State Department feed). Its summary cites crime, terrorism, unrest, and kidnapping. Some areas have increased risk: the advisory lists parts of Guayaquil and other named areas under Do Not Travel, and several provinces and areas under Reconsider Travel. Levels run from 1 (exercise normal precautions) to 4 (do not travel). Taken from the State Department's travel advisory feed on 30 December 2026.",
+      "asOf": "2026-12-30",
+      "sourceTitle": "U.S. Department of State, Ecuador Travel Advisory",
+      "sourceUrl": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.ecu.html"
+    },
+    "health": {
+      "label": "Health and vaccines",
+      "value": "Routine shots, Hepatitis A, Hepatitis B (consider Typhoid; Yellow Fever and malaria in some areas)",
+      "detail": "CDC recommends hepatitis A vaccine for unvaccinated travelers 1 year or older going to Ecuador, and hepatitis B vaccine for unvaccinated travelers under 60. CDC recommends yellow fever vaccine for travelers 9 months or older going to areas below 2,300 m east of the Andes in named provinces, and prescription malaria medicine for certain areas, with no malaria transmission in Guayaquil or Quito. CDC says to consider typhoid vaccine for rural travel, poor sanitation, longer stays, or visits to friends or relatives. Dogs infected with rabies are sometimes found in Ecuador. Travel health notices: Global Dengue (Level 1, Dec 16, 2026), Global Measles (Level 1, May 28, 2025). Short summary of CDC's traveler page, last reviewed December 16, 2026, not medical advice; CDC advises seeing a doctor at least a month before travel.",
+      "asOf": "2026-12-30",
+      "sourceTitle": "CDC Travelers' Health, Ecuador",
+      "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/ecuador"
+    },
+    "emergency": {
+      "label": "Emergency numbers",
+      "value": "911",
+      "detail": "The UK Foreign, Commonwealth & Development Office's travel advice for Ecuador, under Emergency services, lists Telephone: 911 (ambulance, fire, police). Read on 30 December 2026.",
+      "asOf": "2026-12-30",
+      "sourceTitle": "GOV.UK FCDO travel advice, Ecuador: Getting help",
+      "sourceUrl": "https://www.gov.uk/foreign-travel-advice/ecuador/getting-help"
+    }
   }
 }

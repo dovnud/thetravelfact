@@ -1036,3 +1036,24 @@ Why: high-volume informational cluster with near-zero KD that complements /puert
 ### Site unit, 29 December 2026
 
 Added sourced month-by-month `bestTime` sections to all 4 Germany sheets (**Germany, Berlin, Munich, Frankfurt**), derived from each sheet's existing 1991–2020 NOAA NCEI WMO climate table.
+
+### Country picks, 30 December 2026
+
+Pulled 30 December 2026 from DataForSEO Labs google/keyword_overview/live (US, English). Two calls: n=328 ($0.0504) and n=87 ($0.0216). Day total: $0.0720.
+
+- Country demand checked (unbuilt): saint lucia 301,000 (st lucia weather 9,900 KD 2, best time to visit st lucia 4,400 KD 0, saint lucia weather 1,000 KD 1), ecuador 450,000 (ecuador weather 3,600 KD 0, best time to visit ecuador 1,000 KD 0).
+- Other unbuilt country weather demand: lebanon weather 49,500 KD 0, palestine weather 22,200 KD 0, angola weather 18,100 KD 0, russia weather 6,600 KD 15, denmark weather 5,400 KD 0, honduras weather 4,400 KD 0.
+
+**Picks: Saint Lucia and Ecuador.** Saint Lucia publishes NOAA NCEI's complete 1991–2020 WMO normals for Hewanorra (WMO 78948). Ecuador publishes official 1981–2010 normals submitted by INAMHI to WMO WWIS for Quito Inamhi; NOAA NCEI's 1991–2020 Ecuador archive holds only the precipitation-only Rumipamba-Salcedo station. The period gap is logged in GAPS.md.
+
+### Story pick, 30 December 2026
+
+34. **when is hurricane season in the bahamas** — 5,400, KD 5, informational. URL: /journal/bahamas-hurricane-season/.
+
+Cluster (US English, 30 December 2026): when is hurricane season in the bahamas 5,400 (KD 5), hurricane season in the bahamas 4,400 (KD 3), bahamas hurricane season 4,400 (KD 4), hurricane season bahamas 4,400 (KD 4), bahamas rainy season 390 (KD 0), rainy season in bahamas 390 (KD 2). Sum of returned volumes: 19,380/mo (search variants may overlap).
+
+Why: high-volume informational cluster with low KD that complements /bahamas/ (single Nassau station), /journal/caribbean-hurricane-season/, and /journal/puerto-rico-hurricane-season/, using NOAA NCEI 1991–2020 normals, NOAA NHC Atlantic climatology, and the official Get Ready Bahamas site. Next hurricane-season candidate by demand: hurricane season in jamaica 2,900 (KD 5), when is hurricane season in jamaica 2,400 (KD 1).
+
+### Site unit, 30 December 2026
+
+Added sourced month-by-month bestTime sections to all 3 Greece sheets (**Greece, Athens, Santorini**), derived from each sheet's existing climate table. Greece and Athens use the HNMS 1955–2010 Elliniko table. Santorini's climate table is entirely blank, so its section states that no month can be rated.
