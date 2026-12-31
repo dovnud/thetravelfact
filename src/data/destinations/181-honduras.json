@@ -1,0 +1,262 @@
+{
+  "order": 181,
+  "id": "honduras",
+  "kind": "country",
+  "name": "Honduras",
+  "countrySlug": "honduras",
+  "countryName": "Honduras",
+  "path": "/honduras/",
+  "dek": "Tegucigalpa, via WMO WWIS. Official 1961–1990 normals: 871.7 mm of precipitation a year, 4.7 mm in February, 177.2 mm in September. Seven months meet our month-list rule. Plugs types A and B (110 V, 60 Hz), drives on the right, and the Honduran lempira.",
+  "paragraphs": [
+    "The reference station is Tegucigalpa, which the WMO World Weather Information Service lists at 14.05°N, 87.22°W (city ID 283) using official 1961–1990 WMO CLINO normals from Honduras's national meteorological service. NOAA NCEI's Region 4 1991–2020 WMO Climate Normals archive, checked on 31 December 2026, does not contain a Honduras folder, so this table uses the official WMO WWIS record.",
+    "The twelve monthly precipitation values for Tegucigalpa sum to 871.7 mm a year. September is the wettest month (177.2 mm) and February is the driest (4.7 mm), with a mid-rainy-season dip in July (82.3 mm) and August (88.5 mm). Average highs range from 25.4 °C in December to 30.2 °C in April and May, while average lows run from 14.3 °C in January to 18.2 °C in May and June. Seven months meet our month-list rule (average high 20–30 °C and under 100 mm): January, February, March, July, August, November, and December."
+  ],
+  "season": [
+    "January",
+    "February",
+    "March",
+    "July",
+    "August",
+    "November",
+    "December"
+  ],
+  "climate": {
+    "caption": "Reference station: Tegucigalpa, WMO WWIS city 283. Official 1961–1990 WMO CLINO normals from Honduras's national meteorological service via WMO WWIS. The table is this station's, not a national average.",
+    "stationName": "Tegucigalpa",
+    "stationId": null,
+    "period": "1961-1990",
+    "elevation": null,
+    "latitude": "14.05°N",
+    "longitude": "87.22°W",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "25.7",
+        "low": "14.3",
+        "rain": "5.3",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "27.4",
+        "low": "14.5",
+        "rain": "4.7",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "29.5",
+        "low": "15.5",
+        "rain": "9.9",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "30.2",
+        "low": "17.1",
+        "rain": "42.9",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "30.2",
+        "low": "18.2",
+        "rain": "143.5",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "28.6",
+        "low": "18.2",
+        "rain": "158.7",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "27.8",
+        "low": "18.0",
+        "rain": "82.3",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "28.5",
+        "low": "18.0",
+        "rain": "88.5",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "28.5",
+        "low": "17.9",
+        "rain": "177.2",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "27.3",
+        "low": "17.6",
+        "rain": "108.9",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "26.0",
+        "low": "16.3",
+        "rain": "39.9",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "25.4",
+        "low": "15.0",
+        "rain": "9.9",
+        "precip": null
+      }
+    ],
+    "note": "NOAA NCEI's Region 4 1991–2020 archive has no Honduras folder (checked 31 December 2026); the period gap (1961–1990 WMO CLINO) is logged in GAPS.md. Coastal Caribbean destinations such as Roatán have warmer, wetter conditions than highland Tegucigalpa.",
+    "sourceTitle": "WMO World Weather Information Service, Tegucigalpa, Honduras (1961–1990)",
+    "sourceUrl": "https://worldweather.wmo.int/en/city.html?cityId=283",
+    "asOf": "2026-12-31"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Types A and B, 110 V, 60 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026 (the live IEC interactive guide was retired in 2026), lists Honduras at 110 V and 60 Hz with plug types A and B. Read on 31 December 2026.",
+    "asOf": "2026-12-31",
+    "sources": [
+      {
+        "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+        "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs",
+        "asOf": "2026-12-31"
+      }
+    ]
+  },
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "Article 64 of Honduras's Ley de Tránsito (Decreto No. 205-2005), under \"Circulación por el lado derecho\", requires drivers on public roads to drive on the right-hand side of the roadway (\"deberán circular en las vías públicas por el lado derecho de la calzada\"). Read on 31 December 2026.",
+    "asOf": "2026-12-31",
+    "sources": [
+      {
+        "sourceTitle": "Ley de Tránsito de Honduras (Decreto No. 205-2005), Artículo 64",
+        "sourceUrl": "https://leyes.hn/ley/de-transito-205-2005",
+        "asOf": "2026-12-31"
+      }
+    ]
+  },
+  "tipping": null,
+  "water": {
+    "label": "Tap water",
+    "value": "UK FCDO advises bottled water",
+    "detail": "The UK Foreign, Commonwealth & Development Office's health advice for Honduras says: \"Tap water is not generally safe to drink, but bottled water is cheap and widely available.\" CDC's traveler page for Honduras does not print a yes-or-no line on tap water. Read on 31 December 2026. This page does not turn that into medical advice.",
+    "asOf": "2026-12-31",
+    "sources": [
+      {
+        "sourceTitle": "GOV.UK FCDO travel advice, Honduras: Health",
+        "sourceUrl": "https://www.gov.uk/foreign-travel-advice/honduras/health",
+        "asOf": "2026-12-31"
+      },
+      {
+        "sourceTitle": "CDC Travelers' Health, Honduras",
+        "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/honduras",
+        "asOf": "2026-12-31"
+      }
+    ]
+  },
+  "currency": {
+    "label": "Currency",
+    "value": "Honduran lempira (HNL)",
+    "detail": "Honduras uses the Honduran lempira (ISO 4217 code HNL), issued by the Banco Central de Honduras. Read on 31 December 2026.",
+    "asOf": "2026-12-31",
+    "sources": [
+      {
+        "sourceTitle": "Banco Central de Honduras",
+        "sourceUrl": "https://www.bch.hn/",
+        "asOf": "2026-12-31"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "America/Tegucigalpa (CST, UTC-6 year-round)",
+    "detail": "IANA tzdb lists one zone for Honduras: America/Tegucigalpa, which observes Central Standard Time (UTC-6) year-round with no daylight saving time. Read on 31 December 2026.",
+    "asOf": "2026-12-31",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-31"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Instituto Nacional de Migración de Honduras",
+    "url": "https://inm.gob.hn/",
+    "note": "Official Honduran National Institute of Migration portal, which hosts the mandatory online Prechequeo immigration pre-check form and entry guidance. We do not restate who needs a visa, which depends on your passport.",
+    "asOf": "2026-12-31"
+  },
+  "bestTime": {
+    "summary": "Seven months meet our month-list rule (average high 20–30 °C and under 100 mm) at Tegucigalpa: January, February, March, July, August, November, and December. The lowest precipitation is 4.7 mm in February, and the highest is 177.2 mm in September. Average highs range from 25.4 °C to 30.2 °C.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 25.7 °C, low 14.3 °C, 5.3 mm. Meets our month-list rule."
+      },
+      {
+        "month": "February",
+        "note": "Average high 27.4 °C, low 14.5 °C, 4.7 mm. The driest month on the table. Meets our month-list rule."
+      },
+      {
+        "month": "March",
+        "note": "Average high 29.5 °C, low 15.5 °C, 9.9 mm. Meets our month-list rule."
+      },
+      {
+        "month": "April",
+        "note": "Average high 30.2 °C, low 17.1 °C, 42.9 mm. Ties for the warmest month by average high. Misses our month-list rule because the average high is over 30 °C."
+      },
+      {
+        "month": "May",
+        "note": "Average high 30.2 °C, low 18.2 °C, 143.5 mm. Ties for the warmest month by average high. Misses our month-list rule because the average high is over 30 °C and precipitation is 100 mm or more."
+      },
+      {
+        "month": "June",
+        "note": "Average high 28.6 °C, low 18.2 °C, 158.7 mm. Misses our month-list rule because precipitation is 100 mm or more."
+      },
+      {
+        "month": "July",
+        "note": "Average high 27.8 °C, low 18.0 °C, 82.3 mm. Meets our month-list rule during the mid-rainy-season dip."
+      },
+      {
+        "month": "August",
+        "note": "Average high 28.5 °C, low 18.0 °C, 88.5 mm. Meets our month-list rule."
+      },
+      {
+        "month": "September",
+        "note": "Average high 28.5 °C, low 17.9 °C, 177.2 mm. The wettest month on the table. Misses our month-list rule because precipitation is 100 mm or more."
+      },
+      {
+        "month": "October",
+        "note": "Average high 27.3 °C, low 17.6 °C, 108.9 mm. Misses our month-list rule because precipitation is 100 mm or more."
+      },
+      {
+        "month": "November",
+        "note": "Average high 26.0 °C, low 16.3 °C, 39.9 mm. Meets our month-list rule."
+      },
+      {
+        "month": "December",
+        "note": "Average high 25.4 °C, low 15.0 °C, 9.9 mm. The coolest month by average high. Meets our month-list rule."
+      }
+    ],
+    "asOf": "2026-12-31",
+    "sources": [
+      {
+        "sourceTitle": "WMO World Weather Information Service, Tegucigalpa, Honduras (1961–1990)",
+        "sourceUrl": "https://worldweather.wmo.int/en/city.html?cityId=283",
+        "asOf": "2026-12-31"
+      }
+    ]
+  }
+}

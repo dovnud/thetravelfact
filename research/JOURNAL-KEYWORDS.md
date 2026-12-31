@@ -1057,3 +1057,23 @@ Why: high-volume informational cluster with low KD that complements /bahamas/ (s
 ### Site unit, 30 December 2026
 
 Added sourced month-by-month bestTime sections to all 3 Greece sheets (**Greece, Athens, Santorini**), derived from each sheet's existing climate table. Greece and Athens use the HNMS 1955–2010 Elliniko table. Santorini's climate table is entirely blank, so its section states that no month can be rated.
+
+### Country picks, 31 December 2026
+
+Pulled 31 December 2026 from DataForSEO Labs `google/keyword_overview/live` (US, English). One call: n=49 ($0.01788).
+
+- Country demand checked (unbuilt sovereign): denmark weather 5,400 (KD 0) + best time to visit denmark 480 (KD 0) = 5,880; honduras weather 4,400 (KD 0) + best time to visit honduras 390 (KD 0) = 4,790; jordan weather 3,600 (KD 11) + best time to visit jordan 720 (KD 0) = 4,320; monaco weather 3,600 (KD 0) + best time to visit monaco 320 (KD 0) = 3,920; albania weather 2,400 (KD 0) + best time to visit albania 590 (KD 0) = 2,990; nicaragua weather 2,400 (KD 0) + best time to visit nicaragua 590 (KD 0) = 2,990; kenya weather 1,600 (KD 12) + best time to visit kenya 1,300 (KD 0) = 2,900; cambodia weather 1,900 (KD 0) + best time to visit cambodia 880 (KD 0) = 2,780.
+
+**Picks: Denmark and Honduras.** Top two unbuilt sovereign countries by combined travel-weather and best-time search demand. Both use official WMO WWIS normals (Copenhagen city ID 190 from DMI; Tegucigalpa city ID 283 from Honduras's national met service) because NOAA NCEI's 1991–2020 archive omits daily max/min for Denmark and lacks a Honduras folder; both period gaps are logged in GAPS.md.
+
+### Story pick, 31 December 2026
+
+35. **hurricane season in jamaica** — 2,900, KD 5, informational. URL: /journal/jamaica-hurricane-season/.
+
+Cluster (US English, 31 December 2026): hurricane season in jamaica 2,900 (KD 5), jamaica hurricane season 2,900 (KD 6), hurricane season jamaica 2,900 (KD 6), when is hurricane season in jamaica 2,400 (KD 1), jamaica rainy season 720 (KD 0), rainy season in jamaica 720 (KD 0), when is rainy season in jamaica 480 (KD 0). Sum of returned volumes: 13,020/mo (search variants may overlap).
+
+Why: high-volume, low-KD informational cluster that complements /jamaica/ (single Kingston station), /journal/caribbean-hurricane-season/, /journal/puerto-rico-hurricane-season/, and /journal/bahamas-hurricane-season/, comparing two official 1991–2020 NOAA NCEI stations (Kingston Norman Manley 78397 on the south coast vs Montego Bay Sangster 78388 on the north coast) alongside NOAA NHC Atlantic climatology and the Meteorological Service of Jamaica.
+
+### Site unit, 31 December 2026
+
+Added sourced month-by-month `bestTime` sections to all 4 United States city sheets (**New York, Miami, Los Angeles, San Francisco**), derived from each sheet's existing 1991–2020 NOAA NCEI WMO climate table.

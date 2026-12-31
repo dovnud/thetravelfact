@@ -182,5 +182,66 @@
     "url": "https://www.cbp.gov/travel/international-visitors",
     "note": "CBP's page for international visitors. It applies to travelers arriving from outside the United States. We do not restate a visa rule.",
     "asOf": "2026-11-15"
+  },
+  "bestTime": {
+    "summary": "Six months meet our month-list rule (average high 20–30 °C and under 100 mm) at Miami International Airport: January, February, March, April, November, and December. The lowest precipitation is 46.6 mm in January, and the highest is 266.9 mm in June. Average highs range from 24.6 °C to 32.6 °C.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 24.6 °C, low 16.1 °C, 46.6 mm. The coolest month by average high and the driest month on the table. Meets our month-list rule."
+      },
+      {
+        "month": "February",
+        "note": "Average high 25.7 °C, low 17.3 °C, 54.5 mm. Meets our month-list rule."
+      },
+      {
+        "month": "March",
+        "note": "Average high 27.0 °C, low 18.7 °C, 62.5 mm. Meets our month-list rule."
+      },
+      {
+        "month": "April",
+        "note": "Average high 28.7 °C, low 21.0 °C, 85.5 mm. Meets our month-list rule."
+      },
+      {
+        "month": "May",
+        "note": "Average high 30.4 °C, low 23.0 °C, 160.6 mm. Misses our month-list rule because the average high is over 30 °C and precipitation is 100 mm or more."
+      },
+      {
+        "month": "June",
+        "note": "Average high 31.8 °C, low 24.6 °C, 266.9 mm. The wettest month on the table. Misses our month-list rule because the average high is over 30 °C and precipitation is 100 mm or more."
+      },
+      {
+        "month": "July",
+        "note": "Average high 32.6 °C, low 25.3 °C, 187.0 mm. Ties for the warmest month by average high. Misses our month-list rule because the average high is over 30 °C and precipitation is 100 mm or more."
+      },
+      {
+        "month": "August",
+        "note": "Average high 32.6 °C, low 25.4 °C, 243.2 mm. Ties for the warmest month by average high. Misses our month-list rule because the average high is over 30 °C and precipitation is 100 mm or more."
+      },
+      {
+        "month": "September",
+        "note": "Average high 31.7 °C, low 24.9 °C, 259.6 mm. Misses our month-list rule because the average high is over 30 °C and precipitation is 100 mm or more."
+      },
+      {
+        "month": "October",
+        "note": "Average high 30.0 °C, low 23.4 °C, 194.3 mm. Misses our month-list rule because precipitation is 100 mm or more."
+      },
+      {
+        "month": "November",
+        "note": "Average high 27.4 °C, low 20.2 °C, 89.6 mm. Meets our month-list rule."
+      },
+      {
+        "month": "December",
+        "note": "Average high 25.6 °C, low 17.9 °C, 62.0 mm. Meets our month-list rule."
+      }
+    ],
+    "asOf": "2026-12-31",
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Miami International Airport (72202)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-4-WMO-Normals-9120/UnitedStates/CSV/MIAMI_INTL_AP_72202.csv",
+        "asOf": "2026-12-31"
+      }
+    ]
   }
 }

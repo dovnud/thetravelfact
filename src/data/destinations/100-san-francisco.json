@@ -176,5 +176,66 @@
     "url": "https://www.cbp.gov/travel/international-visitors",
     "note": "CBP's page for international visitors. It applies to travelers arriving from outside the United States. We do not restate a visa rule.",
     "asOf": "2026-11-15"
+  },
+  "bestTime": {
+    "summary": "Six months meet our month-list rule (average high 20–30 °C and under 100 mm) at San Francisco International Airport: May, June, July, August, September, and October. The lowest precipitation is 0.0 mm in July, and the highest is 105.1 mm in December. Average highs range from 14.5 °C to 23.8 °C.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 14.5 °C, low 7.0 °C, 98.9 mm. Ties for the coolest month by average high. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "February",
+        "note": "Average high 16.0 °C, low 7.9 °C, 100.5 mm. Misses our month-list rule because the average high is under 20 °C and precipitation is 100 mm or more."
+      },
+      {
+        "month": "March",
+        "note": "Average high 17.4 °C, low 8.6 °C, 69.4 mm. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "April",
+        "note": "Average high 18.7 °C, low 9.5 °C, 34.6 mm. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "May",
+        "note": "Average high 20.2 °C, low 10.9 °C, 12.1 mm. Meets our month-list rule."
+      },
+      {
+        "month": "June",
+        "note": "Average high 21.9 °C, low 12.0 °C, 3.6 mm. Meets our month-list rule."
+      },
+      {
+        "month": "July",
+        "note": "Average high 22.6 °C, low 13.0 °C, 0.0 mm. The driest month on the table. Meets our month-list rule."
+      },
+      {
+        "month": "August",
+        "note": "Average high 23.0 °C, low 13.5 °C, 1.0 mm. Meets our month-list rule."
+      },
+      {
+        "month": "September",
+        "note": "Average high 23.8 °C, low 13.3 °C, 1.9 mm. The warmest month by average high. Meets our month-list rule."
+      },
+      {
+        "month": "October",
+        "note": "Average high 22.4 °C, low 11.9 °C, 20.2 mm. Meets our month-list rule."
+      },
+      {
+        "month": "November",
+        "note": "Average high 18.0 °C, low 9.2 °C, 51.8 mm. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "December",
+        "note": "Average high 14.5 °C, low 7.0 °C, 105.1 mm. Ties for the coolest month by average high and the wettest month on the table. Misses our month-list rule because the average high is under 20 °C and precipitation is 100 mm or more."
+      }
+    ],
+    "asOf": "2026-12-31",
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, San Francisco International Airport (72494)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-4-WMO-Normals-9120/UnitedStates/CSV/SAN_FRANCISCO_INTL_AP_72494.csv",
+        "asOf": "2026-12-31"
+      }
+    ]
   }
 }

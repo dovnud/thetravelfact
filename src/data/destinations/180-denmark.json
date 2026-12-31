@@ -1,0 +1,274 @@
+{
+  "order": 180,
+  "id": "denmark",
+  "kind": "country",
+  "name": "Denmark",
+  "countrySlug": "denmark",
+  "countryName": "Denmark",
+  "path": "/denmark/",
+  "dek": "Copenhagen, via WMO WWIS (DMI). Official 1961–1990 normals: 525 mm of rainfall a year, 24 mm in February, 57 mm in July. Two months meet our month-list rule. Plugs types C, E, F, and K (230 V, 50 Hz), drives on the right, and the Danish krone.",
+  "paragraphs": [
+    "The reference station is Copenhagen, which the WMO World Weather Information Service lists as city ID 190 using official 1961–1990 normals submitted by the Danish Meteorological Institute (DMI). NOAA NCEI's 1991–2020 WMO Climate Normals archive for Denmark, checked on 31 December 2026, omits daily maximum and minimum temperatures from its Copenhagen-area files (Landbohøjskolen 06186 prints precipitation and rain days only; Roskilde 06170 and Sjælsmark 06188 print daily mean temperature only), so this table uses DMI's official normals on WMO WWIS instead.",
+    "The twelve monthly rainfall values for Copenhagen sum to 525 mm a year. July is the wettest month (57 mm), and February is the driest (24 mm). Average highs range from 2 °C in January and February to 20 °C in July and August, while average lows run from -2 °C in January and February to 13 °C in July and August. Two months meet our month-list rule (average high 20–30 °C and under 100 mm): July and August."
+  ],
+  "season": [
+    "July",
+    "August"
+  ],
+  "climate": {
+    "caption": "Reference station: Copenhagen, WMO WWIS city 190. Official 1961–1990 normals submitted by the Danish Meteorological Institute (DMI) to WMO WWIS. The table is this station's, not a national average.",
+    "stationName": "Copenhagen",
+    "stationId": null,
+    "period": "1961-1990",
+    "elevation": null,
+    "latitude": "55.68°N",
+    "longitude": "12.57°E",
+    "columnRain": "Rainfall (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "2",
+        "low": "-2",
+        "rain": "36",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "2",
+        "low": "-2",
+        "rain": "24",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "5",
+        "low": "-1",
+        "rain": "34",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "10",
+        "low": "2",
+        "rain": "35",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "15",
+        "low": "7",
+        "rain": "40",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "19",
+        "low": "11",
+        "rain": "45",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "20",
+        "low": "13",
+        "rain": "57",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "20",
+        "low": "13",
+        "rain": "55",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "17",
+        "low": "10",
+        "rain": "53",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "12",
+        "low": "7",
+        "rain": "47",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "7",
+        "low": "3",
+        "rain": "52",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "4",
+        "low": "-1",
+        "rain": "47",
+        "precip": null
+      }
+    ],
+    "note": "Values are published as whole numbers by DMI via WMO WWIS (city ID 190, 1961–1990 normals). NOAA NCEI's 1991–2020 Denmark files lack daily max/min temperatures and are logged in GAPS.md.",
+    "sourceTitle": "WMO World Weather Information Service, Copenhagen, Denmark (DMI, 1961–1990)",
+    "sourceUrl": "https://worldweather.wmo.int/en/city.html?cityId=190",
+    "asOf": "2026-12-31"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Types C, E, F, and K, 230 V, 50 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026 (the live IEC interactive guide was retired in 2026), lists Denmark at 230 V and 50 Hz with plug types C, E, F, and K. VisitDenmark's electricity FAQ notes that Denmark's standard socket is Type K at 230 V, 50 Hz, and that standard two-pin European Type C plugs also fit Danish sockets. Read on 31 December 2026.",
+    "asOf": "2026-12-31",
+    "sources": [
+      {
+        "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+        "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs",
+        "asOf": "2026-12-31"
+      },
+      {
+        "sourceTitle": "VisitDenmark, Electricity FAQ",
+        "sourceUrl": "https://www.visitdenmark.com/faq/electricity",
+        "asOf": "2026-12-31"
+      }
+    ]
+  },
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "VisitDenmark's driving regulations guide states: \"In Denmark traffic drives on the right-hand side of the road. Overtake to the left and stay in the right-hand lane of multi-lane roads, when not overtaking.\" Read on 31 December 2026.",
+    "asOf": "2026-12-31",
+    "sources": [
+      {
+        "sourceTitle": "VisitDenmark, Driving regulations FAQ",
+        "sourceUrl": "https://www.visitdenmark.com/faq/driving-regulations",
+        "asOf": "2026-12-31"
+      }
+    ]
+  },
+  "tipping": {
+    "label": "Tipping",
+    "value": "Service charges included; tipping optional",
+    "detail": "VisitDenmark's tipping FAQ states: \"Service charges are included in hotel, restaurant and taxi bills. If you feel you've received great service however, feel free to tip. How much you tip is entirely up to you, and there is no set etiquette for this in Denmark.\" Read on 31 December 2026.",
+    "asOf": "2026-12-31",
+    "sources": [
+      {
+        "sourceTitle": "VisitDenmark, Tipping FAQ",
+        "sourceUrl": "https://www.visitdenmark.com/faq/tipping",
+        "asOf": "2026-12-31"
+      }
+    ]
+  },
+  "water": {
+    "label": "Tap water",
+    "value": "Safe to drink (VisitDenmark)",
+    "detail": "VisitDenmark's tap water FAQ states that Danish tap water is safe to drink, comes almost entirely from groundwater rather than treated surface water, and is strictly regulated and regularly tested, though naturally hard due to higher calcium and magnesium content. CDC's traveler page for Denmark does not print a yes-or-no line on tap water. Read on 31 December 2026. This page does not turn that into medical advice.",
+    "asOf": "2026-12-31",
+    "sources": [
+      {
+        "sourceTitle": "VisitDenmark, Tap water FAQ",
+        "sourceUrl": "https://www.visitdenmark.com/faq/tap-water",
+        "asOf": "2026-12-31"
+      },
+      {
+        "sourceTitle": "CDC Travelers' Health, Denmark",
+        "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/denmark",
+        "asOf": "2026-12-31"
+      }
+    ]
+  },
+  "currency": {
+    "label": "Currency",
+    "value": "Danish krone (DKK)",
+    "detail": "Denmark uses the Danish krone (ISO 4217 code DKK), issued by Danmarks Nationalbank. Danmarks Nationalbank notes that 1,000-krone banknotes and older banknote series became worthless after 31 May 2026 and can generally no longer be exchanged. Read on 31 December 2026.",
+    "asOf": "2026-12-31",
+    "sources": [
+      {
+        "sourceTitle": "Danmarks Nationalbank",
+        "sourceUrl": "https://www.nationalbanken.dk/en",
+        "asOf": "2026-12-31"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "Europe/Copenhagen (CET UTC+1; CEST UTC+2 in summer)",
+    "detail": "IANA tzdb assigns mainland Denmark to Europe/Copenhagen, which observes Central European Time (UTC+1) in winter and Central European Summer Time (UTC+2) during daylight saving time. Read on 31 December 2026.",
+    "asOf": "2026-12-31",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2026-12-31"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Ministry of Foreign Affairs of Denmark",
+    "url": "https://um.dk/en/travel-and-residence/how-to-apply-for-a-visa",
+    "note": "Official Ministry of Foreign Affairs of Denmark page on short-stay Schengen visa rules and entry requirements. We do not restate who needs a visa, which depends on your passport.",
+    "asOf": "2026-12-31"
+  },
+  "bestTime": {
+    "summary": "Two months meet our month-list rule (average high 20–30 °C and under 100 mm) at Copenhagen: July and August. The lowest rainfall is 24 mm in February, and the highest is 57 mm in July. Average highs range from 2 °C to 20 °C. The table uses official 1961–1990 DMI normals on WMO WWIS.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 2 °C, low -2 °C, 36 mm. Ties for the coolest month by average high. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "February",
+        "note": "Average high 2 °C, low -2 °C, 24 mm. Ties for the coolest month by average high and is the driest month on the table. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "March",
+        "note": "Average high 5 °C, low -1 °C, 34 mm. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "April",
+        "note": "Average high 10 °C, low 2 °C, 35 mm. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "May",
+        "note": "Average high 15 °C, low 7 °C, 40 mm. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "June",
+        "note": "Average high 19 °C, low 11 °C, 45 mm. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "July",
+        "note": "Average high 20 °C, low 13 °C, 57 mm. Ties for the warmest month by average high and is the wettest month on the table. Meets our month-list rule."
+      },
+      {
+        "month": "August",
+        "note": "Average high 20 °C, low 13 °C, 55 mm. Ties for the warmest month by average high. Meets our month-list rule."
+      },
+      {
+        "month": "September",
+        "note": "Average high 17 °C, low 10 °C, 53 mm. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "October",
+        "note": "Average high 12 °C, low 7 °C, 47 mm. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "November",
+        "note": "Average high 7 °C, low 3 °C, 52 mm. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "December",
+        "note": "Average high 4 °C, low -1 °C, 47 mm. Misses our month-list rule because the average high is under 20 °C."
+      }
+    ],
+    "asOf": "2026-12-31",
+    "sources": [
+      {
+        "sourceTitle": "WMO World Weather Information Service, Copenhagen, Denmark (DMI, 1961–1990)",
+        "sourceUrl": "https://worldweather.wmo.int/en/city.html?cityId=190",
+        "asOf": "2026-12-31"
+      }
+    ]
+  }
+}

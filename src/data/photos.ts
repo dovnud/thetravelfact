@@ -1553,4 +1553,28 @@ export const photos: Record<string, PhotoCredit> = {
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
     page: "https://commons.wikimedia.org/wiki/File:Nassau_Bahamas,_view_from_cruise_ship,_May_1992_01.jpg"
   },
+  "denmark": {
+    src: "/photos/denmark.jpg",
+    alt: "Colorful canal-side townhouses and boats along Nyhavn in Copenhagen, Denmark",
+    artist: "Dietmar Rabich",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    page: "https://commons.wikimedia.org/wiki/File%3AKopenhagen_%28DK%29%2C_Nyhavn_--_2017_--_1711.jpg",
+  },
+  "honduras": {
+    src: "/photos/honduras.jpg",
+    alt: "View over Tegucigalpa and surrounding hills in Honduras",
+    artist: "Descubriasintiniaparaserfelix",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    page: "https://commons.wikimedia.org/wiki/File%3ATegucigalpa_view_in_october_2021.jpg",
+  },
+  "jamaica-hurricane-season": {
+    src: "/photos/jamaica-hurricane-season.jpg",
+    alt: "Beach and Caribbean coastline at Dunn's River Falls near Ocho Rios, Jamaica",
+    artist: "Dr. Thomas Liptak",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    page: "https://commons.wikimedia.org/wiki/File%3AJamaica_Ocho_Rios_Dunn%27s_River_Falls_%28beach%29.jpg",
+  },
 };

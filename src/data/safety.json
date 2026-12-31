@@ -3186,5 +3186,57 @@
       "sourceTitle": "GOV.UK FCDO travel advice, Ecuador: Getting help",
       "sourceUrl": "https://www.gov.uk/foreign-travel-advice/ecuador/getting-help"
     }
+  },
+  "denmark": {
+    "advisory": {
+      "label": "Travel advisory",
+      "value": "Level 2: Exercise Increased Caution",
+      "detail": "The U.S. Department of State's travel advisory for Denmark is Level 2, \"Exercise Increased Caution\" (dated 23 November 2026 in the State Department feed). Its summary cites terrorism and notes that terrorist groups continue plotting possible attacks in the Kingdom of Denmark, including at tourist locations, transportation hubs, markets, and shopping malls. Levels run from 1 (exercise normal precautions) to 4 (do not travel). Taken from the State Department's travel advisory feed on 31 December 2026.",
+      "asOf": "2026-12-31",
+      "sourceTitle": "U.S. Department of State, Denmark Travel Advisory",
+      "sourceUrl": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.dnk.html"
+    },
+    "health": {
+      "label": "Health and vaccines",
+      "value": "Routine shots, Hepatitis B (consider Hepatitis A; Tick-borne Encephalitis for extensive tick exposure)",
+      "detail": "CDC recommends being up to date on routine vaccines and COVID-19, recommends hepatitis B vaccine for unvaccinated travelers under 60, says to consider hepatitis A vaccine for most travelers (especially smaller cities or higher-risk activities), and recommends tick-borne encephalitis vaccine for travelers with extensive outdoor tick exposure in TBE-endemic areas. Yellow fever vaccine is not recommended or required. Dogs infected with rabies are not commonly found in Denmark. Short summary of CDC's traveler page, read on 31 December 2026, not medical advice; CDC advises seeing a doctor at least a month before travel.",
+      "asOf": "2026-12-31",
+      "sourceTitle": "CDC Travelers' Health, Denmark",
+      "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/denmark"
+    },
+    "emergency": {
+      "label": "Emergency numbers",
+      "value": "112",
+      "detail": "The UK Foreign, Commonwealth & Development Office's travel advice for Denmark, under Emergency medical number, states: \"Dial 112 and ask for an ambulance.\" 112 is the EU-wide emergency number for police, fire, and ambulance. Read on 31 December 2026.",
+      "asOf": "2026-12-31",
+      "sourceTitle": "GOV.UK FCDO travel advice, Denmark: Health",
+      "sourceUrl": "https://www.gov.uk/foreign-travel-advice/denmark/health"
+    }
+  },
+  "honduras": {
+    "advisory": {
+      "label": "Travel advisory",
+      "value": "Level 3: Reconsider Travel",
+      "detail": "The U.S. Department of State's travel advisory for Honduras is Level 3, \"Reconsider Travel\" (dated 25 August 2026 in the State Department feed). Its summary cites crime and terrorism, notes that some areas have increased risk, and states that U.S. government employees working in Honduras are not allowed to travel to Gracias a Dios department due to safety risks. Levels run from 1 (exercise normal precautions) to 4 (do not travel). Taken from the State Department's travel advisory feed on 31 December 2026.",
+      "asOf": "2026-12-31",
+      "sourceTitle": "U.S. Department of State, Honduras Travel Advisory",
+      "sourceUrl": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.hnd.html"
+    },
+    "health": {
+      "label": "Health and vaccines",
+      "value": "Routine shots, Hepatitis A, Hepatitis B, Malaria pills (some areas), consider Typhoid",
+      "detail": "CDC recommends hepatitis A vaccine for unvaccinated travelers 1 year or older going to Honduras, hepatitis B vaccine for unvaccinated travelers under 60, and prescription malaria medicine for travelers going to certain areas of Honduras. CDC says to consider typhoid vaccine for rural travel, poor sanitation, or longer stays. Dogs infected with rabies are sometimes found in Honduras, and rabies is also present in bats. Yellow fever vaccine is not recommended for direct travel from the United States. Short summary of CDC's traveler page, read on 31 December 2026, not medical advice; CDC advises seeing a doctor at least a month before travel.",
+      "asOf": "2026-12-31",
+      "sourceTitle": "CDC Travelers' Health, Honduras",
+      "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/honduras"
+    },
+    "emergency": {
+      "label": "Emergency numbers",
+      "value": "911",
+      "detail": "The UK Foreign, Commonwealth & Development Office's travel advice for Honduras, under Emergency medical number, states: \"Call 911 and ask for an ambulance.\" 911 is Honduras's national emergency number. Read on 31 December 2026.",
+      "asOf": "2026-12-31",
+      "sourceTitle": "GOV.UK FCDO travel advice, Honduras: Health",
+      "sourceUrl": "https://www.gov.uk/foreign-travel-advice/honduras/health"
+    }
   }
 }

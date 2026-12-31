@@ -176,5 +176,66 @@
     "url": "https://www.cbp.gov/travel/international-visitors",
     "note": "CBP's page for international visitors. It applies to travelers arriving from outside the United States. We do not restate a visa rule.",
     "asOf": "2026-11-15"
+  },
+  "bestTime": {
+    "summary": "Eight months meet our month-list rule (average high 20–30 °C and under 100 mm) at Los Angeles International Airport: April, May, June, July, August, September, October, and November. The lowest precipitation is 0.1 mm in August, and the highest is 76.0 mm in February. Average highs range from 18.7 °C to 24.8 °C.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 19.1 °C, low 9.7 °C, 72.6 mm. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "February",
+        "note": "Average high 18.7 °C, low 10.1 °C, 76.0 mm. The coolest month by average high and the wettest month on the table. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "March",
+        "note": "Average high 18.9 °C, low 11.2 °C, 44.0 mm. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "April",
+        "note": "Average high 20.1 °C, low 12.3 °C, 15.3 mm. Meets our month-list rule."
+      },
+      {
+        "month": "May",
+        "note": "Average high 20.8 °C, low 14.2 °C, 7.2 mm. Meets our month-list rule."
+      },
+      {
+        "month": "June",
+        "note": "Average high 22.2 °C, low 16.0 °C, 1.9 mm. Meets our month-list rule."
+      },
+      {
+        "month": "July",
+        "note": "Average high 24.0 °C, low 17.8 °C, 1.1 mm. Meets our month-list rule."
+      },
+      {
+        "month": "August",
+        "note": "Average high 24.8 °C, low 18.2 °C, 0.1 mm. The warmest month by average high and the driest month on the table. Meets our month-list rule."
+      },
+      {
+        "month": "September",
+        "note": "Average high 24.7 °C, low 17.6 °C, 2.7 mm. Meets our month-list rule."
+      },
+      {
+        "month": "October",
+        "note": "Average high 23.6 °C, low 15.4 °C, 12.3 mm. Meets our month-list rule."
+      },
+      {
+        "month": "November",
+        "note": "Average high 21.6 °C, low 12.0 °C, 20.9 mm. Meets our month-list rule."
+      },
+      {
+        "month": "December",
+        "note": "Average high 19.0 °C, low 9.5 °C, 56.8 mm. Misses our month-list rule because the average high is under 20 °C."
+      }
+    ],
+    "asOf": "2026-12-31",
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Los Angeles International Airport (72295)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-4-WMO-Normals-9120/UnitedStates/CSV/LOS_ANGELES_INTL_AP_72295.csv",
+        "asOf": "2026-12-31"
+      }
+    ]
   }
 }
