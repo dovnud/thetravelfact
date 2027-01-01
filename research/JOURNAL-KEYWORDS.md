@@ -1077,3 +1077,23 @@ Why: high-volume, low-KD informational cluster that complements /jamaica/ (singl
 ### Site unit, 31 December 2026
 
 Added sourced month-by-month `bestTime` sections to all 4 United States city sheets (**New York, Miami, Los Angeles, San Francisco**), derived from each sheet's existing 1991–2020 NOAA NCEI WMO climate table.
+
+### Country picks, 1 January 2027
+
+Pulled 1 January 2027 from DataForSEO Labs `google/keyword_overview/live` (US, English). One call: n=54 ($0.01848).
+
+- Country demand checked (unbuilt sovereign): jordan weather 3,600 (KD 11) + best time to visit jordan 720 (KD 0) = 4,320; monaco weather 3,600 (KD 0) + best time to visit monaco 320 (KD 0) = 3,920; albania weather 2,400 (KD 0) + best time to visit albania 590 (KD 0) = 2,990; nicaragua weather 2,400 (KD 0) + best time to visit nicaragua 590 (KD 0) = 2,990; kenya weather 1,600 (KD 12) + best time to visit kenya 1,300 (KD 0) = 2,900; cambodia weather 1,900 (KD 0) + best time to visit cambodia 880 (KD 0) = 2,780; qatar weather 2,400 (KD 11) + best time to visit qatar 110 (KD 0) = 2,510; bolivia weather 1,900 (KD 0) + best time to visit bolivia 590 (KD 0) = 2,490.
+
+**Picks: Jordan and Monaco.** Top two unbuilt sovereign countries by combined travel-weather and best-time search demand. Jordan uses official 1961–1990 Jordan Meteorological Department normals for Amman via WMO WWIS (city ID 215); Monaco uses Météo-France's official Fiche Climatologique for Monaco (station 99138001, 1981–2010 temperatures and 1983–2010 precipitation). Both period gaps are logged in GAPS.md.
+
+### Story pick, 1 January 2027
+
+36. **hurricane season in dominican republic** — 1,900, KD 0, informational. URL: /journal/dominican-republic-hurricane-season/.
+
+Cluster (US English, 1 January 2027): hurricane season in dominican republic 1,900 (KD 0), dominican republic hurricane season 1,900 (KD 8), when is hurricane season in dominican republic 1,300 (KD 8), punta cana hurricane season 1,000 (KD 0), dominican republic rainy season 590 (KD 1), rainy season in dominican republic 590 (KD 1). Sum of returned volumes: 7,280/mo (search variants may overlap).
+
+Why: high-volume, low-KD informational cluster complementing /dominican-republic/, /dominican-republic/punta-cana/, and /dominican-republic/santo-domingo/ using five official 1991–2020 NOAA NCEI stations (Santo Domingo 78486, Punta Cana 78479, Puerto Plata / A. La Unión 78457, Santiago 78460, Barahona 78482) alongside NOAA NHC climatology and INDOMET. Next hurricane-season candidates by demand: aruba hurricane season 1,300 (KD 0) + hurricane season in aruba 1,300 (KD 0) + does aruba get hurricanes 880 (KD 0); bermuda hurricane season 1,300 (KD 2) + hurricane season in bermuda 1,300 (KD 4).
+
+### Site unit, 1 January 2027
+
+Added sourced month-by-month `bestTime` sections to all 3 Dominican Republic sheets (**Dominican Republic, Punta Cana, Santo Domingo**), derived from each sheet's existing 1991–2020 NOAA NCEI WMO climate table (noting that Punta Cana omits daily temperatures due to the NCEI station-numbering conflict).

@@ -1577,4 +1577,28 @@ export const photos: Record<string, PhotoCredit> = {
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
     page: "https://commons.wikimedia.org/wiki/File%3AJamaica_Ocho_Rios_Dunn%27s_River_Falls_%28beach%29.jpg",
   },
+  "jordan": {
+    src: "/photos/jordan.jpg",
+    alt: "The Roman Theater in central Amman, Jordan",
+    artist: "Bernard Gagnon",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    page: "https://commons.wikimedia.org/wiki/File:Roman_theater_of_Amman_01.jpg",
+  },
+  "monaco": {
+    src: "/photos/monaco.jpg",
+    alt: "Panoramic view over the Principality of Monaco and Port Hercule from La Turbie",
+    artist: "Tobi 87",
+    license: "CC BY-SA 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
+    page: "https://commons.wikimedia.org/wiki/File:Panorama_von_Monaco-La_Turbie.jpg",
+  },
+  "dominican-republic-hurricane-season": {
+    src: "/photos/dominican-republic-hurricane-season.jpg",
+    alt: "Palm-lined shoreline at Playa Bibijagua in Punta Cana, Dominican Republic",
+    artist: "carlos adan",
+    license: "CC BY-SA 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
+    page: "https://commons.wikimedia.org/wiki/File:Playa_Bibijagua,_Punta_Cana_23000,_Dominican_Republic_-_panoramio_(3).jpg",
+  },
 };

@@ -194,5 +194,66 @@
     "url": "https://migracion.gob.do/servicio/solicitud-de-e-ticket-entrada-y-salida-de-pasajeros/",
     "note": "The migration directorate's page for the electronic entry and exit form. We do not restate a visa rule.",
     "asOf": "2026-11-15"
+  },
+  "bestTime": {
+    "summary": "Two months meet our month-list rule (average high 20–30 °C and under 100 mm) at Santo Domingo (WMO 78486): January and February. Average highs sit at 30.0 °C in January and February and climb above 30 °C from March through December (peaking at 32.4 °C in September). Precipitation is lowest in March (54.1 mm) and highest in August (195.0 mm) and September (191.7 mm).",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 30.0 °C, low 21.2 °C, 68.1 mm. Ties with February for the coolest month and meets our month-list rule (high at 30.0 °C and precipitation under 100 mm)."
+      },
+      {
+        "month": "February",
+        "note": "Average high 30.0 °C, low 21.2 °C, 59.1 mm. Second-driest month on the table; meets our month-list rule."
+      },
+      {
+        "month": "March",
+        "note": "Average high 30.5 °C, low 21.7 °C, 54.1 mm. Driest month on the table, but misses our month-list rule because the average high is over 30 °C."
+      },
+      {
+        "month": "April",
+        "note": "Average high 30.9 °C, low 22.5 °C, 86.3 mm. Under 100 mm of precipitation, but misses our month-list rule because the average high is over 30 °C."
+      },
+      {
+        "month": "May",
+        "note": "Average high 31.3 °C, low 23.5 °C, 151.3 mm. Rain rises sharply in late spring. Misses our month-list rule on both temperature (over 30 °C) and precipitation (100 mm or more)."
+      },
+      {
+        "month": "June",
+        "note": "Average high 31.9 °C, low 24.2 °C, 119.0 mm. Atlantic hurricane season opens June 1. Misses our month-list rule on both temperature and precipitation."
+      },
+      {
+        "month": "July",
+        "note": "Average high 32.2 °C, low 24.2 °C, 156.7 mm. Hot and wet midsummer. Misses our month-list rule on both temperature and precipitation."
+      },
+      {
+        "month": "August",
+        "note": "Average high 32.3 °C, low 24.3 °C, 195.0 mm. Wettest month on the Santo Domingo table. Misses our month-list rule on both temperature and precipitation."
+      },
+      {
+        "month": "September",
+        "note": "Average high 32.4 °C, low 24.1 °C, 191.7 mm. Hottest month and second-wettest, coinciding with the September 10 Atlantic hurricane peak. Misses our month-list rule on both counts."
+      },
+      {
+        "month": "October",
+        "note": "Average high 32.0 °C, low 23.8 °C, 176.9 mm. Heavy autumn rain continues. Misses our month-list rule on both temperature and precipitation."
+      },
+      {
+        "month": "November",
+        "note": "Average high 31.3 °C, low 22.9 °C, 147.5 mm. Atlantic hurricane season ends November 30, but rain remains above 100 mm. Misses our month-list rule on both counts."
+      },
+      {
+        "month": "December",
+        "note": "Average high 30.6 °C, low 21.9 °C, 76.5 mm. Precipitation drops below 100 mm again, but misses our month-list rule because the average high is over 30 °C."
+      }
+    ],
+    "asOf": "2027-01-01",
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Santo Domingo (78486)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-4-WMO-Normals-9120/DominicanRepublic/CSV/SantoDomingo_78486.csv",
+        "asOf": "2027-01-01"
+      }
+    ]
   }
 }

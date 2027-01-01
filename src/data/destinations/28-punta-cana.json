@@ -194,5 +194,66 @@
     "url": "https://migracion.gob.do/servicio/solicitud-de-e-ticket-entrada-y-salida-de-pasajeros/",
     "note": "The migration directorate's page for the electronic entry and exit form. We do not restate a visa rule.",
     "asOf": "2026-11-15"
+  },
+  "bestTime": {
+    "summary": "No month can be rated under our month-list rule (average high 20–30 °C and under 100 mm) at Punta Cana (WMO 78479) because daily maximum and minimum temperatures are omitted from the sheet due to a station-numbering conflict in the NCEI file. By 1991–2020 precipitation alone, the driest months are March (50.4 mm), February (62.8 mm), and April (64.9 mm), while the wettest are September (135.3 mm), November (131.1 mm), May (129.3 mm), and October (123.6 mm).",
+    "months": [
+      {
+        "month": "January",
+        "note": "84.7 mm of precipitation; average high and low are omitted. Cannot be rated under our month-list rule without a verified temperature normal."
+      },
+      {
+        "month": "February",
+        "note": "62.8 mm of precipitation (second-driest month); temperatures omitted. Cannot be rated under our month-list rule without a verified temperature normal."
+      },
+      {
+        "month": "March",
+        "note": "50.4 mm of precipitation (driest month on the table); temperatures omitted. Cannot be rated under our month-list rule without a verified temperature normal."
+      },
+      {
+        "month": "April",
+        "note": "64.9 mm of precipitation (third-driest month); temperatures omitted. Cannot be rated under our month-list rule without a verified temperature normal."
+      },
+      {
+        "month": "May",
+        "note": "129.3 mm of precipitation (spring rain peak, 100 mm or more); temperatures omitted. Cannot be rated under our month-list rule."
+      },
+      {
+        "month": "June",
+        "note": "93.7 mm of precipitation as Atlantic hurricane season opens June 1; temperatures omitted. Cannot be rated under our month-list rule."
+      },
+      {
+        "month": "July",
+        "note": "84.7 mm of precipitation (relatively drier midsummer dip compared with May and autumn); temperatures omitted. Cannot be rated under our month-list rule."
+      },
+      {
+        "month": "August",
+        "note": "106.7 mm of precipitation (above 100 mm); temperatures omitted. Cannot be rated under our month-list rule."
+      },
+      {
+        "month": "September",
+        "note": "135.3 mm of precipitation (wettest month on the Punta Cana table, coinciding with the Atlantic hurricane peak); temperatures omitted. Cannot be rated under our month-list rule."
+      },
+      {
+        "month": "October",
+        "note": "123.6 mm of precipitation (above 100 mm); temperatures omitted. Cannot be rated under our month-list rule."
+      },
+      {
+        "month": "November",
+        "note": "131.1 mm of precipitation (second-wettest month as Atlantic hurricane season closes November 30); temperatures omitted. Cannot be rated under our month-list rule."
+      },
+      {
+        "month": "December",
+        "note": "91.3 mm of precipitation (drops back under 100 mm); temperatures omitted. Cannot be rated under our month-list rule."
+      }
+    ],
+    "asOf": "2027-01-01",
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Punta Cana (78479)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-4-WMO-Normals-9120/DominicanRepublic/CSV/PuntaCana_78479.csv",
+        "asOf": "2027-01-01"
+      }
+    ]
   }
 }

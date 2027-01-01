@@ -1,0 +1,242 @@
+{
+  "order": 182,
+  "id": "jordan",
+  "kind": "country",
+  "name": "Jordan",
+  "countrySlug": "jordan",
+  "countryName": "Jordan",
+  "path": "/jordan/",
+  "dek": "Climate normals for Amman, plus plugs, driving, currency, time zone, and entry links for Jordan.",
+  "paragraphs": [
+    "This sheet uses Amman (WMO WWIS city 215) as its reference climate station. Amman sits on the highland plateau at roughly 770 meters, so winters are cool and rainy (January highs average 12.3 °C) while summers are hot and virtually rainless (June through August average 0.0 mm). Coastal Aqaba on the Red Sea and the Jordan Valley / Dead Sea basin are substantially warmer year-round.",
+    "Jordan uses the Jordanian dinar (JOD), drives on the right, and observes UTC+3 year-round after abolishing daylight saving time in October 2022. Official entry and e-visa applications are handled by the Ministry of Interior of Jordan."
+  ],
+  "season": [
+    "April",
+    "May",
+    "October",
+    "November"
+  ],
+  "climate": {
+    "caption": "Reference station: Amman, WMO WWIS city 215. Official 1961–1990 normals submitted by the Jordan Meteorological Department via WMO WWIS. The table is this station's, not a national average.",
+    "stationName": "Amman",
+    "stationId": "WMO WWIS 215",
+    "period": "1961-1990",
+    "elevation": null,
+    "latitude": null,
+    "longitude": null,
+    "columnRain": "Rainfall (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "12.3",
+        "low": "3.6",
+        "rain": "63.4",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "13.7",
+        "low": "4.2",
+        "rain": "61.7",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "17.2",
+        "low": "6.1",
+        "rain": "43.1",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "22.6",
+        "low": "9.5",
+        "rain": "13.7",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "27.8",
+        "low": "13.5",
+        "rain": "3.3",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "30.8",
+        "low": "16.6",
+        "rain": "0.0",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "32.0",
+        "low": "18.5",
+        "rain": "0.0",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "32.4",
+        "low": "18.6",
+        "rain": "0.0",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "30.7",
+        "low": "16.6",
+        "rain": "0.3",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "27.1",
+        "low": "13.8",
+        "rain": "6.6",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "20.4",
+        "low": "9.3",
+        "rain": "28.0",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "14.4",
+        "low": "5.2",
+        "rain": "49.2",
+        "precip": null
+      }
+    ],
+    "note": "NOAA NCEI's 1991–2020 WMO Climate Normals archive has no Jordan folder in Region 2 or Region 6 (checked 1 January 2027); this table uses official 1961–1990 normals from the Jordan Meteorological Department distributed via WMO World Weather Information Service (city ID 215). The period gap is logged in GAPS.md.",
+    "sourceTitle": "WMO World Weather Information Service, Amman (Jordan Meteorological Department)",
+    "sourceUrl": "https://worldweather.wmo.int/en/city.html?cityId=215",
+    "asOf": "2027-01-01"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Types C, D, F, G, and J, 230 V, 50 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026 (the live IEC interactive guide was retired in 2026), lists Jordan at 230 V and 50 Hz with plug types C, D, F, G, and J. Read on 1 January 2027.",
+    "asOf": "2027-01-01",
+    "sources": [
+      {
+        "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+        "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs",
+        "asOf": "2027-01-01"
+      }
+    ]
+  },
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "Traffic in Jordan drives on the right-hand side of the road. The UK Foreign, Commonwealth & Development Office's Jordan safety and security guide notes that visitors driving in Jordan need both the 1949 International Driving Permit (IDP) and their home driving licence. Read on 1 January 2027.",
+    "asOf": "2027-01-01",
+    "sources": [
+      {
+        "sourceTitle": "GOV.UK FCDO travel advice, Jordan: Safety and security",
+        "sourceUrl": "https://www.gov.uk/foreign-travel-advice/jordan/safety-and-security",
+        "asOf": "2027-01-01"
+      }
+    ]
+  },
+  "tipping": null,
+  "water": null,
+  "currency": {
+    "label": "Currency",
+    "value": "Jordanian dinar (JOD)",
+    "detail": "Jordan uses the Jordanian dinar (ISO 4217 code JOD), issued by the Central Bank of Jordan. Read on 1 January 2027.",
+    "asOf": "2027-01-01",
+    "sources": [
+      {
+        "sourceTitle": "Central Bank of Jordan",
+        "sourceUrl": "https://www.cbj.gov.jo/",
+        "asOf": "2027-01-01"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "Asia/Amman (UTC+3 year-round)",
+    "detail": "IANA tzdb assigns Jordan to Asia/Amman, which observes UTC+3 year-round without daylight saving time (Jordan abolished seasonal clock changes in October 2022). Read on 1 January 2027.",
+    "asOf": "2027-01-01",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2027-01-01"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Ministry of Interior of Jordan",
+    "url": "https://moi.gov.jo/En/Pages/E_Applications_for_Visa_and_Residence_Permits",
+    "note": "Official Ministry of Interior of Jordan portal for electronic visa applications and entry permits. We do not restate who needs a visa, which depends on your passport.",
+    "asOf": "2027-01-01"
+  },
+  "bestTime": {
+    "summary": "Four months meet our month-list rule (average high 20–30 °C and under 100 mm) at Amman: April, May, October, and November. Rainfall drops to 0.0 mm in June, July, and August, and peaks at 63.4 mm in January. Average highs range from 12.3 °C to 32.4 °C. The table uses official 1961–1990 Jordan Meteorological Department normals on WMO WWIS.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 12.3 °C, low 3.6 °C, 63.4 mm. Coolest and wettest month on the Amman table. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "February",
+        "note": "Average high 13.7 °C, low 4.2 °C, 61.7 mm. Second-wettest month. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "March",
+        "note": "Average high 17.2 °C, low 6.1 °C, 43.1 mm. Spring warms up, but misses our month-list rule because the average high is still under 20 °C."
+      },
+      {
+        "month": "April",
+        "note": "Average high 22.6 °C, low 9.5 °C, 13.7 mm. Meets our month-list rule: mild days and light rain."
+      },
+      {
+        "month": "May",
+        "note": "Average high 27.8 °C, low 13.5 °C, 3.3 mm. Meets our month-list rule: warm and nearly dry."
+      },
+      {
+        "month": "June",
+        "note": "Average high 30.8 °C, low 16.6 °C, 0.0 mm. Ties for driest month, but misses our month-list rule because the average high is over 30 °C."
+      },
+      {
+        "month": "July",
+        "note": "Average high 32.0 °C, low 18.5 °C, 0.0 mm. Ties for driest month, but misses our month-list rule because the average high is over 30 °C."
+      },
+      {
+        "month": "August",
+        "note": "Average high 32.4 °C, low 18.6 °C, 0.0 mm. Hottest month on the table and ties for driest. Misses our month-list rule because the average high is over 30 °C."
+      },
+      {
+        "month": "September",
+        "note": "Average high 30.7 °C, low 16.6 °C, 0.3 mm. Nearly rainless, but misses our month-list rule because the average high is over 30 °C."
+      },
+      {
+        "month": "October",
+        "note": "Average high 27.1 °C, low 13.8 °C, 6.6 mm. Meets our month-list rule: warm, dry autumn conditions."
+      },
+      {
+        "month": "November",
+        "note": "Average high 20.4 °C, low 9.3 °C, 28.0 mm. Meets our month-list rule at the lower end of the 20–30 °C window as winter rains begin."
+      },
+      {
+        "month": "December",
+        "note": "Average high 14.4 °C, low 5.2 °C, 49.2 mm. Misses our month-list rule because the average high is under 20 °C."
+      }
+    ],
+    "asOf": "2027-01-01",
+    "sources": [
+      {
+        "sourceTitle": "WMO World Weather Information Service, Amman (Jordan Meteorological Department)",
+        "sourceUrl": "https://worldweather.wmo.int/en/city.html?cityId=215",
+        "asOf": "2027-01-01"
+      }
+    ]
+  }
+}

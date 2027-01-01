@@ -3238,5 +3238,57 @@
       "sourceTitle": "GOV.UK FCDO travel advice, Honduras: Health",
       "sourceUrl": "https://www.gov.uk/foreign-travel-advice/honduras/health"
     }
+  },
+  "jordan": {
+    "advisory": {
+      "label": "Travel advisory",
+      "value": "Level 3: Reconsider Travel",
+      "detail": "The U.S. Department of State's travel advisory for Jordan is Level 3, \"Reconsider Travel\" (dated 23 October 2026 in the State Department feed). Its summary cites terrorism and armed conflict, notes that some areas have increased risk, and states that U.S. government employees require special authorization to travel to Jordan. Levels run from 1 (exercise normal precautions) to 4 (do not travel). Taken from the State Department's travel advisory feed on 1 January 2027.",
+      "asOf": "2027-01-01",
+      "sourceTitle": "U.S. Department of State, Jordan Travel Advisory",
+      "sourceUrl": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.jor.html"
+    },
+    "health": {
+      "label": "Health and vaccines",
+      "value": "Routine shots, Hepatitis A, Hepatitis B, Typhoid (rabies risk in dogs)",
+      "detail": "CDC recommends being up to date on routine vaccines and COVID-19, recommends hepatitis A vaccine for unvaccinated travelers 1 year or older, hepatitis B vaccine for unvaccinated travelers under 60, and typhoid vaccine for most travelers. Dogs infected with rabies are commonly found in Jordan. Yellow fever vaccine is not recommended by CDC and is required by Jordan only for travelers arriving from countries with yellow fever transmission risk. Short summary of CDC's traveler page, read on 1 January 2027, not medical advice; CDC advises seeing a doctor at least a month before travel.",
+      "asOf": "2027-01-01",
+      "sourceTitle": "CDC Travelers' Health, Jordan",
+      "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/jordan"
+    },
+    "emergency": {
+      "label": "Emergency numbers",
+      "value": "911 (police/general emergency; 193 ambulance, 199 fire/EMS)",
+      "detail": "The UK Foreign, Commonwealth & Development Office's travel advice for Jordan, under Emergency medical number, states: \"Call 911 and ask for an ambulance.\" Jordan's official government portal (Jordan Gate) lists 911 for Police, 193 for Ambulance, and 199 for Fire Department and Emergency Medical Services. Read on 1 January 2027.",
+      "asOf": "2027-01-01",
+      "sourceTitle": "GOV.UK FCDO travel advice, Jordan: Health",
+      "sourceUrl": "https://www.gov.uk/foreign-travel-advice/jordan/health"
+    }
+  },
+  "monaco": {
+    "advisory": {
+      "label": "Travel advisory",
+      "value": "No standalone U.S. State Dept. advisory; UK FCDO current",
+      "detail": "Monaco does not have a standalone entry in the U.S. Department of State's travel advisory RSS feed (checked 1 January 2027). The UK Foreign, Commonwealth & Development Office's Monaco travel advice is current as of 1 January 2027 (last updated 1 December 2026) and highlights general terrorism precautions at large public gatherings. Taken on 1 January 2027.",
+      "asOf": "2027-01-01",
+      "sourceTitle": "GOV.UK FCDO travel advice, Monaco",
+      "sourceUrl": "https://www.gov.uk/foreign-travel-advice/monaco"
+    },
+    "health": {
+      "label": "Health and vaccines",
+      "value": "Routine shots, Hepatitis B (consider Hepatitis A)",
+      "detail": "CDC recommends being up to date on routine vaccines and COVID-19, recommends hepatitis B vaccine for unvaccinated travelers of all ages traveling to Monaco, and says to consider hepatitis A vaccine for most travelers (especially smaller towns or street food). Dogs infected with rabies are not commonly found in Monaco, and yellow fever vaccine is neither recommended nor required. Short summary of CDC's traveler page, read on 1 January 2027, not medical advice; CDC advises seeing a doctor at least a month before travel.",
+      "asOf": "2027-01-01",
+      "sourceTitle": "CDC Travelers' Health, Monaco",
+      "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/monaco"
+    },
+    "emergency": {
+      "label": "Emergency numbers",
+      "value": "112 (mobile) or 18 (landline ambulance/fire)",
+      "detail": "The UK Foreign, Commonwealth & Development Office's travel advice for Monaco, under Emergency medical number, states: \"Call 112 from a mobile or 18 from a landline and ask for an ambulance.\" Princess Grace Hospital Emergency is also listed by Monaco's government public service portal at (+377) 97 98 97 69. Read on 1 January 2027.",
+      "asOf": "2027-01-01",
+      "sourceTitle": "GOV.UK FCDO travel advice, Monaco: Health",
+      "sourceUrl": "https://www.gov.uk/foreign-travel-advice/monaco/health"
+    }
   }
 }

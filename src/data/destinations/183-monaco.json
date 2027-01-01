@@ -1,0 +1,260 @@
+{
+  "order": 183,
+  "id": "monaco",
+  "kind": "country",
+  "name": "Monaco",
+  "countrySlug": "monaco",
+  "countryName": "Monaco",
+  "path": "/monaco/",
+  "dek": "Climate normals for Monaco, plus plugs, driving, tap water, currency, time zone, and entry links.",
+  "paragraphs": [
+    "This sheet uses Météo-France's official Monaco station (Indicatif 99138001, elevation 131 m, 43°43'24\"N 07°24'18\"E). Monaco has a mild Mediterranean coastal climate: average winter highs stay at 13.0 °C in January and February, summers peak at 26.9 °C in August with just 13.7 mm of rain in July, and autumn is the wettest season, peaking at 128.7 mm in October.",
+    "Monaco uses the euro (EUR), drives on the right, and observes Central European Time (Europe/Monaco). Although not a member of the European Union, Monaco participates in the Schengen area's open border with France; official entry formalities are published by the Principality's diplomatic missions."
+  ],
+  "season": [
+    "May",
+    "June",
+    "July",
+    "August",
+    "September"
+  ],
+  "climate": {
+    "caption": "Station: Monaco, Météo-France 99138001 (131 m). Official Météo-France Fiche Climatologique normals (1981–2010 temperatures; 1983–2010 precipitation).",
+    "stationName": "Monaco",
+    "stationId": "Météo-France 99138001",
+    "period": "1981-2010",
+    "elevation": "131 m",
+    "latitude": "43°43'24\"N",
+    "longitude": "07°24'18\"E",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "13.0",
+        "low": "7.4",
+        "rain": "67.7",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "13.0",
+        "low": "7.4",
+        "rain": "48.4",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "14.9",
+        "low": "9.1",
+        "rain": "41.2",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "16.7",
+        "low": "10.9",
+        "rain": "71.3",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "20.4",
+        "low": "14.6",
+        "rain": "49.0",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "23.7",
+        "low": "18.0",
+        "rain": "32.6",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "26.6",
+        "low": "21.0",
+        "rain": "13.7",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "26.9",
+        "low": "21.4",
+        "rain": "26.5",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "24.0",
+        "low": "18.3",
+        "rain": "72.5",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "20.6",
+        "low": "15.2",
+        "rain": "128.7",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "16.5",
+        "low": "11.2",
+        "rain": "103.2",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "13.9",
+        "low": "8.5",
+        "rain": "88.8",
+        "precip": null
+      }
+    ],
+    "note": "NOAA NCEI's Region 6 1991–2020 archive has no Monaco folder and WMO WWIS lists no Monaco city (checked 1 January 2027). This table uses Météo-France's official Fiche Climatologique for Monaco (station 99138001), which reports 1981–2010 temperature normals and 1983–2010 precipitation normals. The period gap is logged in GAPS.md.",
+    "sourceTitle": "Météo-France Fiche Climatologique, Monaco (99138001)",
+    "sourceUrl": "https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_99138001.pdf",
+    "asOf": "2027-01-01"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Types C, E, and F, 230 V, 50 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026 (the live IEC interactive guide was retired in 2026), lists Monaco at 230 V and 50 Hz with plug types C, E, and F. Read on 1 January 2027.",
+    "asOf": "2027-01-01",
+    "sources": [
+      {
+        "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+        "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs",
+        "asOf": "2027-01-01"
+      }
+    ]
+  },
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "Traffic in Monaco drives on the right-hand side of the road, matching neighboring France. The UK Foreign, Commonwealth & Development Office's Monaco travel advice notes that visitors driving in Monaco need the 1968 International Driving Permit (IDP) alongside their home driving licence. Read on 1 January 2027.",
+    "asOf": "2027-01-01",
+    "sources": [
+      {
+        "sourceTitle": "GOV.UK FCDO travel advice, Monaco: Safety and security",
+        "sourceUrl": "https://www.gov.uk/foreign-travel-advice/monaco/safety-and-security",
+        "asOf": "2027-01-01"
+      }
+    ]
+  },
+  "tipping": null,
+  "water": {
+    "label": "Tap water",
+    "value": "Safe to drink (Société Monégasque des Eaux)",
+    "detail": "Société Monégasque des Eaux (SMEaux), Monaco's municipal water utility, states that the bacteriological quality of water distributed in the Principality always meets potability standards (\"La qualité bactériologique de l'eau est toujours conforme aux critères de potabilité\"). CDC's traveler page for Monaco does not print a yes-or-no line on tap water. Read on 1 January 2027. This page does not turn that into medical advice.",
+    "asOf": "2027-01-01",
+    "sources": [
+      {
+        "sourceTitle": "Société Monégasque des Eaux (SMEaux), Qualité de l'eau",
+        "sourceUrl": "https://www.smeaux.mc/environnement/qualite-de-leau/",
+        "asOf": "2027-01-01"
+      },
+      {
+        "sourceTitle": "CDC Travelers' Health, Monaco",
+        "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/monaco",
+        "asOf": "2027-01-01"
+      }
+    ]
+  },
+  "currency": {
+    "label": "Currency",
+    "value": "Euro (EUR)",
+    "detail": "Monaco uses the euro (ISO 4217 code EUR) under a monetary agreement with the European Union, and is authorized to issue its own euro coins. Read on 1 January 2027.",
+    "asOf": "2027-01-01",
+    "sources": [
+      {
+        "sourceTitle": "European Central Bank, The euro",
+        "sourceUrl": "https://www.ecb.europa.eu/euro/intro/html/index.en.html",
+        "asOf": "2027-01-01"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "Europe/Monaco (CET UTC+1; CEST UTC+2 in summer)",
+    "detail": "IANA tzdb assigns Monaco to Europe/Monaco, which observes Central European Time (UTC+1) in winter and Central European Summer Time (UTC+2) during daylight saving time. Read on 1 January 2027.",
+    "asOf": "2027-01-01",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2027-01-01"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Embassy of Monaco to the United Kingdom",
+    "url": "https://embassy-to-uk.gouv.mc/en/information-and-services/visiting-monaco",
+    "note": "Official Principality of Monaco diplomatic page on entry and short-stay formalities for visitors. We do not restate who needs a visa, which depends on your passport.",
+    "asOf": "2027-01-01"
+  },
+  "bestTime": {
+    "summary": "Five months meet our month-list rule (average high 20–30 °C and under 100 mm) at Monaco: May, June, July, August, and September. The lowest precipitation is 13.7 mm in July, and the highest is 128.7 mm in October. Average highs range from 13.0 °C to 26.9 °C. The table uses Météo-France's official Monaco station (99138001) normals.",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 13.0 °C, low 7.4 °C, 67.7 mm. Ties with February for the coolest month. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "February",
+        "note": "Average high 13.0 °C, low 7.4 °C, 48.4 mm. Ties with January for the coolest month. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "March",
+        "note": "Average high 14.9 °C, low 9.1 °C, 41.2 mm. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "April",
+        "note": "Average high 16.7 °C, low 10.9 °C, 71.3 mm. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "May",
+        "note": "Average high 20.4 °C, low 14.6 °C, 49.0 mm. Meets our month-list rule: first warm month of the year with moderate rain."
+      },
+      {
+        "month": "June",
+        "note": "Average high 23.7 °C, low 18.0 °C, 32.6 mm. Meets our month-list rule: warm and dry."
+      },
+      {
+        "month": "July",
+        "note": "Average high 26.6 °C, low 21.0 °C, 13.7 mm. Driest month on the table; meets our month-list rule."
+      },
+      {
+        "month": "August",
+        "note": "Average high 26.9 °C, low 21.4 °C, 26.5 mm. Warmest month on the table; meets our month-list rule."
+      },
+      {
+        "month": "September",
+        "note": "Average high 24.0 °C, low 18.3 °C, 72.5 mm. Meets our month-list rule, though autumn rain begins to pick up."
+      },
+      {
+        "month": "October",
+        "note": "Average high 20.6 °C, low 15.2 °C, 128.7 mm. Wettest month on the table. Misses our month-list rule because average precipitation is 100 mm or more."
+      },
+      {
+        "month": "November",
+        "note": "Average high 16.5 °C, low 11.2 °C, 103.2 mm. Second-wettest month. Misses our month-list rule on both temperature (under 20 °C) and precipitation (100 mm or more)."
+      },
+      {
+        "month": "December",
+        "note": "Average high 13.9 °C, low 8.5 °C, 88.8 mm. Misses our month-list rule because the average high is under 20 °C."
+      }
+    ],
+    "asOf": "2027-01-01",
+    "sources": [
+      {
+        "sourceTitle": "Météo-France Fiche Climatologique, Monaco (99138001)",
+        "sourceUrl": "https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_99138001.pdf",
+        "asOf": "2027-01-01"
+      }
+    ]
+  }
+}
