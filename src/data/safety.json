@@ -3290,5 +3290,59 @@
       "sourceTitle": "GOV.UK FCDO travel advice, Monaco: Health",
       "sourceUrl": "https://www.gov.uk/foreign-travel-advice/monaco/health"
     }
+  },
+  "albania": [
+    {
+      "advisory": {
+        "label": "Travel advisory",
+        "value": "Level 2: Exercise Increased Caution",
+        "detail": "The U.S. Department of State's travel advisory for Albania is Level 2, \"Exercise Increased Caution\" (dated 26 August 2026 in the State Department feed). Its summary cites crime, including violent crime related to illicit drug networks and organized crime, limited law-enforcement capacity in some areas, and demonstrations that may occur with little notice. Levels run from 1 (exercise normal precautions) to 4 (do not travel). Taken from the State Department's travel advisory feed on 2 January 2027.",
+        "asOf": "2027-01-02",
+        "sourceTitle": "U.S. Department of State, Albania Travel Advisory",
+        "sourceUrl": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.alb.html"
+      },
+      "health": {
+        "label": "Health and vaccines",
+        "value": "Routine shots, Hepatitis A, Hepatitis B",
+        "detail": "CDC recommends being up to date on routine vaccines and COVID-19, recommends hepatitis A vaccine for unvaccinated travelers 1 year or older and for infants 6 to 11 months, and recommends hepatitis B vaccine for unvaccinated travelers of all ages. Dogs infected with rabies are not commonly found in Albania. Yellow fever vaccine is not recommended by CDC and is required by Albania for travelers 1 year or older coming from countries with yellow fever transmission risk. Short summary of CDC's traveler page, read on 2 January 2027, not medical advice; CDC advises seeing a doctor at least a month before travel.",
+        "asOf": "2027-01-02",
+        "sourceTitle": "CDC Travelers' Health, Albania",
+        "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/albania"
+      },
+      "emergency": {
+        "label": "Emergency numbers",
+        "value": "112 police, 128 fire, 127 ambulance",
+        "detail": "The UK Foreign, Commonwealth & Development Office's getting-help page for Albania lists Fire: 128 and Police: 112. Its health page states: \"Call 127 and ask for an ambulance.\" Read on 2 January 2027.",
+        "asOf": "2027-01-02",
+        "sourceTitle": "GOV.UK FCDO travel advice, Albania: Getting help",
+        "sourceUrl": "https://www.gov.uk/foreign-travel-advice/albania/getting-help"
+      }
+    }
+  ],
+  "nicaragua": {
+    "advisory": {
+      "label": "Travel advisory",
+      "value": "Level 3: Reconsider Travel",
+      "detail": "The U.S. Department of State's travel advisory for Nicaragua is Level 3, \"Reconsider Travel\" (dated 14 May 2026 in the State Department feed). Its summary cites crime, health, wrongful detention, and arbitrary enforcement of local laws. It restricts U.S. government employees from using public transportation and from driving after dark outside specified areas. Levels run from 1 (exercise normal precautions) to 4 (do not travel). Taken from the State Department's travel advisory feed on 2 January 2027.",
+      "asOf": "2027-01-02",
+      "sourceTitle": "U.S. Department of State, Nicaragua Travel Advisory",
+      "sourceUrl": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.nic.html"
+    },
+    "health": {
+      "label": "Health and vaccines",
+      "value": "Routine shots, Hepatitis A, Hepatitis B (malaria in some areas)",
+      "detail": "CDC recommends being up to date on routine vaccines and COVID-19, recommends hepatitis A vaccine for unvaccinated travelers 1 year or older and for infants 6 to 11 months, and recommends hepatitis B vaccine for unvaccinated travelers younger than 60. CDC recommends prescription malaria prevention medicine for travelers to certain areas, principally the northern and southern Caribbean coast regions, and advises considering typhoid vaccine depending on travel plans. Dogs infected with rabies are sometimes found in Nicaragua. Yellow fever vaccine is not recommended by CDC and is required by Nicaragua for travelers 1 year or older coming from countries with yellow fever transmission risk. Short summary of CDC's traveler page, read on 2 January 2027, not medical advice; CDC advises seeing a doctor at least a month before travel.",
+      "asOf": "2027-01-02",
+      "sourceTitle": "CDC Travelers' Health, Nicaragua",
+      "sourceUrl": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/nicaragua"
+    },
+    "emergency": {
+      "label": "Emergency numbers",
+      "value": "911 (ambulance, fire, police); 118 police, 115 firefighters, 128 Red Cross",
+      "detail": "The UK Foreign, Commonwealth & Development Office's getting-help page for Nicaragua lists 911 for ambulance, fire, and police. Nicaragua's National Tourism Map lists 118 for Police, 115 for Firefighters, and 128 for Red Cross (https://www.mapanicaragua.com/en/other-emergency-numbers/). Read on 2 January 2027.",
+      "asOf": "2027-01-02",
+      "sourceTitle": "GOV.UK FCDO travel advice, Nicaragua: Getting help",
+      "sourceUrl": "https://www.gov.uk/foreign-travel-advice/nicaragua/getting-help"
+    }
   }
 }

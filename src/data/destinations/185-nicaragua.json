@@ -1,0 +1,254 @@
+{
+  "order": 185,
+  "id": "nicaragua",
+  "kind": "country",
+  "name": "Nicaragua",
+  "countrySlug": "nicaragua",
+  "countryName": "Nicaragua",
+  "path": "/nicaragua/",
+  "dek": "Climate normals for Managua, plus plugs, driving, tipping, currency, time zone, and entry links for Nicaragua.",
+  "paragraphs": [
+    "This sheet uses Managua A.C. Sandino (INETER station 00069027) as its reference climate station. January through April receive 2.0 to 6.0 mm of precipitation per month, while May through October receive 131.0 to 210.0 mm. Every month's average high is above 30 °C.",
+    "Nicaragua uses the córdoba (NIO), drives on the right, and observes UTC−6 throughout the year. The Dirección General de Migración y Extranjería, under the Ministry of the Interior, handles entry by foreign visitors."
+  ],
+  "season": [],
+  "climate": {
+    "caption": "Reference station: Managua A.C. Sandino, INETER station 00069027. NOAA NCEI WMO 1961–1990 normals submitted by Nicaragua. The table is this station's, not a national average.",
+    "stationName": "Managua A.C. Sandino",
+    "stationId": "INETER 00069027",
+    "period": "1961-1990",
+    "elevation": "56 m",
+    "latitude": "12° 08′ N",
+    "longitude": "86° 09′ W",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "31.7",
+        "low": "20.0",
+        "rain": "4.0",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "32.7",
+        "low": "20.4",
+        "rain": "2.0",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "33.9",
+        "low": "21.4",
+        "rain": "3.0",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "34.8",
+        "low": "22.6",
+        "rain": "6.0",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "34.1",
+        "low": "23.4",
+        "rain": "131.0",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "31.6",
+        "low": "23.1",
+        "rain": "196.0",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "31.2",
+        "low": "22.6",
+        "rain": "144.0",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "31.6",
+        "low": "22.5",
+        "rain": "151.0",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "31.4",
+        "low": "22.5",
+        "rain": "210.0",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "31.3",
+        "low": "22.1",
+        "rain": "197.0",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "31.2",
+        "low": null,
+        "rain": "54.0",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "31.2",
+        "low": "20.3",
+        "rain": "11.0",
+        "precip": null
+      }
+    ],
+    "note": "NOAA NCEI's 1991–2020 WMO Climate Normals archive has no Nicaragua folder (checked 2 January 2027). This table uses NOAA NCEI's older 1961–1990 WMO normals for Managua A.C. Sandino. Highs and lows come from the file's MNMLYMX and MNMLYMI columns, which NCEI labels mean monthly maximum and mean monthly minimum; the values in the corresponding columns of NCEI's Tirana file are published by Deutscher Wetterdienst as mean daily temperatures. November's low is left blank: the file prints 30.2 °C, above November's mean temperature of 25.0 °C. WMO WWIS lists only Chinandega for Nicaragua (city ID 284), with mean temperatures and rainfall but no daily highs or lows. These gaps are logged in GAPS.md.",
+    "sourceTitle": "WMO climate normals 1961-1990, Managua A.C. Sandino (00069027)",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-old/WMO/1961-1990/RA-IV/NK/00069027.TXT",
+    "asOf": "2027-01-02"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Types A and B, 120 V, 60 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026 (the live IEC interactive guide was retired in 2026), lists Nicaragua at 120 V and 60 Hz with plug types A and B. Read on 2 January 2027.",
+    "asOf": "2027-01-02",
+    "sources": [
+      {
+        "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+        "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs",
+        "asOf": "2027-01-02"
+      }
+    ]
+  },
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "Article 82 of Nicaragua's traffic law, Law No. 431 (consolidated text published in 2024), requires all vehicles to circulate on the right-hand side of the road: \"Todos los vehículos, deberán circular por la banda derecha\". Read on 2 January 2027.",
+    "asOf": "2027-01-02",
+    "sources": [
+      {
+        "sourceTitle": "National Assembly of Nicaragua, Ley No. 431 (consolidated text), Article 82",
+        "sourceUrl": "http://legislacion.asamblea.gob.ni/Normaweb.nsf/(All)/057F675973D9FA1A06258AD60079DCD9?OpenDocument",
+        "asOf": "2027-01-02"
+      }
+    ]
+  },
+  "tipping": {
+    "label": "Tipping",
+    "value": "Voluntary; no mandatory tip",
+    "detail": "The Nicaraguan Tourism Institute (INTUR) publishes Law No. 495 and its regulations. Article 60(h) prohibits tourism service providers from adding tips or additional payments to the bill, and customers are not obliged to pay them. Article 47 of the regulations requires tourist establishments to display a notice that tipping is voluntary. The text gives no tipping percentage. Read on 2 January 2027.",
+    "asOf": "2027-01-02",
+    "sources": [
+      {
+        "sourceTitle": "INTUR, Ley 495, Ley General de Turismo y su Reglamento",
+        "sourceUrl": "https://www.intur.gob.ni/wp-content/uploads/2022/01/Ley-495-Ley-General-de-Turismo.pdf",
+        "asOf": "2027-01-02"
+      }
+    ]
+  },
+  "water": null,
+  "currency": {
+    "label": "Currency",
+    "value": "Nicaraguan córdoba (NIO)",
+    "detail": "ISO 4217, as maintained by SIX, lists the Córdoba Oro (NIO) for Nicaragua. The Central Bank of Nicaragua publishes exchange rates for córdobas (NIO). Read on 2 January 2027.",
+    "asOf": "2027-01-02",
+    "sources": [
+      {
+        "sourceTitle": "SIX, ISO 4217 list one (current currency and funds code list)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2027-01-02"
+      },
+      {
+        "sourceTitle": "Central Bank of Nicaragua",
+        "sourceUrl": "https://www.bcn.gob.ni/",
+        "asOf": "2027-01-02"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "America/Managua (UTC−6 year-round)",
+    "detail": "IANA tzdb assigns Nicaragua to America/Managua. The clocks are on UTC−6 in both January and July 2027, without daylight saving time. Read on 2 January 2027.",
+    "asOf": "2027-01-02",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2027-01-02"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Dirección General de Migración y Extranjería, Ministry of the Interior",
+    "url": "https://www.mint.gob.ni/migracion/tramites/ingreso-de-personas-extranjeras/",
+    "note": "Official page of Nicaragua's immigration directorate on entry by foreign visitors. We do not restate who needs a visa, which depends on your passport.",
+    "asOf": "2027-01-02"
+  },
+  "bestTime": {
+    "summary": "No month meets our month-list rule (average high 20–30 °C and under 100 mm) at Managua A.C. Sandino (INETER 00069027). Average highs range from 31.2 °C in July, November, and December to 34.8 °C in April. Precipitation is lowest in February (2.0 mm) and highest in September (210.0 mm).",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 31.7 °C, low 20.0 °C, 4.0 mm. Misses our month-list rule because the average high is over 30 °C."
+      },
+      {
+        "month": "February",
+        "note": "Average high 32.7 °C, low 20.4 °C, 2.0 mm. The driest month on the table. Misses our month-list rule because the average high is over 30 °C."
+      },
+      {
+        "month": "March",
+        "note": "Average high 33.9 °C, low 21.4 °C, 3.0 mm. The average high is up 1.2 °C from February, and precipitation is up 1.0 mm. Misses our month-list rule because the average high is over 30 °C."
+      },
+      {
+        "month": "April",
+        "note": "Average high 34.8 °C, low 22.6 °C, 6.0 mm. The month with the highest average high on the table. Misses our month-list rule because the average high is over 30 °C."
+      },
+      {
+        "month": "May",
+        "note": "Average high 34.1 °C, low 23.4 °C, 131.0 mm. The average high is down 0.7 °C from April, and precipitation is up 125.0 mm. Misses our month-list rule because the average high is over 30 °C and precipitation is 100 mm or more."
+      },
+      {
+        "month": "June",
+        "note": "Average high 31.6 °C, low 23.1 °C, 196.0 mm. The average high is down 2.5 °C from May, and precipitation is up 65.0 mm. Misses our month-list rule because the average high is over 30 °C and precipitation is 100 mm or more."
+      },
+      {
+        "month": "July",
+        "note": "Average high 31.2 °C, low 22.6 °C, 144.0 mm. Ties with November and December as the month with the lowest average high on the table. Misses our month-list rule because the average high is over 30 °C and precipitation is 100 mm or more."
+      },
+      {
+        "month": "August",
+        "note": "Average high 31.6 °C, low 22.5 °C, 151.0 mm. The average high is up 0.4 °C from July, and precipitation is up 7.0 mm. Misses our month-list rule because the average high is over 30 °C and precipitation is 100 mm or more."
+      },
+      {
+        "month": "September",
+        "note": "Average high 31.4 °C, low 22.5 °C, 210.0 mm. The wettest month on the table. Misses our month-list rule because the average high is over 30 °C and precipitation is 100 mm or more."
+      },
+      {
+        "month": "October",
+        "note": "Average high 31.3 °C, low 22.1 °C, 197.0 mm. The average high is down 0.1 °C from September, and precipitation is down 13.0 mm. Misses our month-list rule because the average high is over 30 °C and precipitation is 100 mm or more."
+      },
+      {
+        "month": "November",
+        "note": "Average high 31.2 °C, low not available, 54.0 mm. Ties with July and December as the month with the lowest average high on the table. The November low is left blank because the source value is inconsistent with the station's mean temperature. Misses our month-list rule because the average high is over 30 °C."
+      },
+      {
+        "month": "December",
+        "note": "Average high 31.2 °C, low 20.3 °C, 11.0 mm. Ties with July and November as the month with the lowest average high on the table. Misses our month-list rule because the average high is over 30 °C."
+      }
+    ],
+    "asOf": "2027-01-02",
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1961-1990, Managua A.C. Sandino (00069027)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/normals-old/WMO/1961-1990/RA-IV/NK/00069027.TXT",
+        "asOf": "2027-01-02"
+      }
+    ]
+  }
+}

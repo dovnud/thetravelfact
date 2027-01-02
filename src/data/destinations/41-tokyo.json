@@ -171,5 +171,66 @@
     "url": "https://www.mofa.go.jp/j_info/visit/visa/index.html",
     "note": "The foreign ministry's visa page. We do not restate a visa rule.",
     "asOf": "2026-11-15"
+  },
+  "bestTime": {
+    "summary": "No month meets our month-list rule (average high 20–30 °C and under 100 mm) at Tokyo (WMO 47662). Average highs range from 9.8 °C in January to 31.3 °C in August. Precipitation is lowest in February (56.5 mm) and highest in October (234.8 mm).",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 9.8 °C, low 1.2 °C, 59.7 mm. The month with the lowest average high on the table. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "February",
+        "note": "Average high 10.9 °C, low 2.1 °C, 56.5 mm. The driest month on the table. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "March",
+        "note": "Average high 14.2 °C, low 5 °C, 116 mm. The average high is up 3.3 °C from February, and precipitation is up 59.5 mm. Misses our month-list rule because the average high is under 20 °C and precipitation is 100 mm or more."
+      },
+      {
+        "month": "April",
+        "note": "Average high 19.4 °C, low 9.8 °C, 133.7 mm. The average high is up 5.2 °C from March, and precipitation is up 17.7 mm. Misses our month-list rule because the average high is under 20 °C and precipitation is 100 mm or more."
+      },
+      {
+        "month": "May",
+        "note": "Average high 23.6 °C, low 14.6 °C, 139.7 mm. The average high is up 4.2 °C from April, and precipitation is up 6.0 mm. Misses our month-list rule because precipitation is 100 mm or more."
+      },
+      {
+        "month": "June",
+        "note": "Average high 26.1 °C, low 18.5 °C, 167.8 mm. The average high is up 2.5 °C from May, and precipitation is up 28.1 mm. Misses our month-list rule because precipitation is 100 mm or more."
+      },
+      {
+        "month": "July",
+        "note": "Average high 29.9 °C, low 22.4 °C, 156.2 mm. The average high is up 3.8 °C from June, and precipitation is down 11.6 mm. Misses our month-list rule because precipitation is 100 mm or more."
+      },
+      {
+        "month": "August",
+        "note": "Average high 31.3 °C, low 23.5 °C, 154.7 mm. The month with the highest average high on the table. Misses our month-list rule because the average high is over 30 °C and precipitation is 100 mm or more."
+      },
+      {
+        "month": "September",
+        "note": "Average high 27.5 °C, low 20.3 °C, 224.9 mm. The average high is down 3.8 °C from August, and precipitation is up 70.2 mm. Misses our month-list rule because precipitation is 100 mm or more."
+      },
+      {
+        "month": "October",
+        "note": "Average high 22 °C, low 14.8 °C, 234.8 mm. The wettest month on the table. Misses our month-list rule because precipitation is 100 mm or more."
+      },
+      {
+        "month": "November",
+        "note": "Average high 16.7 °C, low 8.8 °C, 96.3 mm. The average high is down 5.3 °C from October, and precipitation is down 138.5 mm. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "December",
+        "note": "Average high 12 °C, low 3.8 °C, 57.9 mm. The average high is down 4.7 °C from November, and precipitation is down 38.4 mm. Misses our month-list rule because the average high is under 20 °C."
+      }
+    ],
+    "asOf": "2027-01-02",
+    "sources": [
+      {
+        "sourceTitle": "WMO climate normals 1991-2020, Tokyo (47662)",
+        "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/6.6/data/0-data/Region-2-WMO-Normals-9120/Japan/CSV/Tokyo_47662.csv",
+        "asOf": "2027-01-02"
+      }
+    ]
   }
 }

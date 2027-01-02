@@ -171,5 +171,66 @@
     "url": "https://www.mofa.go.jp/j_info/visit/visa/index.html",
     "note": "The foreign ministry's visa page. We do not restate a visa rule.",
     "asOf": "2026-11-15"
+  },
+  "bestTime": {
+    "summary": "No month meets our month-list rule (average high 20–30 °C and under 100 mm) at Kyoto (JMA 47759). Average highs range from 9.1 °C in January to 33.7 °C in August. Precipitation is lowest in January (53.3 mm) and highest in July (223.6 mm).",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 9.1 °C, low 1.5 °C, 53.3 mm. The month with the lowest average high on the table. The driest month on the table. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "February",
+        "note": "Average high 10.0 °C, low 1.6 °C, 65.1 mm. The average high is up 0.9 °C from January, and precipitation is up 11.8 mm. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "March",
+        "note": "Average high 14.1 °C, low 4.3 °C, 106.2 mm. The average high is up 4.1 °C from February, and precipitation is up 41.1 mm. Misses our month-list rule because the average high is under 20 °C and precipitation is 100 mm or more."
+      },
+      {
+        "month": "April",
+        "note": "Average high 20.1 °C, low 9.2 °C, 117.0 mm. The average high is up 6.0 °C from March, and precipitation is up 10.8 mm. Misses our month-list rule because precipitation is 100 mm or more."
+      },
+      {
+        "month": "May",
+        "note": "Average high 25.1 °C, low 14.5 °C, 151.4 mm. The average high is up 5.0 °C from April, and precipitation is up 34.4 mm. Misses our month-list rule because precipitation is 100 mm or more."
+      },
+      {
+        "month": "June",
+        "note": "Average high 28.1 °C, low 19.2 °C, 199.7 mm. The average high is up 3.0 °C from May, and precipitation is up 48.3 mm. Misses our month-list rule because precipitation is 100 mm or more."
+      },
+      {
+        "month": "July",
+        "note": "Average high 32.0 °C, low 23.6 °C, 223.6 mm. The wettest month on the table. Misses our month-list rule because the average high is over 30 °C and precipitation is 100 mm or more."
+      },
+      {
+        "month": "August",
+        "note": "Average high 33.7 °C, low 24.7 °C, 153.8 mm. The month with the highest average high on the table. Misses our month-list rule because the average high is over 30 °C and precipitation is 100 mm or more."
+      },
+      {
+        "month": "September",
+        "note": "Average high 29.2 °C, low 20.7 °C, 178.5 mm. The average high is down 4.5 °C from August, and precipitation is up 24.7 mm. Misses our month-list rule because precipitation is 100 mm or more."
+      },
+      {
+        "month": "October",
+        "note": "Average high 23.4 °C, low 14.4 °C, 143.2 mm. The average high is down 5.8 °C from September, and precipitation is down 35.3 mm. Misses our month-list rule because precipitation is 100 mm or more."
+      },
+      {
+        "month": "November",
+        "note": "Average high 17.3 °C, low 8.4 °C, 73.9 mm. The average high is down 6.1 °C from October, and precipitation is down 69.3 mm. Misses our month-list rule because the average high is under 20 °C."
+      },
+      {
+        "month": "December",
+        "note": "Average high 11.6 °C, low 3.5 °C, 57.3 mm. The average high is down 5.7 °C from November, and precipitation is down 16.6 mm. Misses our month-list rule because the average high is under 20 °C."
+      }
+    ],
+    "asOf": "2027-01-02",
+    "sources": [
+      {
+        "sourceTitle": "JMA climate normals, Kyoto (block 47759)",
+        "sourceUrl": "https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?block_no=47759&prec_no=61&view=p1",
+        "asOf": "2027-01-02"
+      }
+    ]
   }
 }

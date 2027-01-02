@@ -1,0 +1,257 @@
+{
+  "order": 184,
+  "id": "albania",
+  "kind": "country",
+  "name": "Albania",
+  "countrySlug": "albania",
+  "countryName": "Albania",
+  "path": "/albania/",
+  "dek": "Climate normals for Tirana, plus plugs, driving, tap water, currency, time zone, and entry links for Albania.",
+  "paragraphs": [
+    "This sheet uses Tirana (WMO 13615) as its reference climate station. January average highs are 11.6 °C and average lows are 1.8 °C. July and August average highs are 30.7 °C, and July is the driest month at 42.0 mm.",
+    "Albania uses the lek (ALL) and drives on the right. Clocks are on UTC+1 in winter and UTC+2 during daylight saving time. Albania operates an official electronic visa portal at e-visa.al."
+  ],
+  "season": [
+    "June",
+    "September"
+  ],
+  "climate": {
+    "caption": "Reference station: Tirana, WMO 13615. Deutscher Wetterdienst climate table: 1961–1990 temperatures and 1951–1980 precipitation. The table is this station's, not a national average.",
+    "stationName": "Tirana",
+    "stationId": "WMO 13615",
+    "period": "1961-1990 (temperature); 1951-1980 (precipitation)",
+    "elevation": "90 m",
+    "latitude": "41° 20′ N",
+    "longitude": "19° 47′ E",
+    "columnRain": "Precipitation (mm)",
+    "months": [
+      {
+        "month": "January",
+        "high": "11.6",
+        "low": "1.8",
+        "rain": "143.0",
+        "precip": null
+      },
+      {
+        "month": "February",
+        "high": "12.9",
+        "low": "2.6",
+        "rain": "132.0",
+        "precip": null
+      },
+      {
+        "month": "March",
+        "high": "15.6",
+        "low": "4.5",
+        "rain": "115.0",
+        "precip": null
+      },
+      {
+        "month": "April",
+        "high": "19.0",
+        "low": "7.9",
+        "rain": "104.0",
+        "precip": null
+      },
+      {
+        "month": "May",
+        "high": "23.8",
+        "low": "12.1",
+        "rain": "103.0",
+        "precip": null
+      },
+      {
+        "month": "June",
+        "high": "27.7",
+        "low": "15.6",
+        "rain": "68.0",
+        "precip": null
+      },
+      {
+        "month": "July",
+        "high": "30.7",
+        "low": "17.2",
+        "rain": "42.0",
+        "precip": null
+      },
+      {
+        "month": "August",
+        "high": "30.7",
+        "low": "16.9",
+        "rain": "46.0",
+        "precip": null
+      },
+      {
+        "month": "September",
+        "high": "27.3",
+        "low": "14.1",
+        "rain": "78.0",
+        "precip": null
+      },
+      {
+        "month": "October",
+        "high": "21.8",
+        "low": "10.1",
+        "rain": "114.0",
+        "precip": null
+      },
+      {
+        "month": "November",
+        "high": "17.1",
+        "low": "6.3",
+        "rain": "172.0",
+        "precip": null
+      },
+      {
+        "month": "December",
+        "high": "13.0",
+        "low": "3.2",
+        "rain": "148.0",
+        "precip": null
+      }
+    ],
+    "note": "NOAA NCEI's 1991–2020 WMO Climate Normals archive has no Albania folder, and the WMO World Weather Information Service city list has no Albania entry (checked 2 January 2027). This table uses the official German Weather Service (Deutscher Wetterdienst) climate table for Tirana. Daily maximum and minimum temperatures are 1961–1990 averages; precipitation is a 1951–1980 average. NOAA NCEI's older 1961–1990 Tirana file agrees with every temperature here except November's high, which that file prints as 12.1 °C, and it has no monthly mean precipitation. The period and source differences are logged in GAPS.md.",
+    "sourceTitle": "Deutscher Wetterdienst, Klimatafel von Tirana (13615)",
+    "sourceUrl": "https://www.dwd.de/DWD/klima/beratung/ak/ak_136150_kt.pdf",
+    "asOf": "2027-01-02"
+  },
+  "plugs": {
+    "label": "Plugs and voltage",
+    "value": "Types C and F, 230 V, 50 Hz",
+    "detail": "The IEC world-plugs list, in the copy archived on 16 August 2026 (the live IEC interactive guide was retired in 2026), lists Albania at 230 V and 50 Hz with plug types C and F. Read on 2 January 2027.",
+    "asOf": "2027-01-02",
+    "sources": [
+      {
+        "sourceTitle": "IEC World Plugs (archived 16 August 2026)",
+        "sourceUrl": "https://web.archive.org/web/20260816170935/https://www.iec.ch/world-plugs",
+        "asOf": "2027-01-02"
+      }
+    ]
+  },
+  "driving": {
+    "label": "Driving side",
+    "value": "Right",
+    "detail": "Article 141 of Albania's Road Code (Law No. 8378 of 22 July 1998, as amended) requires vehicles to travel on the right-hand side of the roadway, close to its right edge. Read on 2 January 2027.",
+    "asOf": "2027-01-02",
+    "sources": [
+      {
+        "sourceTitle": "Albania National Business Center, Road Code, Law No. 8378, Article 141",
+        "sourceUrl": "https://qkb.gov.al/wp-content/uploads/2025/04/ligji-nr8378-date-2271998-kodi-rrugor-i-republikes-se-shqiperise.pdf",
+        "asOf": "2027-01-02"
+      }
+    ]
+  },
+  "tipping": null,
+  "water": {
+    "label": "Tap water",
+    "value": "Do not drink tap water; drink bottled water",
+    "detail": "The UK Foreign, Commonwealth & Development Office's health advice for Albania says: \"Do not drink the tap water in Albania, as it may cause illness. Only drink bottled water.\" CDC's traveler page for Albania does not print a separate yes-or-no line on tap water. Read on 2 January 2027. This page does not turn that into medical advice.",
+    "asOf": "2027-01-02",
+    "sources": [
+      {
+        "sourceTitle": "GOV.UK FCDO travel advice, Albania: Health",
+        "sourceUrl": "https://www.gov.uk/foreign-travel-advice/albania/health",
+        "asOf": "2027-01-02"
+      }
+    ]
+  },
+  "currency": {
+    "label": "Currency",
+    "value": "Albanian lek (ALL)",
+    "detail": "ISO 4217, as maintained by SIX, lists the lek (ALL) for Albania. The Bank of Albania publishes exchange rates quoted in lek. Read on 2 January 2027.",
+    "asOf": "2027-01-02",
+    "sources": [
+      {
+        "sourceTitle": "SIX, ISO 4217 list one (current currency and funds code list)",
+        "sourceUrl": "https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml",
+        "asOf": "2027-01-02"
+      },
+      {
+        "sourceTitle": "Bank of Albania",
+        "sourceUrl": "https://www.bankofalbania.org/",
+        "asOf": "2027-01-02"
+      }
+    ]
+  },
+  "timeZone": {
+    "label": "Time zone",
+    "value": "Europe/Tirane (UTC+1; UTC+2 in summer)",
+    "detail": "IANA tzdb assigns Albania to Europe/Tirane. In 2027 the clocks are on UTC+1 in January and UTC+2 during daylight saving time in July. Read on 2 January 2027.",
+    "asOf": "2027-01-02",
+    "sources": [
+      {
+        "sourceTitle": "IANA tzdb zone.tab",
+        "sourceUrl": "https://data.iana.org/time-zones/tzdb/zone.tab",
+        "asOf": "2027-01-02"
+      }
+    ]
+  },
+  "entry": {
+    "label": "Official entry requirements",
+    "publisher": "Government of Albania, e-Visa",
+    "url": "https://e-visa.al/",
+    "note": "Albania's official electronic visa portal, also linked from the UK FCDO's Albania entry requirements. We do not restate who needs a visa, which depends on your passport.",
+    "asOf": "2027-01-02"
+  },
+  "bestTime": {
+    "summary": "2 months meet our month-list rule (average high 20–30 °C and under 100 mm) at Tirana (WMO 13615): June and September. Average highs range from 11.6 °C in January to 30.7 °C in July and August. Precipitation is lowest in July (42.0 mm) and highest in November (172.0 mm).",
+    "months": [
+      {
+        "month": "January",
+        "note": "Average high 11.6 °C, low 1.8 °C, 143.0 mm. The month with the lowest average high on the table. Misses our month-list rule because the average high is under 20 °C and precipitation is 100 mm or more."
+      },
+      {
+        "month": "February",
+        "note": "Average high 12.9 °C, low 2.6 °C, 132.0 mm. The average high is up 1.3 °C from January, and precipitation is down 11.0 mm. Misses our month-list rule because the average high is under 20 °C and precipitation is 100 mm or more."
+      },
+      {
+        "month": "March",
+        "note": "Average high 15.6 °C, low 4.5 °C, 115.0 mm. The average high is up 2.7 °C from February, and precipitation is down 17.0 mm. Misses our month-list rule because the average high is under 20 °C and precipitation is 100 mm or more."
+      },
+      {
+        "month": "April",
+        "note": "Average high 19.0 °C, low 7.9 °C, 104.0 mm. The average high is up 3.4 °C from March, and precipitation is down 11.0 mm. Misses our month-list rule because the average high is under 20 °C and precipitation is 100 mm or more."
+      },
+      {
+        "month": "May",
+        "note": "Average high 23.8 °C, low 12.1 °C, 103.0 mm. The average high is up 4.8 °C from April, and precipitation is down 1.0 mm. Misses our month-list rule because precipitation is 100 mm or more."
+      },
+      {
+        "month": "June",
+        "note": "Average high 27.7 °C, low 15.6 °C, 68.0 mm. The average high is up 3.9 °C from May, and precipitation is down 35.0 mm. Meets our month-list rule."
+      },
+      {
+        "month": "July",
+        "note": "Average high 30.7 °C, low 17.2 °C, 42.0 mm. Ties with August as the month with the highest average high on the table. The driest month on the table. Misses our month-list rule because the average high is over 30 °C."
+      },
+      {
+        "month": "August",
+        "note": "Average high 30.7 °C, low 16.9 °C, 46.0 mm. Ties with July as the month with the highest average high on the table. Misses our month-list rule because the average high is over 30 °C."
+      },
+      {
+        "month": "September",
+        "note": "Average high 27.3 °C, low 14.1 °C, 78.0 mm. The average high is down 3.4 °C from August, and precipitation is up 32.0 mm. Meets our month-list rule."
+      },
+      {
+        "month": "October",
+        "note": "Average high 21.8 °C, low 10.1 °C, 114.0 mm. The average high is down 5.5 °C from September, and precipitation is up 36.0 mm. Misses our month-list rule because precipitation is 100 mm or more."
+      },
+      {
+        "month": "November",
+        "note": "Average high 17.1 °C, low 6.3 °C, 172.0 mm. The wettest month on the table. Misses our month-list rule because the average high is under 20 °C and precipitation is 100 mm or more."
+      },
+      {
+        "month": "December",
+        "note": "Average high 13.0 °C, low 3.2 °C, 148.0 mm. The average high is down 4.1 °C from November, and precipitation is down 24.0 mm. Misses our month-list rule because the average high is under 20 °C and precipitation is 100 mm or more."
+      }
+    ],
+    "asOf": "2027-01-02",
+    "sources": [
+      {
+        "sourceTitle": "Deutscher Wetterdienst, Klimatafel von Tirana (13615)",
+        "sourceUrl": "https://www.dwd.de/DWD/klima/beratung/ak/ak_136150_kt.pdf",
+        "asOf": "2027-01-02"
+      }
+    ]
+  }
+}

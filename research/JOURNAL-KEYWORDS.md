@@ -1097,3 +1097,25 @@ Why: high-volume, low-KD informational cluster complementing /dominican-republic
 ### Site unit, 1 January 2027
 
 Added sourced month-by-month `bestTime` sections to all 3 Dominican Republic sheets (**Dominican Republic, Punta Cana, Santo Domingo**), derived from each sheet's existing 1991–2020 NOAA NCEI WMO climate table (noting that Punta Cana omits daily temperatures due to the NCEI station-numbering conflict).
+
+### Country picks, 2 January 2027
+
+Pulled 2 January 2027 from DataForSEO Labs `google/keyword_overview/live` (US, English). One call: n=194 ($0.03456), covering all 82 sovereign countries without a country sheet, plus story clusters.
+
+- Country demand checked (unbuilt sovereign): albania weather 2,400 (KD 0) + best time to visit albania 590 (KD 0) = 2,990; nicaragua weather 2,400 (KD 0) + best time to visit nicaragua 590 (KD 0) = 2,990; kenya weather 1,600 (KD 12) + best time to visit kenya 1,300 (KD 0) = 2,900; cambodia weather 1,900 (KD 0) + best time to visit cambodia 880 (KD 0) = 2,780; qatar weather 2,400 (KD 11) + best time to visit qatar 110 (KD 0) = 2,510; bolivia weather 1,900 (KD 0) + best time to visit bolivia 590 (KD 0) = 2,490.
+- Higher raw combinations outside the main travel shortlist: lebanon weather 49,500 (KD 0) + best time to visit lebanon 70 (KD 0) = 49,570; united states weather 22,200 (KD 99) + best time to visit united states 140 (KD 0) = 22,340; palestine weather 22,200 (KD 0) + best time to visit palestine 10 = 22,210; angola weather 18,100 (KD 0) + best time to visit angola 20 (KD 0) = 18,120; russia weather 6,600 (KD 15) + best time to visit russia 140 (KD 0) = 6,740; iran weather 4,400 (KD 1) + best time to visit iran 30 (KD 0) = 4,430; san marino weather 3,600 (KD 0) + best time to visit san marino 10 = 3,610. Liberia was just below the leaders: liberia weather 2,900 (KD 0) + best time to visit liberia 10 = 2,910.
+- These higher figures are mostly generic weather searches with little "best time to visit" demand, except the United States, which already has city sheets and where "united states weather" has KD 99. Several of these names (Lebanon, Angola, San Marino) are also names of places in the United States. As on 30–31 December 2026, we continued with the shortlist of countries that combine weather demand with substantial best-time travel demand.
+
+**Picks: Albania and Nicaragua.** Top two unbuilt sovereign countries on the travel shortlist by combined travel-weather and best-time search demand, tied at 2,990. Albania uses Deutscher Wetterdienst's official climate table for Tirana (WMO 13615; 1961–1990 temperatures and 1951–1980 precipitation); Nicaragua uses NOAA NCEI's official 1961–1990 WMO normals for Managua A.C. Sandino (INETER 00069027). The period and cell gaps are logged in GAPS.md. Next: Kenya and Cambodia.
+
+### Story pick, 2 January 2027
+
+37. **aruba hurricane season** — 1,300, KD 0, informational. URL: /journal/aruba-hurricane-season/.
+
+Cluster (US English, 2 January 2027): aruba hurricane season 1,300 (KD 0), hurricane season in aruba 1,300 (KD 0), does aruba get hurricanes 880 (KD 0), when is hurricane season in aruba 720 (KD 0), aruba rainy season 390 (KD 0), rainy season in aruba 320 (KD 2), aruba weather by month 1,600 (KD 4). Sum of returned volumes: 6,510/mo (4,910/mo without aruba weather by month; search variants may overlap).
+
+Why: high-volume, low-KD informational cluster that complements /aruba/ and /curacao/, using Departamento Meteorologico Aruba 1991–2020 normals, NOAA NHC climatology, and NOAA NHC HURDAT2 tracks from 1950 to 2025. Cancun is larger (cancun hurricane season 2,900 (KD 0); hurricane season in cancun 2,900 (KD 0); cancun rainy season 880 (KD 0); rainy season in cancun 880 (KD 0)) but overlaps the existing /journal/hurricane-season-in-mexico/, which was built on that cluster. Next hurricane-season candidates by demand: bermuda hurricane season 1,300 (KD 2); hurricane season in bermuda 1,300 (KD 4); does bermuda get hurricanes 210 (KD 0); bermuda rainy season 170 (KD 0); barbados hurricane season 480 (KD 0); hurricane season in barbados 480 (KD 0); does barbados get hurricanes 260 (KD 0); barbados rainy season 170 (KD 0); rainy season in barbados 170 (KD 0); curacao hurricane season 390 (KD 0); hurricane season in curacao 390 (KD 0); curacao rainy season 210 (KD 0). Next story: **bermuda hurricane season**.
+
+### Site unit, 2 January 2027
+
+Added sourced month-by-month `bestTime` sections to all 3 Japan city sheets (**Tokyo, Kyoto, Osaka**), derived from each sheet's existing 1991–2020 climate table. With /japan/ already covered, all 4 Japan sheets now have `bestTime`. None of the three cities has a month that meets the month-list rule, and each section says so.

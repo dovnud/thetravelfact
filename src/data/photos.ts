@@ -1601,4 +1601,28 @@ export const photos: Record<string, PhotoCredit> = {
     licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
     page: "https://commons.wikimedia.org/wiki/File:Playa_Bibijagua,_Punta_Cana_23000,_Dominican_Republic_-_panoramio_(3).jpg",
   },
+  "albania": {
+    src: "/photos/albania.jpg",
+    alt: "Skanderbeg Square in central Tirana, Albania",
+    artist: "Pudelek",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    page: "https://commons.wikimedia.org/wiki/File:Tirana_-_Skanderbeg_Square_(Sheshi_Sk%C3%ABnderbej)_-_by_Pudelek.jpg",
+  },
+  "nicaragua": {
+    src: "/photos/nicaragua.jpg",
+    alt: "The cathedral of Granada, Nicaragua",
+    artist: "Adalberto.H.Vega",
+    license: "CC BY 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0",
+    page: "https://commons.wikimedia.org/wiki/File:Catedral_de_Granada,_Nicaragua.jpg",
+  },
+  "aruba-hurricane-season": {
+    src: "/photos/aruba-hurricane-season.jpg",
+    alt: "Eagle Beach on the coast of Aruba",
+    artist: "Set1536",
+    license: "CC BY-SA 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
+    page: "https://commons.wikimedia.org/wiki/File:Aruba_EagleBeach.jpg",
+  },
 };
